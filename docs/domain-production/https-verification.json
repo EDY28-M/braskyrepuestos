@@ -1,0 +1,36 @@
+{
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "url": "https://braksyrepuestos.com/",
+      "canonical": "https://braksyrepuestos.com/",
+      "brokenImages": 0,
+      "overflow": false
+    },
+    {
+      "path": "/repuestos",
+      "status": 200,
+      "url": "https://braksyrepuestos.com/repuestos",
+      "canonical": "https://braksyrepuestos.com/repuestos",
+      "brokenImages": 0,
+      "overflow": false
+    },
+    {
+      "path": "/admin/login",
+      "status": 200,
+      "url": "https://braksyrepuestos.com/admin/login",
+      "brokenImages": 0,
+      "overflow": false
+    }
+  ],
+  "api": {
+    "health": 200,
+    "invalidLogin": 401
+  },
+  "www": "https://braksyrepuestos.com/repuestos?ssl=check",
+  "errors": [],
+  "insecure": [],
+  "certificateValidation": true,
+  "dnsOverride": "VPS public IP173.249.205.5"
+}

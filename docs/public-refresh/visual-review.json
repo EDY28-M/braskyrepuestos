@@ -1,0 +1,92 @@
+[
+  {
+    "name": "home",
+    "width": 1440,
+    "h1": 1,
+    "overflow": false,
+    "badImages": [],
+    "cards": 10,
+    "whatsapp": "https://wa.me/51960268264?text=Hola%2C%20quiero%20cotizar%20un%20repuesto.",
+    "errors": []
+  },
+  {
+    "name": "catalog",
+    "width": 1440,
+    "h1": 1,
+    "overflow": false,
+    "badImages": [],
+    "cards": 12,
+    "whatsapp": "https://wa.me/51960268264?text=Hola%2C%20quiero%20cotizar%20un%20repuesto.",
+    "errors": []
+  },
+  {
+    "name": "detail",
+    "width": 1440,
+    "h1": 1,
+    "overflow": false,
+    "badImages": [],
+    "cards": 0,
+    "whatsapp": "https://wa.me/51960268264?text=Hola%2C%20quiero%20cotizar%20un%20repuesto.",
+    "errors": []
+  },
+  {
+    "name": "home",
+    "width": 1000,
+    "h1": 1,
+    "overflow": false,
+    "badImages": [],
+    "cards": 10,
+    "whatsapp": "https://wa.me/51960268264?text=Hola%2C%20quiero%20cotizar%20un%20repuesto.",
+    "errors": []
+  },
+  {
+    "name": "catalog",
+    "width": 1000,
+    "h1": 1,
+    "overflow": false,
+    "badImages": [],
+    "cards": 12,
+    "whatsapp": "https://wa.me/51960268264?text=Hola%2C%20quiero%20cotizar%20un%20repuesto.",
+    "errors": []
+  },
+  {
+    "name": "detail",
+    "width": 1000,
+    "h1": 1,
+    "overflow": false,
+    "badImages": [],
+    "cards": 0,
+    "whatsapp": "https://wa.me/51960268264?text=Hola%2C%20quiero%20cotizar%20un%20repuesto.",
+    "errors": []
+  },
+  {
+    "name": "home",
+    "width": 390,
+    "h1": 1,
+    "overflow": false,
+    "badImages": [],
+    "cards": 10,
+    "whatsapp": "https://wa.me/51960268264?text=Hola%2C%20quiero%20cotizar%20un%20repuesto.",
+    "errors": []
+  },
+  {
+    "name": "catalog",
+    "width": 390,
+    "h1": 1,
+    "overflow": false,
+    "badImages": [],
+    "cards": 12,
+    "whatsapp": "https://wa.me/51960268264?text=Hola%2C%20quiero%20cotizar%20un%20repuesto.",
+    "errors": []
+  },
+  {
+    "name": "detail",
+    "width": 390,
+    "h1": 1,
+    "overflow": false,
+    "badImages": [],
+    "cards": 0,
+    "whatsapp": "https://wa.me/51960268264?text=Hola%2C%20quiero%20cotizar%20un%20repuesto.",
+    "errors": []
+  }
+]

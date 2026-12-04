@@ -1,0 +1,1373 @@
+[
+  {
+    "source": "src/App.css",
+    "target": "src/App.css",
+    "lines": 33,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/App.jsx",
+    "target": "src/App.jsx",
+    "lines": 55,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/api/axiosConfig.js",
+    "target": "src/api/axiosConfig.js",
+    "lines": 164,
+    "fields": [],
+    "handlers": [],
+    "endpoints": [
+      [
+        "get",
+        "url, config),"
+      ],
+      [
+        "post",
+        "url, data, config),"
+      ],
+      [
+        "put",
+        "url, data, config),"
+      ],
+      [
+        "patch",
+        "url, data, config),"
+      ],
+      [
+        "delete",
+        "url, config),"
+      ]
+    ]
+  },
+  {
+    "source": "src/api/publicApi.js",
+    "target": "src/api/publicApi.js",
+    "lines": 140,
+    "fields": [],
+    "handlers": [],
+    "endpoints": [
+      [
+        "get",
+        "'/products/public/active', { params });"
+      ],
+      [
+        "get",
+        "'/products/public/' + id);"
+      ],
+      [
+        "get",
+        "'/products/public/featured', { params });"
+      ],
+      [
+        "get",
+        "'/categories/public');"
+      ],
+      [
+        "get",
+        "'/products/public/brands');"
+      ],
+      [
+        "get",
+        "'/products/public/categories');"
+      ],
+      [
+        "get",
+        "'/site-settings/public');"
+      ]
+    ]
+  },
+  {
+    "source": "src/assets/styles/global.css",
+    "target": "src/assets/styles/global.css",
+    "lines": 73,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/components/FichaTecnicaEditor.jsx",
+    "target": "src/components/FichaTecnicaEditor.jsx",
+    "lines": 97,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/components/ProductDetailModal.jsx",
+    "target": "src/components/ProductDetailModal.jsx",
+    "lines": 350,
+    "fields": [],
+    "handlers": [
+      "handleComprar",
+      "handleConsultar",
+      "handleQuantityChange"
+    ],
+    "endpoints": []
+  },
+  {
+    "source": "src/components/WhatsAppButton.jsx",
+    "target": "src/components/WhatsAppButton.jsx",
+    "lines": 49,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/components/common/CategoryLinesShowcase.jsx",
+    "target": "src/components/common/CategoryLinesShowcase.jsx",
+    "lines": 247,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/components/common/CategoryPartArt.jsx",
+    "target": "src/components/common/CategoryPartArt.jsx",
+    "lines": 250,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/components/common/ChunkErrorBoundary.jsx",
+    "target": "src/components/common/ChunkErrorBoundary.jsx",
+    "lines": 72,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/components/common/ConfirmModal.jsx",
+    "target": "src/components/common/ConfirmModal.jsx",
+    "lines": 120,
+    "fields": [],
+    "handlers": [
+      "handleEscape"
+    ],
+    "endpoints": []
+  },
+  {
+    "source": "src/components/common/ErrorAlert.jsx",
+    "target": "src/components/common/ErrorAlert.jsx",
+    "lines": 115,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/components/common/ImageUploader.jsx",
+    "target": "src/components/common/ImageUploader.jsx",
+    "lines": 165,
+    "fields": [],
+    "handlers": [
+      "handleAddUrl",
+      "handleKeyPress"
+    ],
+    "endpoints": []
+  },
+  {
+    "source": "src/components/common/ImportProductsModal.jsx",
+    "target": "src/components/common/ImportProductsModal.jsx",
+    "lines": 875,
+    "fields": [],
+    "handlers": [
+      "downloadErrorCsv",
+      "handleFileChange",
+      "handleImport",
+      "handleMappingChange",
+      "handleOpenChange"
+    ],
+    "endpoints": []
+  },
+  {
+    "source": "src/components/common/MobileMenu.jsx",
+    "target": "src/components/common/MobileMenu.jsx",
+    "lines": 104,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/components/common/NotificationContainer.jsx",
+    "target": "src/components/common/NotificationContainer.jsx",
+    "lines": 75,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/components/common/OptimizedImage.jsx",
+    "target": "src/components/common/OptimizedImage.jsx",
+    "lines": 141,
+    "fields": [],
+    "handlers": [
+      "handleError",
+      "handleLoad"
+    ],
+    "endpoints": []
+  },
+  {
+    "source": "src/components/common/PageLoader.jsx",
+    "target": "src/components/common/PageLoader.jsx",
+    "lines": 12,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/components/common/ProtectedRoute.jsx",
+    "target": "src/components/common/ProtectedRoute.jsx",
+    "lines": 58,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/components/common/RoleBasedRoute.jsx",
+    "target": "src/components/common/RoleBasedRoute.jsx",
+    "lines": 50,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/components/common/SiteLogo.jsx",
+    "target": "src/components/common/SiteLogo.jsx",
+    "lines": 54,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/components/common/TableLoader.jsx",
+    "target": "src/components/common/TableLoader.jsx",
+    "lines": 50,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/components/common/VehicleSelectorCard.jsx",
+    "target": "src/components/common/VehicleSelectorCard.jsx",
+    "lines": 295,
+    "fields": [],
+    "handlers": [
+      "handleSearch",
+      "toggleCategory"
+    ],
+    "endpoints": []
+  },
+  {
+    "source": "src/components/common/index.js",
+    "target": "src/components/common/index.js",
+    "lines": 19,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/components/products/FiltersSidebar.jsx",
+    "target": "src/components/products/FiltersSidebar.jsx",
+    "lines": 187,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/components/products/ProductCard.jsx",
+    "target": "src/components/products/ProductCard.jsx",
+    "lines": 134,
+    "fields": [],
+    "handlers": [
+      "handleImageError",
+      "handlePreviewClick"
+    ],
+    "endpoints": []
+  },
+  {
+    "source": "src/components/products/ProductsGrid.jsx",
+    "target": "src/components/products/ProductsGrid.jsx",
+    "lines": 87,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/components/products/RecentProductsPanel.jsx",
+    "target": "src/components/products/RecentProductsPanel.jsx",
+    "lines": 168,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/components/ui/badge.jsx",
+    "target": "src/components/ui/badge.jsx",
+    "lines": 22,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/components/ui/button.jsx",
+    "target": "src/components/ui/button.jsx",
+    "lines": 37,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/components/ui/dialog.jsx",
+    "target": "src/components/ui/dialog.jsx",
+    "lines": 75,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/components/ui/input.jsx",
+    "target": "src/components/ui/input.jsx",
+    "lines": 17,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/components/ui/select.jsx",
+    "target": "src/components/ui/select.jsx",
+    "lines": 60,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/components/ui/table.jsx",
+    "target": "src/components/ui/table.jsx",
+    "lines": 44,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/components/ui/tooltip.jsx",
+    "target": "src/components/ui/tooltip.jsx",
+    "lines": 24,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/config/index.js",
+    "target": "src/config/index.js",
+    "lines": 6,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/constants/index.js",
+    "target": "src/constants/index.js",
+    "lines": 22,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/context/AuthContext.jsx",
+    "target": "src/context/AuthContext.jsx",
+    "lines": 106,
+    "fields": [],
+    "handlers": [
+      "handleForcedLogout"
+    ],
+    "endpoints": []
+  },
+  {
+    "source": "src/context/NotificationContext.jsx",
+    "target": "src/context/NotificationContext.jsx",
+    "lines": 65,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/hooks/useBrands.js",
+    "target": "src/hooks/useBrands.js",
+    "lines": 177,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/hooks/useCategories.js",
+    "target": "src/hooks/useCategories.js",
+    "lines": 169,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/hooks/useDocumentMeta.js",
+    "target": "src/hooks/useDocumentMeta.js",
+    "lines": 116,
+    "fields": [
+      "description",
+      "robots",
+      "twitter:description",
+      "twitter:image",
+      "twitter:title"
+    ],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/hooks/useError.js",
+    "target": "src/hooks/useError.js",
+    "lines": 92,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/hooks/useFetch.js",
+    "target": "src/hooks/useFetch.js",
+    "lines": 38,
+    "fields": [],
+    "handlers": [
+      "fetchData"
+    ],
+    "endpoints": []
+  },
+  {
+    "source": "src/hooks/useMemoizedCallback.js",
+    "target": "src/hooks/useMemoizedCallback.js",
+    "lines": 201,
+    "fields": [],
+    "handlers": [
+      "handleResize",
+      "handleStorageChange",
+      "handler"
+    ],
+    "endpoints": []
+  },
+  {
+    "source": "src/hooks/usePermissions.js",
+    "target": "src/hooks/usePermissions.js",
+    "lines": 28,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/hooks/useProductFilters.js",
+    "target": "src/hooks/useProductFilters.js",
+    "lines": 219,
+    "fields": [],
+    "handlers": [
+      "handleBrandToggle",
+      "handleCategoryChange",
+      "handleClearFilters"
+    ],
+    "endpoints": []
+  },
+  {
+    "source": "src/hooks/useProducts.js",
+    "target": "src/hooks/useProducts.js",
+    "lines": 536,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/hooks/usePublicBrands.js",
+    "target": "src/hooks/usePublicBrands.js",
+    "lines": 27,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/hooks/usePublicCategories.js",
+    "target": "src/hooks/usePublicCategories.js",
+    "lines": 27,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/hooks/usePublicFeaturedProducts.js",
+    "target": "src/hooks/usePublicFeaturedProducts.js",
+    "lines": 37,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/hooks/usePublicProducts.js",
+    "target": "src/hooks/usePublicProducts.js",
+    "lines": 55,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/hooks/usePublicSiteSettings.js",
+    "target": "src/hooks/usePublicSiteSettings.js",
+    "lines": 26,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/hooks/useUsers.js",
+    "target": "src/hooks/useUsers.js",
+    "lines": 134,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/index.css",
+    "target": "src/index.css",
+    "lines": 260,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/layouts/AccessDeniedLayout/AccessDeniedLayout.jsx",
+    "target": "src/layouts/AccessDeniedLayout/AccessDeniedLayout.jsx",
+    "lines": 77,
+    "fields": [],
+    "handlers": [
+      "handleGoToAllowedRoute"
+    ],
+    "endpoints": []
+  },
+  {
+    "source": "src/layouts/AdminLayout/AdminLayout.jsx",
+    "target": "src/layouts/AdminLayout/AdminLayout.jsx",
+    "lines": 327,
+    "fields": [],
+    "handlers": [
+      "handleLogout",
+      "toggleMenu"
+    ],
+    "endpoints": []
+  },
+  {
+    "source": "src/layouts/MainLayout.jsx",
+    "target": "src/layouts/MainLayout.jsx",
+    "lines": 19,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/layouts/PublicLayout/PublicLayout.jsx",
+    "target": "src/layouts/PublicLayout/PublicLayout.jsx",
+    "lines": 155,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/layouts/VendedorLayout/VendedorLayout.jsx",
+    "target": "src/layouts/VendedorLayout/VendedorLayout.jsx",
+    "lines": 185,
+    "fields": [],
+    "handlers": [
+      "handleLogout"
+    ],
+    "endpoints": []
+  },
+  {
+    "source": "src/lib/utils.js",
+    "target": "src/lib/utils.js",
+    "lines": 6,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/main.jsx",
+    "target": "src/main.jsx",
+    "lines": 49,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/pages/Admin/AccessDenied/AccessDenied.jsx",
+    "target": "src/pages/Admin/AccessDenied/AccessDenied.jsx",
+    "lines": 72,
+    "fields": [],
+    "handlers": [
+      "handleGoToAllowedRoute"
+    ],
+    "endpoints": []
+  },
+  {
+    "source": "src/pages/Admin/Categorias/CategoriasCreate.jsx",
+    "target": "src/pages/Admin/Categorias/CategoriasCreate.jsx",
+    "lines": 130,
+    "fields": [
+      "description",
+      "name"
+    ],
+    "handlers": [
+      "handleChange",
+      "handleSubmit",
+      "loading"
+    ],
+    "endpoints": []
+  },
+  {
+    "source": "src/pages/Admin/Categorias/CategoriasEdit.jsx",
+    "target": "src/pages/Admin/Categorias/CategoriasEdit.jsx",
+    "lines": 153,
+    "fields": [
+      "description",
+      "name"
+    ],
+    "handlers": [
+      "handleChange",
+      "handleSubmit",
+      "loading"
+    ],
+    "endpoints": []
+  },
+  {
+    "source": "src/pages/Admin/Categorias/CategoriasList.jsx",
+    "target": "src/pages/Admin/Categorias/CategoriasList.jsx",
+    "lines": 161,
+    "fields": [],
+    "handlers": [
+      "confirmDeleteAction",
+      "handleDelete"
+    ],
+    "endpoints": []
+  },
+  {
+    "source": "src/pages/Admin/Dashboard/DashboardRedirect.jsx",
+    "target": "src/pages/Admin/Dashboard/DashboardRedirect.jsx",
+    "lines": 22,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/pages/Admin/ForgotPassword/ForgotPassword.jsx",
+    "target": "src/pages/Admin/ForgotPassword/ForgotPassword.jsx",
+    "lines": 228,
+    "fields": [
+      "email"
+    ],
+    "handlers": [
+      "handleSubmit"
+    ],
+    "endpoints": []
+  },
+  {
+    "source": "src/pages/Admin/Login/Login.jsx",
+    "target": "src/pages/Admin/Login/Login.jsx",
+    "lines": 296,
+    "fields": [
+      "password",
+      "usuario"
+    ],
+    "handlers": [
+      "handleChange",
+      "handleSubmit"
+    ],
+    "endpoints": []
+  },
+  {
+    "source": "src/pages/Admin/NombreMarca/NombreMarcaCreate.jsx",
+    "target": "src/pages/Admin/NombreMarca/NombreMarcaCreate.jsx",
+    "lines": 118,
+    "fields": [
+      "nombre"
+    ],
+    "handlers": [
+      "handleChange",
+      "handleSubmit",
+      "loading"
+    ],
+    "endpoints": []
+  },
+  {
+    "source": "src/pages/Admin/NombreMarca/NombreMarcaEdit.jsx",
+    "target": "src/pages/Admin/NombreMarca/NombreMarcaEdit.jsx",
+    "lines": 155,
+    "fields": [
+      "isActive",
+      "nombre"
+    ],
+    "handlers": [
+      "handleChange",
+      "handleSubmit",
+      "loading"
+    ],
+    "endpoints": []
+  },
+  {
+    "source": "src/pages/Admin/NombreMarca/NombreMarcaList.jsx",
+    "target": "src/pages/Admin/NombreMarca/NombreMarcaList.jsx",
+    "lines": 156,
+    "fields": [],
+    "handlers": [
+      "confirmDeleteAction",
+      "handleDelete"
+    ],
+    "endpoints": []
+  },
+  {
+    "source": "src/pages/Admin/Personalizacion/Personalizacion.jsx",
+    "target": "src/pages/Admin/Personalizacion/Personalizacion.jsx",
+    "lines": 288,
+    "fields": [],
+    "handlers": [
+      "loading"
+    ],
+    "endpoints": []
+  },
+  {
+    "source": "src/pages/Admin/Productos/Productos.jsx",
+    "target": "src/pages/Admin/Productos/Productos.jsx",
+    "lines": 649,
+    "fields": [],
+    "handlers": [
+      "confirmDeleteAction",
+      "handleDelete",
+      "handleExport",
+      "handleImportSuccess",
+      "handleSearchChange",
+      "handleSetFilter",
+      "handleToggleActive",
+      "handleToggleFeatured",
+      "loadCategoriesAndMarcas",
+      "toggleActiveMutation",
+      "toggleFeaturedMutation"
+    ],
+    "endpoints": []
+  },
+  {
+    "source": "src/pages/Admin/Productos/ProductosCreate.jsx",
+    "target": "src/pages/Admin/Productos/ProductosCreate.jsx",
+    "lines": 425,
+    "fields": [
+      "categoryId",
+      "codigo",
+      "codigoComer",
+      "descripcion",
+      "isActive",
+      "marcaId",
+      "producto"
+    ],
+    "handlers": [
+      "handleAutoGenCodigoChange",
+      "handleAutoGenCodigoComChange",
+      "handleChange",
+      "handleSubmit",
+      "loadCategorias",
+      "loadMarcas"
+    ],
+    "endpoints": []
+  },
+  {
+    "source": "src/pages/Admin/Productos/ProductosEdit.jsx",
+    "target": "src/pages/Admin/Productos/ProductosEdit.jsx",
+    "lines": 476,
+    "fields": [
+      "categoryId",
+      "codigo",
+      "codigoComer",
+      "descripcion",
+      "isActive",
+      "marcaId",
+      "producto"
+    ],
+    "handlers": [
+      "handleAutoGenCodigoChange",
+      "handleAutoGenCodigoComChange",
+      "handleChange",
+      "handleSubmit",
+      "loadMeta",
+      "loading"
+    ],
+    "endpoints": []
+  },
+  {
+    "source": "src/pages/Admin/ProductosDestacados/ProductosDestacados.jsx",
+    "target": "src/pages/Admin/ProductosDestacados/ProductosDestacados.jsx",
+    "lines": 322,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/pages/Admin/ResetPassword/ResetPassword.jsx",
+    "target": "src/pages/Admin/ResetPassword/ResetPassword.jsx",
+    "lines": 338,
+    "fields": [
+      "confirmPassword",
+      "newPassword"
+    ],
+    "handlers": [
+      "handleChange",
+      "handleSubmit"
+    ],
+    "endpoints": []
+  },
+  {
+    "source": "src/pages/Admin/Usuarios/UsuariosCreate.jsx",
+    "target": "src/pages/Admin/Usuarios/UsuariosCreate.jsx",
+    "lines": 206,
+    "fields": [
+      "confirmPassword",
+      "email",
+      "password",
+      "roleId",
+      "username"
+    ],
+    "handlers": [
+      "handleChange",
+      "handleSubmit",
+      "loading"
+    ],
+    "endpoints": []
+  },
+  {
+    "source": "src/pages/Admin/Usuarios/UsuariosEdit.jsx",
+    "target": "src/pages/Admin/Usuarios/UsuariosEdit.jsx",
+    "lines": 175,
+    "fields": [
+      "email",
+      "role",
+      "username"
+    ],
+    "handlers": [
+      "handleChange",
+      "handleSubmit",
+      "loading"
+    ],
+    "endpoints": []
+  },
+  {
+    "source": "src/pages/Admin/Usuarios/UsuariosList.jsx",
+    "target": "src/pages/Admin/Usuarios/UsuariosList.jsx",
+    "lines": 134,
+    "fields": [],
+    "handlers": [
+      "confirmDeleteAction",
+      "handleDelete"
+    ],
+    "endpoints": []
+  },
+  {
+    "source": "src/pages/Public/About/About.jsx",
+    "target": "src/pages/Public/About/About.jsx",
+    "lines": 85,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/pages/Public/Contact/Contact.jsx",
+    "target": "src/pages/Public/Contact/Contact.jsx",
+    "lines": 242,
+    "fields": [
+      "asunto",
+      "email",
+      "mensaje",
+      "nombre",
+      "telefono"
+    ],
+    "handlers": [
+      "handleChange",
+      "handleSubmit"
+    ],
+    "endpoints": []
+  },
+  {
+    "source": "src/pages/Public/Home/Home.jsx",
+    "target": "src/pages/Public/Home/Home.jsx",
+    "lines": 236,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/pages/Public/Inicio/Inicio.jsx",
+    "target": "src/pages/Public/Inicio/Inicio.jsx",
+    "lines": 431,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/pages/Public/Inicio/index.js",
+    "target": "src/pages/Public/Inicio/index.js",
+    "lines": 1,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/pages/Public/Nosotros/EmpresaBloques.jsx",
+    "target": "src/pages/Public/Nosotros/EmpresaBloques.jsx",
+    "lines": 216,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/pages/Public/Nosotros/Nosotros.jsx",
+    "target": "src/pages/Public/Nosotros/Nosotros.jsx",
+    "lines": 518,
+    "fields": [
+      "company",
+      "email",
+      "message",
+      "name"
+    ],
+    "handlers": [
+      "handleContactChange",
+      "handleContactSubmit"
+    ],
+    "endpoints": []
+  },
+  {
+    "source": "src/pages/Public/Nosotros/index.js",
+    "target": "src/pages/Public/Nosotros/index.js",
+    "lines": 1,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/pages/Public/ProductoDetalle/ProductoDetalle.jsx",
+    "target": "src/pages/Public/ProductoDetalle/ProductoDetalle.jsx",
+    "lines": 678,
+    "fields": [],
+    "handlers": [
+      "handleSearchSubmit"
+    ],
+    "endpoints": []
+  },
+  {
+    "source": "src/pages/Public/Productos/Productos.jsx",
+    "target": "src/pages/Public/Productos/Productos.jsx",
+    "lines": 405,
+    "fields": [],
+    "handlers": [
+      "handlePageChange"
+    ],
+    "endpoints": []
+  },
+  {
+    "source": "src/pages/Public/Productos/Productos.module.css",
+    "target": "src/pages/Public/Productos/Productos.module.css",
+    "lines": 85,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/pages/Public/Productos/index.js",
+    "target": "src/pages/Public/Productos/index.js",
+    "lines": 1,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/pages/Public/Servicios/Servicios.jsx",
+    "target": "src/pages/Public/Servicios/Servicios.jsx",
+    "lines": 431,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/pages/Public/Servicios/index.js",
+    "target": "src/pages/Public/Servicios/index.js",
+    "lines": 1,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/pages/Vendedor/VendedorAccessDenied.jsx",
+    "target": "src/pages/Vendedor/VendedorAccessDenied.jsx",
+    "lines": 55,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/routes/index.jsx",
+    "target": "src/routes/index.jsx",
+    "lines": 295,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/seo-worker.js",
+    "target": "src/seo-worker.js",
+    "lines": 65,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/services/authService.js",
+    "target": "src/services/authService.js",
+    "lines": 117,
+    "fields": [],
+    "handlers": [],
+    "endpoints": [
+      [
+        "post",
+        "'/auth/login', {"
+      ],
+      [
+        "post",
+        "'/auth/logout');"
+      ],
+      [
+        "post",
+        "'/auth/forgot-password', { email });"
+      ],
+      [
+        "post",
+        "'/auth/reset-password', { token, newPassword });"
+      ]
+    ]
+  },
+  {
+    "source": "src/services/contactService.js",
+    "target": "src/services/contactService.js",
+    "lines": 10,
+    "fields": [],
+    "handlers": [],
+    "endpoints": [
+      [
+        "post",
+        "'/contact', payload);"
+      ]
+    ]
+  },
+  {
+    "source": "src/services/productService.js",
+    "target": "src/services/productService.js",
+    "lines": 193,
+    "fields": [],
+    "handlers": [],
+    "endpoints": [
+      [
+        "get",
+        "'/products');"
+      ],
+      [
+        "get",
+        "`/products/${id}`);"
+      ],
+      [
+        "post",
+        "'/products', productData);"
+      ],
+      [
+        "put",
+        "`/products/${id}`, productData);"
+      ],
+      [
+        "patch",
+        "`/products/${id}/status`, { isActive });"
+      ],
+      [
+        "patch",
+        "`/products/${id}/featured`, { isFeatured });"
+      ],
+      [
+        "delete",
+        "`/products/${id}`);"
+      ],
+      [
+        "post",
+        "'/products/bulk-import-file', form, options);"
+      ],
+      [
+        "post",
+        "'/products/bulk-import', {"
+      ],
+      [
+        "get",
+        "'/products/generate-codes');"
+      ],
+      [
+        "get",
+        "'/products/check-codigo-available', {"
+      ],
+      [
+        "get",
+        "'/products/check-codigo-comercial-available', {"
+      ],
+      [
+        "get",
+        "'/products/available', { params });"
+      ],
+      [
+        "delete",
+        "'/products/delete-all');"
+      ],
+      [
+        "get",
+        "'/products/recent', {"
+      ],
+      [
+        "get",
+        "'/categories');"
+      ],
+      [
+        "get",
+        "`/categories/${id}`);"
+      ],
+      [
+        "post",
+        "'/categories', categoryData);"
+      ],
+      [
+        "put",
+        "`/categories/${id}`, categoryData);"
+      ],
+      [
+        "delete",
+        "`/categories/${id}`);"
+      ],
+      [
+        "delete",
+        "'/categories/delete-all');"
+      ],
+      [
+        "get",
+        "'/nombremarcas');"
+      ],
+      [
+        "get",
+        "`/nombremarcas/${id}`);"
+      ],
+      [
+        "post",
+        "'/nombremarcas', nombreMarcaData);"
+      ],
+      [
+        "put",
+        "`/nombremarcas/${id}`, nombreMarcaData);"
+      ],
+      [
+        "delete",
+        "`/nombremarcas/${id}`);"
+      ],
+      [
+        "delete",
+        "'/nombremarcas/delete-all');"
+      ]
+    ]
+  },
+  {
+    "source": "src/services/siteSettingsService.js",
+    "target": "src/services/siteSettingsService.js",
+    "lines": 49,
+    "fields": [],
+    "handlers": [],
+    "endpoints": [
+      [
+        "get",
+        "'/site-settings');"
+      ],
+      [
+        "put",
+        "'/site-settings/logo', { logoUrl });"
+      ],
+      [
+        "put",
+        "'/site-settings/showcase', { shape });"
+      ],
+      [
+        "post",
+        "'/site-settings/logo', body);"
+      ],
+      [
+        "get",
+        "'/site-settings/categories');"
+      ],
+      [
+        "put",
+        "`/site-settings/categories/${id}`, payload);"
+      ],
+      [
+        "post",
+        "`/site-settings/categories/${id}/image`, body);"
+      ],
+      [
+        "post",
+        "`/site-settings/categories/${id}/overlay`, body);"
+      ]
+    ]
+  },
+  {
+    "source": "src/services/userService.js",
+    "target": "src/services/userService.js",
+    "lines": 39,
+    "fields": [],
+    "handlers": [],
+    "endpoints": [
+      [
+        "get",
+        "'/users');"
+      ],
+      [
+        "get",
+        "`/users/${id}`);"
+      ],
+      [
+        "post",
+        "'/users', userData);"
+      ],
+      [
+        "put",
+        "`/users/${id}`, userData);"
+      ],
+      [
+        "delete",
+        "`/users/${id}`);"
+      ],
+      [
+        "put",
+        "`/users/${id}/password`, passwordData);"
+      ]
+    ]
+  },
+  {
+    "source": "src/styles/inicio.css",
+    "target": "src/styles/inicio.css",
+    "lines": 852,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/styles/nosotros.css",
+    "target": "src/styles/nosotros.css",
+    "lines": 391,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/utils/categoryForm.js",
+    "target": "src/utils/categoryForm.js",
+    "lines": 48,
+    "fields": [],
+    "handlers": [
+      "validateCategoryName"
+    ],
+    "endpoints": []
+  },
+  {
+    "source": "src/utils/fichaTecnica.js",
+    "target": "src/utils/fichaTecnica.js",
+    "lines": 54,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/utils/formatters.js",
+    "target": "src/utils/formatters.js",
+    "lines": 16,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/utils/imageUtils.js",
+    "target": "src/utils/imageUtils.js",
+    "lines": 81,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/utils/importErrorMessages.js",
+    "target": "src/utils/importErrorMessages.js",
+    "lines": 470,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/utils/index.js",
+    "target": "src/utils/index.js",
+    "lines": 24,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/utils/lazyWithRetry.js",
+    "target": "src/utils/lazyWithRetry.js",
+    "lines": 44,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/utils/mediaUrl.js",
+    "target": "src/utils/mediaUrl.js",
+    "lines": 22,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/utils/performance.js",
+    "target": "src/utils/performance.js",
+    "lines": 302,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/utils/permissions.js",
+    "target": "src/utils/permissions.js",
+    "lines": 133,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/utils/serviceWorker.js",
+    "target": "src/utils/serviceWorker.js",
+    "lines": 228,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  },
+  {
+    "source": "src/utils/slugUtils.js",
+    "target": "src/utils/slugUtils.js",
+    "lines": 72,
+    "fields": [],
+    "handlers": [],
+    "endpoints": []
+  }
+]

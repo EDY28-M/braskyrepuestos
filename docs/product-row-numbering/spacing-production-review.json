@@ -1,0 +1,45 @@
+{
+  "checks": [
+    {
+      "role": "Administrador",
+      "gap": 18,
+      "widths": [
+        {
+          "width": 390,
+          "table": 348,
+          "container": 348,
+          "gap": 18
+        },
+        {
+          "width": 320,
+          "table": 278,
+          "container": 278,
+          "gap": 18
+        }
+      ],
+      "header": "#",
+      "publicationNote": true
+    },
+    {
+      "role": "Vendedor",
+      "gap": 18,
+      "widths": [
+        {
+          "width": 390,
+          "table": 348,
+          "container": 348,
+          "gap": 18
+        },
+        {
+          "width": 320,
+          "table": 278,
+          "container": 278,
+          "gap": 18
+        }
+      ],
+      "header": "#",
+      "publicationNote": true
+    }
+  ],
+  "errors": []
+}

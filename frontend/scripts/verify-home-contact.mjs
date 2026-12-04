@@ -1,0 +1,111 @@
+import { chromium, expect } from '@playwright/test'
+import AxeBuilder from '@axe-core/playwright'
+import fs from 'node:fs'
+
+const base = 'http://127.0.0.1:5183'
+const capture = '/tmp/brasky-home-mail-test'
+const output = '/root/proyectos/Brasky/docs/home-company-contact'
+const report = { checks: [], errors: [] }
+const browser = await chromium.launch()
+const check = message => { report.checks.push(message); console.log(message) }
+const emails = () => fs.readdirSync(capture).filter(name => name.endsWith('.eml')).sort((a,b) => fs.statSync(`${capture}/${a}`).mtimeMs - fs.statSync(`${capture}/${b}`).mtimeMs).map(name => fs.readFileSync(`${capture}/${name}`, 'utf8'))
+try {
+  const context = await browser.newContext({ viewport: { width: 1440, height: 1000 } })
+  const api = context.request
+  await expect.poll(async () => { try { return (await api.get(base + '/api/auth/ping')).status() } catch { return 0 } }, { timeout: 20000 }).toBe(200)
+  const invalid = await api.post(base + '/api/contact', { data: { email: 'invalid', message: 'Hi' } })
+  expect(invalid.status()).toBe(400)
+  const page = await context.newPage()
+  page.on('pageerror', error => report.errors.push(error.message))
+  await page.goto(base)
+  await page.addStyleTag({content:'html,body,*{scroll-behavior:auto!important}'})
+  await expect(page.locator('.pf-carousel__skeleton')).toHaveCount(0, {timeout:20000})
+  await expect(page.getByRole('heading', { name: /Somos BRAKSY Repuestos/ })).toBeVisible()
+  await expect(page.locator('.pf-gallery__item')).toHaveCount(3)
+  await page.locator('.pf-company').scrollIntoViewIfNeeded()
+  await page.locator('#boot-splash').waitFor({ state: 'detached' })
+  await page.evaluate(() => document.fonts.ready)
+  await page.waitForFunction(() => [...document.querySelectorAll('.pf-gallery img')].every(img => img.complete && img.naturalWidth > 0))
+  await page.locator('.pf-company').screenshot({ path: `${output}/company-desktop.png` })
+  const form = page.locator('.pf-quick-contact__form')
+  await form.scrollIntoViewIfNeeded()
+  await expect(form.locator('input')).toHaveCount(1)
+  await expect(form.locator('textarea')).toHaveCount(1)
+  await page.getByLabel('Tu correo electrónico', { exact: true }).fill('cliente@example.test')
+  await page.getByLabel('Mensaje', { exact: true }).fill('Necesito información sobre un filtro para mi vehículo.')
+  await page.locator('.pf-quick-contact').screenshot({ path: `${output}/contact-desktop.png` })
+  const violations = await new AxeBuilder({ page }).include('.pf-quick-contact').withTags(['wcag2a', 'wcag2aa', 'wcag21aa']).analyze()
+  expect(violations.violations.map(v => ({ id: v.id, nodes: v.nodes.map(n => n.target) }))).toEqual([])
+  await page.route('**/api/contact', route => route.fulfill({ status: 503, json: { message: 'No se pudo enviar. Inténtalo de nuevo.' } }))
+  await page.getByRole('button', { name: 'Enviar mensaje', exact: true }).click()
+  await expect(page.getByRole('alert')).toContainText('No se pudo enviar')
+  await expect(page.getByLabel('Mensaje', { exact: true })).toHaveValue('Necesito información sobre un filtro para mi vehículo.')
+  await page.unroute('**/api/contact')
+  const submitted = page.waitForResponse(response => response.url().endsWith('/api/contact') && response.request().method() === 'POST')
+  await page.getByRole('button', { name: 'Enviar mensaje', exact: true }).click()
+  const response = await submitted
+  expect(response.status()).toBe(200)
+  expect((await response.json()).deliveryStatus).toBe('sent')
+  await expect(page.getByRole('heading', { name: 'Mensaje enviado', exact: true })).toBeVisible()
+  expect(await page.locator('.pf-mail-success__plane').evaluate(el => getComputedStyle(el).animationName)).toBe('pf-mail-depart')
+  expect(await page.locator('.pf-mail-success').evaluate(el => document.activeElement === el)).toBe(true)
+  await expect.poll(() => emails().length).toBe(1)
+  expect(emails()[0]).toContain('Reply-To: cliente@example.test')
+  await page.locator('.pf-quick-contact').screenshot({ path: `${output}/contact-sent-desktop.png` })
+  check('Email/message-only form, API validation, preserved errors, SMTP delivery, Reply-To, success animation and WCAG')
+
+  for (const width of [390, 320]) {
+    await page.setViewportSize({ width, height: 900 })
+    await page.getByRole('button', { name: 'Enviar otra consulta', exact: true }).click()
+    await expect(page.getByLabel('Mensaje', { exact: true })).toBeEmpty()
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+    await page.locator('.pf-quick-contact').screenshot({ path: `${output}/contact-${width}.png` })
+    await page.locator('.pf-company').screenshot({ path: `${output}/company-${width}.png` })
+    // Show another success state without sending additional emails.
+    await page.route('**/api/contact', route => route.fulfill({ json: { deliveryStatus: 'sent' } }))
+    await page.getByLabel('Mensaje', { exact: true }).fill('Consulta para revisar la animación.')
+    await page.getByRole('button', { name: 'Enviar mensaje', exact: true }).click()
+    await expect(page.locator('.pf-mail-success')).toBeVisible()
+    await page.unroute('**/api/contact')
+  }
+  await page.getByRole('button', { name: 'Enviar otra consulta', exact: true }).click()
+  await page.emulateMedia({ reducedMotion: 'reduce' })
+  fs.writeFileSync(`${capture}/fail`, '')
+  await page.getByLabel('Mensaje', { exact: true }).fill('Consulta pendiente para comprobar la cola de entrega.')
+  await page.getByRole('button', { name: 'Enviar mensaje', exact: true }).click()
+  await expect(page.getByRole('heading', { name: 'Consulta recibida', exact: true })).toBeVisible({ timeout: 20000 })
+  expect(await page.locator('.pf-mail-success__plane').evaluate(el => getComputedStyle(el).display)).toBe('none')
+  const pendingFiles = fs.readdirSync(`${capture}/outbox`).filter(name => name.endsWith('.json'))
+  expect(pendingFiles.length).toBe(1)
+  const encrypted = fs.readFileSync(`${capture}/outbox/${pendingFiles[0]}`, 'utf8')
+  expect(encrypted).not.toContain('cliente@example.test')
+  expect(encrypted).not.toContain('Consulta pendiente')
+  await page.locator('.pf-quick-contact').screenshot({ path: `${output}/contact-queued-mobile.png` })
+  fs.rmSync(`${capture}/fail`)
+  await expect.poll(() => emails().length, { timeout: 45000, intervals: [1000] }).toBe(2)
+  check('Mobile320/390, reduced-motion, honest queued status, encrypted durable spool and background retry')
+
+  const cells = fs.readFileSync('README.md', 'utf8').split('\n').find(line => line.startsWith('| Administrador |')).split('|').map(value => value.trim().replaceAll('`', ''))
+  const auth = await api.post(base + '/api/auth/login', { data: { username: cells[2], password: cells[3] } })
+  expect(auth.status()).toBe(200)
+  const account = await auth.json()
+  const forgot = await api.post(base + '/api/auth/forgot-password', { data: { email: account.email } })
+  expect(forgot.status()).toBe(200)
+  await expect.poll(() => emails().length).toBe(3)
+  // Decode MIME base64 body locally; reset URLs and tokens never enter the report.
+  const resetEmail = emails().find(mail => mail.includes('Recupera')) || emails().at(-1)
+  let body = resetEmail
+  if (/Content-Transfer-Encoding: base64/i.test(body)) body = Buffer.from(body.split(/\r?\n\r?\n/).slice(1).join('\n').replace(/\s/g, ''), 'base64').toString('utf8')
+  else body = body.replace(/=\r?\n/g, '').replace(/=([0-9A-F]{2})/g, (_, h) => String.fromCharCode(parseInt(h, 16)))
+  const tokenMatch = body.match(/reset-password\?token=([A-Za-z0-9_-]+)/)
+  expect(tokenMatch).not.toBeNull()
+  expect(body).toContain(base + '/admin/reset-password?token=')
+  const reset = await api.post(base + '/api/auth/reset-password', { data: { token: tokenMatch[1], newPassword: 'Local!ContactTest735' } })
+  expect(reset.status()).toBe(200)
+  expect((await api.post(base + '/api/auth/reset-password', { data: { token: tokenMatch[1], newPassword: 'Local!ContactTest735' } })).status()).toBe(400)
+  expect((await api.post(base + '/api/auth/login', { data: { username: cells[2], password: 'Local!ContactTest735' } })).status()).toBe(200)
+  check('Recovery email uses Brasky URL, real reset updates password, reset token can only be used once')
+  expect(report.errors).toEqual([])
+  await context.close()
+} catch (error) { report.failure = error.message; process.exitCode = 1 }
+finally { fs.writeFileSync(`${output}/integration-review.json`, JSON.stringify(report, null, 2)); console.log(JSON.stringify(report)); await browser.close() }

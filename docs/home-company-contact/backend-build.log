@@ -1,0 +1,12 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  Brasky.Domain -> /root/proyectos/Brasky/backend/src/Brasky.Domain/bin/Debug/net10.0/Brasky.Domain.dll
+  Brasky.Application -> /root/proyectos/Brasky/backend/src/Brasky.Application/bin/Debug/net10.0/Brasky.Application.dll
+  Brasky.Infrastructure -> /root/proyectos/Brasky/backend/src/Brasky.Infrastructure/bin/Debug/net10.0/Brasky.Infrastructure.dll
+  Brasky.Api -> /root/proyectos/Brasky/backend/src/Brasky.Api/bin/Debug/net10.0/Brasky.Api.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:14.65

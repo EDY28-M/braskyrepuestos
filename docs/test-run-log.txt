@@ -1,0 +1,79 @@
+
+> brasky-frontend@1.0.0 test
+> playwright test
+
+[WebServer] (node:1240371) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] Browserslist: browsers data (caniuse-lite) is 9 months old. Please run:
+[WebServer]   npx update-browserslist-db@latest
+[WebServer]   Why you should do it regularly: https://github.com/browserslist/update-db#readme
+
+Running 15 tests using 1 worker
+
+(node:1240405) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node-22 --trace-warnings ...` to show where the warning was created)
+  ✓   1 tests/e2e/brasky.spec.js:12:1 › login errors, demo fill, role redirect, reload and logout (8.5s)
+  ✓   2 tests/e2e/brasky.spec.js:19:1 › all original admin and public routes render including slugs and redirects (1.2m)
+  ✓   3 tests/e2e/brasky.spec.js:29:1 › product filters, AND search, page size, pagination, publishing and featured (8.4s)
+  ✓   4 tests/e2e/brasky.spec.js:38:1 › category CRUD validates and keeps delete confirmation focus (9.7s)
+  ✓   5 tests/e2e/brasky.spec.js:45:1 › brand CRUD preserves name, state and deletion (9.1s)
+  ✓   6 tests/e2e/brasky.spec.js:50:1 › user CRUD, mismatched password validation and edit role payload (11.0s)
+  ✓   7 tests/e2e/brasky.spec.js:56:1 › create, edit and delete product with codes, image URLs and technical fields (10.6s)
+  ✓   8 tests/e2e/brasky.spec.js:62:1 › Excel export downloads all actual rows and import maps an actual workbook (8.7s)
+  ✓   9 tests/e2e/brasky.spec.js:68:1 › seller has no edit controls and admin routes deny access (7.4s)
+  ✓  10 tests/e2e/brasky.spec.js:72:1 › recovery and reset run against local mail without sending email (6.0s)
+  ✓  11 tests/e2e/brasky.spec.js:77:1 › personalization saves logo, category media and shape through existing endpoints (7.4s)
+  ✓  12 tests/e2e/brasky.spec.js:81:1 › desktop, tablet, mobile drawer, reduced motion and WCAG checks (18.3s)
+  ✓  13 tests/e2e/brasky.spec.js:88:1 › server-side session revocation clears auth and protected query state (12.7s)
+  ✘  14 tests/e2e/brasky.spec.js:94:1 › available products support search, category and accessible detail modal (11.6s)
+(node:1241445) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node-22 --trace-warnings ...` to show where the warning was created)
+  ✓  15 tests/e2e/brasky.spec.js:101:1 › admin hostname retains root and login aliases (4.6s)
+
+
+  1) tests/e2e/brasky.spec.js:94:1 › available products support search, category and accessible detail modal 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+    + Received  + 10
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "id": "color-contrast",
+    +     "nodes": Array [
+    +       Array [
+    +         ".bg-\\[\\#25D366\\]",
+    +       ],
+    +     ],
+    +   },
+    + ]
+
+       8 | async function login(page,account=admin){await page.goto('/admin/login');await page.getByRole('textbox',{name:'Usuario',exact:true}).fill(account.username);await page.locator('#password').fill(account.password);await page.getByRole('button',{name:'Iniciar sesión',exact:true}).click();await page.waitForURL(account.role==='Vendedor'?'**/vendedor/productos':'**/admin/productos');await expect(page.getByRole('heading',{name:'Productos',exact:true})).toBeVisible();}
+       9 | async function apiToken(request,account=admin){const r=await request.post('/api/auth/login',{data:{username:account.username,password:account.password}});expect(r.ok()).toBeTruthy();return(await r.json()).token;}
+    > 10 | async function a11y(page){const r=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze();expect(r.violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)}))).toEqual([]);}
+         |                                                                                                                                                                                            ^
+      11 |
+      12 | test('login errors, demo fill, role redirect, reload and logout',async({page})=>{
+      13 |  await page.goto('/admin/login');await page.locator('#usuario').fill('incorrecto');await page.locator('#password').fill('incorrecto');await page.getByRole('button',{name:'Iniciar sesión',exact:true}).click();await expect(page.getByRole('alert')).toContainText('no son correctos');
+        at a11y (/root/proyectos/Brasky/frontend/tests/e2e/brasky.spec.js:10:188)
+        at /root/proyectos/Brasky/frontend/tests/e2e/brasky.spec.js:98:483
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/brasky-available-products--3365a-and-accessible-detail-modal/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/brasky-available-products--3365a-and-accessible-detail-modal/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/brasky-available-products--3365a-and-accessible-detail-modal/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/brasky-available-products--3365a-and-accessible-detail-modal/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    tests/e2e/brasky.spec.js:94:1 › available products support search, category and accessible detail modal 
+  14 passed (3.6m)

@@ -1,0 +1,154 @@
+{
+  "checked_at_lima": "2026-10-29T10:28:39.575989-05:00",
+  "pages": [
+    {
+      "path": "/",
+      "status": 200,
+      "robots_header": [
+        "index, follow, max-image-preview:large"
+      ],
+      "title": "Repuestos en Lima para veh\u00edculos | BRAKSY Repuestos",
+      "h1": "Repuestos para transporte liviano y pesado",
+      "meta": [
+        {
+          "name": "description",
+          "content": "Repuestos de motor, embrague, caja de cambios y diferencial para veh\u00edculos coreanos, japoneses y chinos. Atenci\u00f3n coordinada en Ate, Lima. Cotiza por WhatsApp."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "canonicals": [
+        "https://braksyrepuestos.com/"
+      ],
+      "ssr": true
+    },
+    {
+      "path": "/repuestos",
+      "status": 200,
+      "robots_header": [
+        "index, follow, max-image-preview:large"
+      ],
+      "title": "Repuestos para veh\u00edculos en Lima | BRAKSY",
+      "h1": "CAT\u00c1LOGO DE REPUESTOS",
+      "meta": [
+        {
+          "name": "description",
+          "content": "Repuestos para veh\u00edculos en Ate, Lima. Busca por nombre, c\u00f3digo o aplicaci\u00f3n, revisa la ficha y cotiza por WhatsApp. Coordina recojo o env\u00edo."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "canonicals": [
+        "https://braksyrepuestos.com/repuestos"
+      ],
+      "ssr": true
+    },
+    {
+      "path": "/repuestos/motor",
+      "status": 200,
+      "robots_header": [
+        "index, follow, max-image-preview:large"
+      ],
+      "title": "Repuestos de Motor en Lima | BRAKSY",
+      "h1": "REPUESTOS MOTOR",
+      "meta": [
+        {
+          "name": "description",
+          "content": "Repuestos de Motor en Ate, Lima. Busca por nombre, c\u00f3digo o aplicaci\u00f3n, revisa la ficha y cotiza por WhatsApp. Coordina recojo o env\u00edo."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "canonicals": [
+        "https://braksyrepuestos.com/repuestos/motor"
+      ],
+      "ssr": true
+    },
+    {
+      "path": "/repuestos/motor/hyundai/filtro-de-aceite-1",
+      "status": 200,
+      "robots_header": [
+        "index, follow, max-image-preview:large"
+      ],
+      "title": "Filtro de aceite Hyundai | BK-00001 | Lima | BRAKSY",
+      "h1": "Filtro de aceite",
+      "meta": [
+        {
+          "name": "description",
+          "content": "Filtro de aceite Hyundai. C\u00f3digo BK-00001. Ref. RP-1001. Filtro de aceite para transporte liviano y pesado. Stock de demostraci\u00f3n de BRAKSY. Cotiza en Ate, Lima."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        }
+      ],
+      "canonicals": [
+        "https://braksyrepuestos.com/repuestos/motor/hyundai/filtro-de-aceite-1"
+      ],
+      "ssr": true
+    }
+  ],
+  "robots_txt": "User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /vendedor\nDisallow: /login\nDisallow: /api/\nAllow: /api/site-settings/images/\n\nSitemap: https://braksyrepuestos.com/sitemap.xml\n",
+  "sitemaps": [
+    {
+      "url": "https://braksyrepuestos.com/sitemap-categories.xml",
+      "urls": 23
+    },
+    {
+      "url": "https://braksyrepuestos.com/sitemap-products.xml",
+      "urls": 14
+    }
+  ],
+  "verified_googlebot_requests": [
+    {
+      "at": "2026-10-28T19:00:09-05:00",
+      "path": "/sitemap-categories.xml",
+      "status": 200
+    },
+    {
+      "at": "2026-10-28T21:18:43-05:00",
+      "path": "/robots.txt",
+      "status": 200
+    },
+    {
+      "at": "2026-10-28T22:29:42-05:00",
+      "path": "/robots.txt",
+      "status": 200
+    },
+    {
+      "at": "2026-10-29T02:57:41-05:00",
+      "path": "/robots.txt",
+      "status": 200
+    },
+    {
+      "at": "2026-10-29T07:16:52-05:00",
+      "path": "/robots.txt",
+      "status": 200
+    },
+    {
+      "at": "2026-10-29T08:46:15-05:00",
+      "path": "/robots.txt",
+      "status": 200
+    },
+    {
+      "at": "2026-10-29T10:19:58-05:00",
+      "path": "/robots.txt",
+      "status": 200
+    }
+  ],
+  "log_scope_note": "Log covers robots and sitemaps only; it cannot establish whether product/home pages were crawled or indexed.",
+  "search_console_user_confirmed": {
+    "inspected_url": "https://braksyrepuestos.com/",
+    "status": "La URL est\u00e1 en Google",
+    "page_indexing": "La p\u00e1gina est\u00e1 indexada",
+    "https": "La p\u00e1gina se sirve a trav\u00e9s de HTTPS",
+    "provenance": "User copied URL Inspection report in chat on 2026-10-29; not retrieved through authenticated tool."
+  },
+  "scope_limit": "Homepage indexing confirmed; no inference that all 37 sitemap URLs are indexed or rank for specific queries."
+}

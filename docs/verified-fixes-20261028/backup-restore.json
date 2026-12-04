@@ -1,0 +1,10 @@
+{
+  "restored_database": "BraskyVerify20261028",
+  "source_backup": "/var/backups/brasky/daily/brasky-20261028T224301700412Z.tar.gz",
+  "counts": {
+    "products": 20,
+    "categories": 5,
+    "brands": 6
+  },
+  "restore_verified": true
+}

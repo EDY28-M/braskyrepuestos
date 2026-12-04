@@ -1,0 +1,187 @@
+{
+  "url": "http://173.249.205.5:8081/",
+  "results": [
+    {
+      "width": 1623,
+      "cards": [
+        {
+          "title": "CALIDAD",
+          "display": "grid",
+          "width": 30,
+          "height": 30,
+          "dx": 0,
+          "dy": 0,
+          "cardDy": 0,
+          "overflow": false
+        },
+        {
+          "title": "MOVIMIENTO",
+          "display": "grid",
+          "width": 30,
+          "height": 30,
+          "dx": 0,
+          "dy": 0,
+          "cardDy": 0,
+          "overflow": false
+        },
+        {
+          "title": "CONFIANZA",
+          "display": "grid",
+          "width": 30,
+          "height": 30,
+          "dx": 0,
+          "dy": 0,
+          "cardDy": 0,
+          "overflow": false
+        },
+        {
+          "title": "CONTIGO",
+          "display": "grid",
+          "width": 30,
+          "height": 30,
+          "dx": 0,
+          "dy": 0,
+          "cardDy": 0,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "cards": [
+        {
+          "title": "CALIDAD",
+          "display": "grid",
+          "width": 30,
+          "height": 30,
+          "dx": 0,
+          "dy": 0,
+          "cardDy": 0,
+          "overflow": false
+        },
+        {
+          "title": "MOVIMIENTO",
+          "display": "grid",
+          "width": 30,
+          "height": 30,
+          "dx": 0,
+          "dy": 0,
+          "cardDy": 0,
+          "overflow": false
+        },
+        {
+          "title": "CONFIANZA",
+          "display": "grid",
+          "width": 30,
+          "height": 30,
+          "dx": 0,
+          "dy": 0,
+          "cardDy": 0,
+          "overflow": false
+        },
+        {
+          "title": "CONTIGO",
+          "display": "grid",
+          "width": 30,
+          "height": 30,
+          "dx": 0,
+          "dy": 0,
+          "cardDy": 0,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "cards": [
+        {
+          "title": "CALIDAD",
+          "display": "grid",
+          "width": 30,
+          "height": 30,
+          "dx": 0,
+          "dy": 0,
+          "cardDy": 0,
+          "overflow": false
+        },
+        {
+          "title": "MOVIMIENTO",
+          "display": "grid",
+          "width": 30,
+          "height": 30,
+          "dx": 0,
+          "dy": 0,
+          "cardDy": 0,
+          "overflow": false
+        },
+        {
+          "title": "CONFIANZA",
+          "display": "grid",
+          "width": 30,
+          "height": 30,
+          "dx": 0,
+          "dy": 0,
+          "cardDy": 0,
+          "overflow": false
+        },
+        {
+          "title": "CONTIGO",
+          "display": "grid",
+          "width": 30,
+          "height": 30,
+          "dx": 0,
+          "dy": 0,
+          "cardDy": 0,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "cards": [
+        {
+          "title": "CALIDAD",
+          "display": "grid",
+          "width": 30,
+          "height": 30,
+          "dx": 0,
+          "dy": 0,
+          "cardDy": 0,
+          "overflow": false
+        },
+        {
+          "title": "MOVIMIENTO",
+          "display": "grid",
+          "width": 30,
+          "height": 30,
+          "dx": 0,
+          "dy": 0,
+          "cardDy": 0,
+          "overflow": false
+        },
+        {
+          "title": "CONFIANZA",
+          "display": "grid",
+          "width": 30,
+          "height": 30,
+          "dx": 0,
+          "dy": 0,
+          "cardDy": 0,
+          "overflow": false
+        },
+        {
+          "title": "CONTIGO",
+          "display": "grid",
+          "width": 30,
+          "height": 30,
+          "dx": 0,
+          "dy": 0,
+          "cardDy": 0,
+          "overflow": false
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "apiStatus": 200
+}

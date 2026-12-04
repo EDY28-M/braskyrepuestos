@@ -1,0 +1,7 @@
+{
+  "checks": [
+    "Production: company photo beside text and gallery grid, contact location/form separated by48px and aligned",
+    "Production mobile320/390,32px separation, form confirmation/restart, scroll restoration and public cache preserved; no real emails sent"
+  ],
+  "errors": []
+}

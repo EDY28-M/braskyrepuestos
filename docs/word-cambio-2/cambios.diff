@@ -1,0 +1,205 @@
+--- antes/src/components/public/CompanySection.jsx
++++ despues/src/components/public/CompanySection.jsx
+@@ -45,8 +45,8 @@
+           <div className="pf-company__story">
+             <h3>Somos BRAKSY Repuestos.<br />Tu vehículo sigue adelante.</h3>
+             <div>
+-              <p>Nos dedicamos a los repuestos para vehículos de uso particular y de trabajo, de transporte liviano y pesado. Atendemos líneas coreanas, japonesas y chinas desde Ate, Lima, con recojo coordinado y envíos a provincias.</p>
+-              <p>Consulta piezas de motor, embrague, caja de cambios y diferencial. Si tienes dudas, comparte el código de la pieza, la marca y el modelo: nuestro equipo te ayuda a confirmar la aplicación y disponibilidad antes de coordinar tu pedido.</p>
++              <p>Nos dedicamos a la importación y venta de repuestos automotrices para vehículos de uso particular, transporte liviano y camiones de carga pesada. Atendemos líneas coreanas, japonesas y, especialmente, marcas de camiones y buses chinos (como Foton, JAC, Yutong, JMC, Hyundai, Mitsubishi, Toyota, Hino e Isuzu).</p>
++              <p>Contamos con un amplio catálogo en componentes de caja de cambios, kits de embrague, diferencial de corona, repuestos de motor, bombas de agua, soportes de cardán, servos de dirección, pines y bocinas. Ofrecemos atención al por mayor y menor con envíos rápidos a todo el Perú y recojo en nuestro almacén en Ate, Lima (Av. Nicolás Ayllón 4331).</p>
+               <a href="#contacto" className="pf-company__contact-link">Conversemos sobre tu repuesto <span aria-hidden="true">→</span></a>
+             </div>
+           </div>
+--- antes/src/components/public/ShippingSection.jsx
++++ despues/src/components/public/ShippingSection.jsx
+@@ -6,9 +6,9 @@
+ import { resolveMediaUrl } from '../../utils/mediaUrl'
+ 
+ const BENEFITS = [
+-  [IconRoute, 'Agencia a tu elección', 'Coordinamos el despacho por la agencia de tu preferencia.'],
+-  [IconShield, 'Confirmamos antes de enviar', 'Verificamos aplicación, precio y disponibilidad de tu repuesto.'],
+-  [IconBox, 'Seguimiento de tu pedido', 'Consulta con el equipo los datos del envío y su seguimiento.']
++  [IconRoute, 'Agencia a tu elección', 'Coordinamos el despacho de tus repuestos mediante la agencia de carga de tu preferencia (como Flores, Marvisur, Shalom o Cruz del Sur) con salidas diarias desde Lima hacia todo el territorio nacional.'],
++  [IconShield, 'Confirmamos compatibilidad antes de enviar', 'Verificamos la aplicación técnica, código, precio y disponibilidad de tu repuesto (Foton, JAC, Yutong, Isuzu, Toyota, etc.) para garantizar que recibas la pieza exacta que tu unidad necesita.'],
++  [IconBox, 'Seguimiento directo de tu pedido', 'Te mantenemos informado en todo momento. Te enviamos la foto de tu mercadería embalada y la guía de remisión de la agencia para que rastrees tu envío hasta que llegue a tu taller.']
+ ]
+ 
+ export default function ShippingSection() {
+@@ -23,7 +23,7 @@
+         </figure>}
+         <div className="pf-shipping__copy">
+           <h2 className="pf-shipping__title" id="pf-envios">De Ate a tu taller.<br />Tú eliges el destino.</h2>
+-          <p className="pf-shipping__lead">Coordinamos el envío de tu repuesto a provincias. Primero confirmamos la pieza; después, la agencia y el despacho contigo.</p>
++          <p className="pf-shipping__lead">Coordinamos el envío de tus repuestos automotrices y componentes para camiones pesados a todas las provincias del Perú. Primero confirmamos la compatibilidad exacta de la pieza con la marca de tu vehículo; después, gestionamos la agencia y el despacho rápido contigo.</p>
+           <div className="pf-shipping__benefits">
+             {BENEFITS.map(([Icon, title, text]) => (
+               <div className="pf-shipping__benefit" key={title}>
+--- antes/src/components/public/QuickContactForm.jsx
++++ despues/src/components/public/QuickContactForm.jsx
+@@ -29,7 +29,7 @@
+   }
+ 
+   return <div className="pf-quick-contact" aria-labelledby="pf-write-title">
+-    <div className="pf-quick-contact__intro"><Mail size={25} aria-hidden="true" /><h3 id="pf-write-title">Escríbenos.<br />Estamos para ayudarte.</h3><p>¿Buscas una pieza o quieres conocer más sobre BRAKSY? Déjanos una consulta breve y te responderemos por correo.</p></div>
++    <div className="pf-quick-contact__intro"><Mail size={25} aria-hidden="true" /><h3 id="pf-write-title">Escríbenos.<br />Estamos para ayudarte.</h3><p>¿Buscas una pieza o quieres conocer más sobre BRAKSY? Déjanos una consulta breve y te responderemos por correo o WhatsApp a la brevedad.</p></div>
+     <div className="pf-quick-contact__panel">
+       {result ? <div className="pf-mail-success" ref={successRef} tabIndex={-1} role="status">
+         <div className="pf-mail-success__visual" aria-hidden="true"><span className="pf-mail-success__plane"><Send size={30} /></span><span className="pf-mail-success__check"><Check size={27} /></span></div>
+--- antes/src/components/public/WhatsAppFab.jsx
++++ despues/src/components/public/WhatsAppFab.jsx
+@@ -1,17 +1,27 @@
++import { useEffect, useState } from 'react'
+ import { BRAND } from '../../app/brand.js'
+ import { IconWhatsApp } from './PublicIcons.jsx'
+ import { whatsappHref } from './contact.js'
+ 
+ export default function WhatsAppFab() {
++  const [labelDismissed, setLabelDismissed] = useState(false)
++  useEffect(() => {
++    const dismissLabel = event => { if (event.key === 'Escape') setLabelDismissed(true) }
++    document.addEventListener('keydown', dismissLabel)
++    return () => document.removeEventListener('keydown', dismissLabel)
++  }, [])
+   return (
+     <a
+       className="pf-wa"
++      data-label-dismissed={labelDismissed || undefined}
+       href={whatsappHref('Hola, quiero cotizar un repuesto.')}
+       target={BRAND.phone ? '_blank' : undefined}
+       rel={BRAND.phone ? 'noopener noreferrer' : undefined}
+-      aria-label="Cotizar por WhatsApp"
+-      title="Cotizar por WhatsApp"
++      aria-label="Escribir al WhatsApp"
++      onMouseEnter={() => setLabelDismissed(false)}
++      onFocus={() => setLabelDismissed(false)}
+     >
++      <span className="pf-wa__label" aria-hidden="true">Escribir al WhatsApp</span>
+       <IconWhatsApp size={31} />
+     </a>
+   )
+--- antes/src/components/public/seoContent.js
++++ despues/src/components/public/seoContent.js
+@@ -1,24 +1,24 @@
+ export const HOME_SEO = [
+   {
+-    title: 'Repuestos para transporte liviano y pesado',
++    title: 'Tus envíos desde Ate, Lima con BRAKSY',
+     paragraphs: [
+-      'Consulta repuestos en Lima para líneas coreanas, japonesas y chinas: motor, embrague, caja de cambios y diferencial. Busca por nombre, código, marca o aplicación y confirma la compatibilidad de la pieza antes de comprar.',
+-      'Si no encuentras el repuesto en el catálogo, envíanos el código o una foto de la pieza. Lo buscamos en nuestro almacén y te confirmamos disponibilidad.'
+-    ]
+-  },
+-  {
+-    title: 'Envíos a provincias desde Ate',
+-    paragraphs: [
+-      'Coordina el envío desde Ate, Lima, por la agencia de tu preferencia. Consulta con el equipo las opciones, el costo y el plazo según tu destino.',
+-      'Coordinamos el envío por WhatsApp, te compartimos el código de seguimiento y acompañamos el pedido hasta que llegue a tu taller o domicilio.'
+-    ]
+-  },
+-  {
+-    title: 'Una empresa en Ate, Lima',
+-    paragraphs: [
+-      'Encuentra repuestos para vehículos de trabajo y uso particular en Av. Nicolás Ayllón 4331, Ate, Lima. Coordina tu visita por WhatsApp.',
+-      'Aceptamos Yape, Plin y transferencia. Para compras por volumen o flotas, escríbenos y armamos una cotización con disponibilidad real.'
+-    ]
++      'En Braksy Repuestos centralizamos toda nuestra operación logística desde nuestro almacén principal en el distrito de Ate, Lima, permitiéndonos despachar de manera rápida y eficiente hacia todas las regiones del país. No importa en qué rincón del Perú se encuentre tu taller o tu unidad, nosotros nos encargamos de que tu repuesto llegue a tiempo.'
++    ],
++    benefits: [
++      {
++        title: 'Despacho diario y seguro',
++        text: 'Procesamos tu pedido al instante y gestionamos la entrega en las agencias de carga más confiables y con mayor cobertura a nivel nacional (como Shalom, Marvisur, Flores, Cruz del Sur, entre otras).'
++      },
++      {
++        title: 'Embalaje garantizado',
++        text: 'Sabemos el valor de tu inversión. Por eso, cada componente mecánico, kit de embrague, servo o pieza de motor se embala y protege cuidadosamente en Ate para asegurar que llegue en perfectas condiciones a su destino.'
++      },
++      {
++        title: 'Seguimiento en tiempo real',
++        text: 'Cero preocupaciones. En cuanto tu mercadería es entregada a la empresa de transportes, te enviamos de inmediato la foto de la guía de remisión y el código de rastreo por WhatsApp para que puedas monitorear el viaje de tu repuesto.'
++      }
++    ],
++    closing: 'Llegamos a todo el Perú. ¡Coordina hoy mismo tus envíos desde Ate, Lima con los especialistas de Braksy!'
+   }
+ ]
+ 
+--- antes/src/components/public/SeoColumns.jsx
++++ despues/src/components/public/SeoColumns.jsx
+@@ -25,6 +25,10 @@
+           <div className="pf-seo__block" key={item.title}>
+             <h2>{item.title}</h2>
+             {item.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
++            {item.benefits?.length > 0 && <ul className="pf-seo__benefits">
++              {item.benefits.map(benefit => <li key={benefit.title}><p><strong>{benefit.title}:</strong> {benefit.text}</p></li>)}
++            </ul>}
++            {item.closing && <p className="pf-seo__closing">{item.closing}</p>}
+           </div>
+         ))}
+       </div>
+--- antes/src/styles/public-funcar.css
++++ despues/src/styles/public-funcar.css
+@@ -1705,9 +1705,28 @@
+ }
+ 
+ .pf-seo__block p {
++  max-width: 75ch;
+   color: #555;
+   font-size: 15px;
+   line-height: 26px;
++}
++
++.pf-site .pf-seo__benefits {
++  display: grid;
++  gap: 16px;
++  margin: 24px 0;
++  padding-left: 20px;
++  list-style: disc;
++  color: var(--pf-blue);
++}
++
++.pf-seo__benefits strong {
++  color: var(--pf-blue);
++  font-weight: 700;
++}
++
++.pf-seo__block .pf-seo__closing {
++  margin-top: 24px;
+ }
+ 
+ .pf-seo__grid {
+@@ -2139,6 +2158,35 @@
+   transform: translateY(-2px);
+ }
+ 
++.pf-wa__label {
++  position: absolute;
++  right: calc(100% + 10px);
++  padding: 10px 14px;
++  border-radius: 8px;
++  background: var(--pf-blue);
++  color: #fff;
++  font-size: 14px;
++  font-weight: 600;
++  line-height: 20px;
++  white-space: nowrap;
++  opacity: 0;
++  visibility: hidden;
++}
++
++.pf-wa__label::after {
++  content: '';
++  position: absolute;
++  top: 0;
++  left: 100%;
++  width: 10px;
++  height: 100%;
++}
++
++.pf-wa:not([data-label-dismissed]):is(:hover, :focus-visible) .pf-wa__label {
++  opacity: 1;
++  visibility: visible;
++}
++
+ .pf-wa svg {
+   width: 31px;
+   height: 31px;

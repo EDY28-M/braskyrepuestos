@@ -1,0 +1,34 @@
+{
+  "mode": "local DNS override; public DNS still pending",
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "title": "BRAKSY Repuestos | Repuestos para transporte liviano y pesado en Lima",
+      "canonical": "https://braksyrepuestos.com/",
+      "overflow": false,
+      "brokenImages": 0
+    },
+    {
+      "path": "/repuestos",
+      "status": 200,
+      "title": "Catálogo | BRAKSY Repuestos",
+      "canonical": "https://braksyrepuestos.com/repuestos",
+      "overflow": false,
+      "brokenImages": 0
+    },
+    {
+      "path": "/admin/login",
+      "status": 200,
+      "title": "Iniciar sesión · BRAKSY",
+      "overflow": false,
+      "brokenImages": 0
+    }
+  ],
+  "api": {
+    "health": 200,
+    "invalidLogin": 401
+  },
+  "www": true,
+  "errors": []
+}

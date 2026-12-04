@@ -1,0 +1,54 @@
+.pf-company__story { display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); align-items:start; gap:72px; max-width:1200px; padding-top:20px; padding-bottom:24px; }
+.pf-company__story h3 { margin:0; color:var(--pf-blue); font-family:var(--pf-heading-font, 'Exo Variable', sans-serif); font-size:clamp(26px,2.1vw,36px); font-weight:750; line-height:1.22; letter-spacing:-.025em; }
+.pf-company__story p { margin:0 0 16px; color:var(--pf-graphite); font-size:15px; line-height:1.8; max-width:65ch; }
+.pf-company__contact-link { display:inline-flex; gap:12px; align-items:center; color:var(--pf-blue); font-size:14px; font-weight:650; text-decoration:underline; text-underline-offset:5px; }
+.pf-quick-contact.pf-container { display:grid; grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); gap:64px; width:calc(100% - 2 * var(--pf-gutter)); max-width:1120px; margin:0 auto 48px; padding:0; align-items:start; }
+.pf-quick-contact__intro > svg { color:var(--pf-red); margin:0 0 16px; }
+.pf-quick-contact__intro h3 { margin:0 0 18px; color:var(--pf-blue); font-family:'Exo Variable',sans-serif; font-size:clamp(28px,2.6vw,38px); font-weight:750; line-height:1.2; letter-spacing:-.025em; }
+.pf-quick-contact__intro p { margin:0; max-width:38ch; color:var(--pf-graphite); font-size:15px; line-height:1.8; }
+.pf-quick-contact__panel { min-width:0; min-height:324px; }
+.pf-quick-contact__form { display:flex; flex-direction:column; gap:18px; }
+.pf-quick-contact__field { min-width:0; display:flex; flex-direction:column; gap:8px; }
+.pf-quick-contact__field label { color:var(--pf-blue); font-size:13px; font-weight:650; }
+.pf-quick-contact__field input,.pf-quick-contact__field textarea { width:100%; min-width:0; padding:12px 14px; border:1px solid #c9cdd1; border-radius:6px; background:#fff; color:#333; font:inherit; font-size:15px; line-height:1.5; }
+.pf-quick-contact__field textarea { resize:vertical; min-height:100px; max-height:240px; }
+.pf-quick-contact__field :is(input,textarea)::placeholder { color:#696b70; opacity:1; }
+.pf-quick-contact__field :is(input,textarea):focus-visible { outline:2px solid var(--pf-blue); outline-offset:2px; }
+.pf-quick-contact__count { color:var(--pf-graphite); font-size:11px; text-align:right; font-variant-numeric:tabular-nums; }
+.pf-quick-contact__submit { display:flex; align-items:center; justify-content:space-between; gap:20px; }
+.pf-quick-contact__submit > span { max-width:27ch; color:var(--pf-graphite); font-size:12px; line-height:1.6; }
+.pf-quick-contact__submit .pf-btn { flex:none; }
+.pf-quick-contact__form button:disabled { opacity:.7; cursor:wait; }
+.pf-quick-contact__error { margin:0; color:#b3131a; font-size:13px; line-height:1.6; }
+.pf-mail-spinner { animation:pf-mail-spin .85s linear infinite; }
+@keyframes pf-mail-spin { to { transform:rotate(360deg); } }
+.pf-mail-success { display:flex; flex-direction:column; align-items:flex-start; min-height:324px; justify-content:center; padding:24px 28px; border-radius:12px; background:var(--pf-soft); outline:none; animation:pf-mail-confirm 240ms cubic-bezier(.23,1,.32,1) both; }
+.pf-mail-success__visual { position:relative; width:56px; height:56px; margin:0 0 16px; border-radius:50%; background:#fff; color:var(--pf-blue); }
+.pf-mail-success__plane,.pf-mail-success__check { position:absolute; inset:0; display:grid; place-items:center; }
+.pf-mail-success__plane { animation:pf-mail-depart 520ms cubic-bezier(.23,1,.32,1) both; }
+.pf-mail-success__check { animation:pf-mail-arrive 240ms 260ms cubic-bezier(.23,1,.32,1) both; }
+.pf-mail-success h4 { margin:0 0 10px; color:var(--pf-blue); font-family:'Exo Variable',sans-serif; font-size:25px; font-weight:750; }
+.pf-mail-success p { margin:0; color:var(--pf-graphite); font-size:14px; line-height:1.75; max-width:46ch; }
+.pf-mail-success__email { margin-top:10px; font-size:13px; font-weight:600; color:var(--pf-blue); overflow-wrap:anywhere; }
+.pf-quick-contact__again { padding:0; margin-top:22px; border:0; background:none; color:var(--pf-blue); text-decoration:underline; text-underline-offset:4px; font:inherit; font-size:13px; cursor:pointer; }
+@keyframes pf-mail-depart { 0% { transform:translate(0,0); opacity:1; } 100% { transform:translate(25px,-24px); opacity:0; } }
+@keyframes pf-mail-arrive { from { transform:scale(.9); opacity:0; } to { transform:scale(1); opacity:1; } }
+@keyframes pf-mail-confirm { from { opacity:0; transform:translateY(6px); } to { opacity:1; transform:translateY(0); } }
+@media(max-width:1000px) { .pf-company__story { gap:32px; } .pf-quick-contact.pf-container { gap:32px; } }
+@media(max-width:740px) {
+ .pf-company__story { grid-template-columns:minmax(0,1fr); gap:20px; padding-top:16px; padding-bottom:16px; }
+ .pf-company__story p { font-size:14px; }
+ .pf-quick-contact.pf-container { width:calc(100% - 48px); grid-template-columns:minmax(0,1fr); gap:28px; margin-bottom:32px; }
+ .pf-quick-contact__intro p { max-width:none; font-size:14px; }
+ .pf-quick-contact__panel { min-height:300px; }
+ .pf-quick-contact__field input,.pf-quick-contact__field textarea { font-size:16px; }
+ .pf-quick-contact__submit { align-items:stretch; flex-direction:column-reverse; gap:14px; }
+ .pf-quick-contact__submit > span { max-width:none; }
+ .pf-mail-success { min-height:300px; padding:24px; }
+}
+@media(prefers-reduced-motion:reduce) {
+ .pf-mail-success { animation:pf-mail-fade 160ms ease both; }
+ .pf-mail-success__plane { display:none; }
+ .pf-mail-success__check { animation:pf-mail-fade 160ms ease both; }
+ @keyframes pf-mail-fade { from { opacity:0; } to { opacity:1; } }
+}

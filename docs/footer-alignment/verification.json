@@ -1,0 +1,29 @@
+[
+  {
+    "width": 2024,
+    "brandMargin": "-36px",
+    "logoBottom": 575.390625,
+    "titleBottom": 575.390625,
+    "logoLoaded": true,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "width": 1000,
+    "brandMargin": "-36px",
+    "logoBottom": 243.671875,
+    "titleBottom": 243.671875,
+    "logoLoaded": true,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "brandMargin": "0px",
+    "logoBottom": 30.328125,
+    "titleBottom": 256.328125,
+    "logoLoaded": true,
+    "overflow": false,
+    "errors": []
+  }
+]

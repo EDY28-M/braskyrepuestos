@@ -1,0 +1,54 @@
+{
+  "cold": {
+    "requests": 41,
+    "cacheHits": 0,
+    "transferredBytes": 2327625
+  },
+  "warm": {
+    "requests": 41,
+    "cacheHits": 41,
+    "transferredBytes": 0
+  },
+  "scroll": {
+    "before": 5029,
+    "after": 5029
+  },
+  "headers": [
+    {
+      "path": "/assets/index-SJCfB2O7.js",
+      "status": 200,
+      "cacheControl": "public, max-age=31536000, immutable",
+      "nosniff": "nosniff"
+    },
+    {
+      "path": "/brands/toyota.svg",
+      "status": 200,
+      "cacheControl": "public, max-age=604800, stale-while-revalidate=86400",
+      "nosniff": "nosniff"
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "cacheControl": "no-cache",
+      "nosniff": "nosniff"
+    },
+    {
+      "path": "/admin/login",
+      "status": 200,
+      "cacheControl": "no-cache",
+      "nosniff": "nosniff"
+    }
+  ],
+  "conditionalStatus": 304,
+  "dataCache": {
+    "queries": [
+      "public-products",
+      "public-categories",
+      "public-brands",
+      "public-featured-products",
+      "public-products"
+    ],
+    "size": 16884
+  },
+  "errors": []
+}

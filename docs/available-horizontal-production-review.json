@@ -1,0 +1,17 @@
+{
+  "checks": [
+    "Horizontal layout served by production against the real API",
+    "Photo and text align at top and bottom; no purchase/consultation/quantity controls",
+    "Image and name open complete product details; Escape restores focus",
+    "Production layout and modal fit mobile390/320",
+    "Public catalogue and real API remain available"
+  ],
+  "errors": [],
+  "actualProductsWithPhotos": 20,
+  "alignment": {
+    "top": 0,
+    "bottom": 0,
+    "fit": "contain"
+  },
+  "modalPhotos": 1
+}

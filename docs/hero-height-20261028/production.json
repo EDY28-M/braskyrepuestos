@@ -1,0 +1,55 @@
+{
+  "base": "https://braksyrepuestos.com",
+  "measurements": [
+    {
+      "viewportWidth": 2560,
+      "width": 2560,
+      "height": 880,
+      "overflow": false,
+      "titleInside": true,
+      "ctaInside": true
+    },
+    {
+      "viewportWidth": 1920,
+      "width": 1920,
+      "height": 806.390625,
+      "overflow": false,
+      "titleInside": true,
+      "ctaInside": true
+    },
+    {
+      "viewportWidth": 1440,
+      "width": 1440,
+      "height": 604.796875,
+      "overflow": false,
+      "titleInside": true,
+      "ctaInside": true
+    },
+    {
+      "viewportWidth": 1024,
+      "width": 1024,
+      "height": 540,
+      "overflow": false,
+      "titleInside": true,
+      "ctaInside": true
+    },
+    {
+      "viewportWidth": 390,
+      "width": 390,
+      "height": 620,
+      "overflow": false,
+      "titleInside": true,
+      "ctaInside": true
+    },
+    {
+      "viewportWidth": 320,
+      "width": 320,
+      "height": 620,
+      "overflow": false,
+      "titleInside": true,
+      "ctaInside": true
+    }
+  ],
+  "allThreeSlidesWork": true,
+  "errors": []
+}

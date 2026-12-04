@@ -1,0 +1,8 @@
+{
+  "checks": [
+    "Production endpoints validate contact and keep recovery response generic without tokens",
+    "Production company copy/gallery, two-field form, WCAG and compiled success animation verified; no real email sent",
+    "Mobile320/390 without overflow, scroll restored on reload, public cache excludes contact data, queued state distinguishes pending delivery"
+  ],
+  "errors": []
+}

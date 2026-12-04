@@ -1,0 +1,46 @@
+{
+  "checks": [
+    "Original BRAKSY dashboard, category bars, publication donut, Geist and neutral theme restored",
+    "Horizontal layout served by production against the real API",
+    "Centered236px sidebar,64px icon rail, flyouts, full width persistence, shared neutral background and responsive layout work",
+    "Photo and text align at top and bottom; no purchase/consultation/quantity controls",
+    "Image and name open complete product details; Escape restores focus",
+    "Production layout and modal fit mobile390/320",
+    "Real mobile drawer opens and closes with focus restored",
+    "Public catalogue and real API remain available"
+  ],
+  "errors": [],
+  "expanded": {
+    "width": 1480,
+    "rail": 236,
+    "gap": 48,
+    "overflow": false,
+    "backgrounds": [
+      "oklch(1 0 0)",
+      "oklch(1 0 0)",
+      "oklch(1 0 0)",
+      "oklch(1 0 0)",
+      "oklch(1 0 0)"
+    ]
+  },
+  "collapsed": {
+    "width": 1480,
+    "rail": 64,
+    "gap": 32,
+    "overflow": false,
+    "backgrounds": [
+      "oklch(1 0 0)",
+      "oklch(1 0 0)",
+      "oklch(1 0 0)",
+      "oklch(1 0 0)",
+      "oklch(1 0 0)"
+    ]
+  },
+  "actualProductsWithPhotos": 20,
+  "alignment": {
+    "top": 0,
+    "bottom": 0,
+    "fit": "contain"
+  },
+  "modalPhotos": 1
+}

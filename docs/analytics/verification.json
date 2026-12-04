@@ -1,0 +1,56 @@
+{
+  "container": "GTM-KKMQM4LD",
+  "gtmResponses": [
+    200
+  ],
+  "publicViews": [
+    {
+      "event": "braksy_page_view",
+      "page_location": "https://braksyrepuestos.com/",
+      "page_path": "/",
+      "page_title": "BRAKSY Repuestos | Repuestos para transporte liviano y pesado en Lima",
+      "page_referrer": "",
+      "gtm.uniqueEventId": 6
+    },
+    {
+      "event": "braksy_page_view",
+      "page_location": "https://braksyrepuestos.com/repuestos",
+      "page_path": "/repuestos",
+      "page_title": "Catálogo | BRAKSY Repuestos",
+      "page_referrer": "https://braksyrepuestos.com/",
+      "gtm.uniqueEventId": 7
+    },
+    {
+      "event": "braksy_page_view",
+      "page_location": "https://braksyrepuestos.com/repuestos/sistema-electrico/toyota/sensor-de-oxigeno-21",
+      "page_path": "/repuestos/sistema-electrico/toyota/sensor-de-oxigeno-21",
+      "page_title": "Sensor de oxígeno | Toyota | SKU BK-00021 | BRAKSY",
+      "page_referrer": "https://braksyrepuestos.com/repuestos",
+      "gtm.uniqueEventId": 8
+    },
+    {
+      "event": "braksy_page_view",
+      "page_location": "https://braksyrepuestos.com/repuestos",
+      "page_path": "/repuestos",
+      "page_title": "Catálogo | BRAKSY Repuestos",
+      "page_referrer": "https://braksyrepuestos.com/repuestos/sistema-electrico/toyota/sensor-de-oxigeno-21",
+      "gtm.uniqueEventId": 9
+    }
+  ],
+  "privateChecks": [
+    {
+      "path": "/admin/login",
+      "tagged": false
+    },
+    {
+      "path": "/admin/reset-password?token=analytics-check",
+      "tagged": false
+    },
+    {
+      "path": "/vendedor/productos",
+      "tagged": false
+    }
+  ],
+  "noScriptVerified": true,
+  "errors": []
+}

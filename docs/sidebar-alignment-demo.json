@@ -1,0 +1,68 @@
+{
+  "environment": "demo",
+  "errors": [],
+  "measurements": [
+    {
+      "mode": "collapsed",
+      "width": 1920,
+      "centers": [
+        283.984375,
+        284,
+        283.984375,
+        284,
+        284,
+        284,
+        284,
+        283.984375,
+        284
+      ],
+      "spread": 0.015625,
+      "overflow": false
+    },
+    {
+      "mode": "expanded",
+      "width": 1920,
+      "centers": [
+        272,
+        272,
+        272,
+        272,
+        272,
+        272
+      ],
+      "spread": 0,
+      "overflow": false
+    },
+    {
+      "mode": "collapsed",
+      "width": 1440,
+      "centers": [
+        214,
+        213.984375,
+        214,
+        214,
+        214,
+        214,
+        214,
+        214,
+        214
+      ],
+      "spread": 0.015625,
+      "overflow": false
+    },
+    {
+      "mode": "expanded",
+      "width": 1440,
+      "centers": [
+        202,
+        202,
+        202,
+        202,
+        202,
+        202
+      ],
+      "spread": 0,
+      "overflow": false
+    }
+  ]
+}

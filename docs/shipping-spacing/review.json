@@ -1,0 +1,78 @@
+[
+  {
+    "width": 1440,
+    "before": {
+      "title": {
+        "top": 32,
+        "bottom": 114
+      },
+      "lead": {
+        "top": 128,
+        "bottom": 180
+      },
+      "photo": {
+        "top": 200,
+        "bottom": 470
+      },
+      "titleToText": 14,
+      "textToImage": 20,
+      "overflow": false
+    },
+    "after": {
+      "title": {
+        "top": 32,
+        "bottom": 114
+      },
+      "lead": {
+        "top": 128,
+        "bottom": 180
+      },
+      "photo": {
+        "top": 200,
+        "bottom": 470
+      },
+      "titleToText": 14,
+      "textToImage": 20,
+      "overflow": false
+    },
+    "errors": []
+  },
+  {
+    "width": 390,
+    "before": {
+      "title": {
+        "top": 16,
+        "bottom": 62
+      },
+      "lead": {
+        "top": 70,
+        "bottom": 130
+      },
+      "photo": {
+        "top": 142,
+        "bottom": 362
+      },
+      "titleToText": 8,
+      "textToImage": 12,
+      "overflow": false
+    },
+    "after": {
+      "title": {
+        "top": 16,
+        "bottom": 62
+      },
+      "lead": {
+        "top": 70,
+        "bottom": 130
+      },
+      "photo": {
+        "top": 142,
+        "bottom": 362
+      },
+      "titleToText": 8,
+      "textToImage": 12,
+      "overflow": false
+    },
+    "errors": []
+  }
+]

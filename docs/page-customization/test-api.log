@@ -1,0 +1,873 @@
+info: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[62]
+      User profile is available. Using '/root/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/auth/ping - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.AuthController.Ping (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Ping", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Ping() on controller Brasky.Api.Controllers.AuthController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.AuthController.Ping (Brasky.Api) in 70.4753ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.AuthController.Ping (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/auth/ping - 200 - application/json;+charset=utf-8 261.8544ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://127.0.0.1:5082/api/auth/login - application/json 51
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.AuthController.Login (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Brasky.Application.DTOs.Auth.LoginRequest, System.Threading.CancellationToken) on controller Brasky.Api.Controllers.AuthController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'Brasky.Application.DTOs.Auth.LoginResponse'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.AuthController.Login (Brasky.Api) in 1886.0917ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.AuthController.Login (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://127.0.0.1:5082/api/auth/login - 200 - application/json;+charset=utf-8 1922.5683ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://127.0.0.1:5082/api/auth/login - application/json 53
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.AuthController.Login (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Brasky.Application.DTOs.Auth.LoginRequest, System.Threading.CancellationToken) on controller Brasky.Api.Controllers.AuthController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'Brasky.Application.DTOs.Auth.LoginResponse'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.AuthController.Login (Brasky.Api) in 534.982ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.AuthController.Login (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://127.0.0.1:5082/api/auth/login - 200 - application/json;+charset=utf-8 543.5069ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.SiteSettingsController.Get (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Get", controller = "SiteSettings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Get(System.Threading.CancellationToken) on controller Brasky.Api.Controllers.SiteSettingsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'Brasky.Application.DTOs.SiteSettings.SiteSettingsDto'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.SiteSettingsController.Get (Brasky.Api) in 68.2326ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.SiteSettingsController.Get (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings - 200 - application/json;+charset=utf-8 146.0914ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings - - -
+info: Microsoft.AspNetCore.Authorization.DefaultAuthorizationService[2]
+      Authorization failed. These requirements were not met:
+      RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Administrador)
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[12]
+      AuthenticationScheme: Bearer was challenged.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings - 401 0 - 8.8491ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings - - -
+info: Microsoft.AspNetCore.Authorization.DefaultAuthorizationService[2]
+      Authorization failed. These requirements were not met:
+      RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Administrador)
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[13]
+      AuthenticationScheme: Bearer was forbidden.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings - 403 0 - 5.7532ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 PUT http://127.0.0.1:5082/api/site-settings - application/json 1610
+info: Microsoft.AspNetCore.Authorization.DefaultAuthorizationService[2]
+      Authorization failed. These requirements were not met:
+      RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Administrador)
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[13]
+      AuthenticationScheme: Bearer was forbidden.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 PUT http://127.0.0.1:5082/api/site-settings - 403 0 - 1.3295ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://127.0.0.1:5082/api/site-settings/images - multipart/form-data;+boundary=----WebKitFormBoundary97ON6ZeMRuC4jR8w 13529
+info: Microsoft.AspNetCore.Authorization.DefaultAuthorizationService[2]
+      Authorization failed. These requirements were not met:
+      RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Administrador)
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[13]
+      AuthenticationScheme: Bearer was forbidden.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://127.0.0.1:5082/api/site-settings/images - 403 0 - 1.1259ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://127.0.0.1:5082/api/site-settings/images - multipart/form-data;+boundary=----WebKitFormBoundaryL9FPNT9i9li32N3y 13529
+info: Microsoft.AspNetCore.Authorization.DefaultAuthorizationService[2]
+      Authorization failed. These requirements were not met:
+      RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Administrador)
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[12]
+      AuthenticationScheme: Bearer was challenged.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://127.0.0.1:5082/api/site-settings/images - 401 0 - 2.5705ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://127.0.0.1:5082/api/site-settings/images - multipart/form-data;+boundary=----WebKitFormBoundaryFAbp5ihO8kHOAau2 230
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.SiteSettingsController.Upload (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Upload", controller = "SiteSettings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Upload(Microsoft.AspNetCore.Http.IFormFile, System.Threading.CancellationToken) on controller Brasky.Api.Controllers.SiteSettingsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.SiteSettingsController.Upload (Brasky.Api) in 20.8178ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.SiteSettingsController.Upload (Brasky.Api)'
+warn: Brasky.Api.Middleware.ExceptionHandlingMiddleware[0]
+      Error controlado en /api/site-settings/images: Sube una imagen PNG, JPG o WebP válida.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://127.0.0.1:5082/api/site-settings/images - 400 - application/json;+charset=utf-8 41.0476ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 PUT http://127.0.0.1:5082/api/site-settings - application/json 1607
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.SiteSettingsController.Update (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Update", controller = "SiteSettings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Update(Brasky.Application.DTOs.SiteSettings.SaveSiteSettingsRequest, System.Threading.CancellationToken) on controller Brasky.Api.Controllers.SiteSettingsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.SiteSettingsController.Update (Brasky.Api) in 25.5895ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.SiteSettingsController.Update (Brasky.Api)'
+warn: Brasky.Api.Middleware.ExceptionHandlingMiddleware[0]
+      Error controlado en /api/site-settings: La página cambió en otra sesión. Recarga los ajustes antes de guardar.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 PUT http://127.0.0.1:5082/api/site-settings - 409 - application/json;+charset=utf-8 37.8901ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 PUT http://127.0.0.1:5082/api/site-settings - application/json 1619
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.SiteSettingsController.Update (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Update", controller = "SiteSettings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Update(Brasky.Application.DTOs.SiteSettings.SaveSiteSettingsRequest, System.Threading.CancellationToken) on controller Brasky.Api.Controllers.SiteSettingsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.SiteSettingsController.Update (Brasky.Api) in 5.0429ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.SiteSettingsController.Update (Brasky.Api)'
+warn: Brasky.Api.Middleware.ExceptionHandlingMiddleware[0]
+      Error controlado en /api/site-settings: El destino del banner debe ser una ruta de la página, por ejemplo /repuestos o /#envios.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 PUT http://127.0.0.1:5082/api/site-settings - 400 - application/json;+charset=utf-8 6.8145ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 PUT http://127.0.0.1:5082/api/site-settings - application/json 1607
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.SiteSettingsController.Update (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Update", controller = "SiteSettings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Update(Brasky.Application.DTOs.SiteSettings.SaveSiteSettingsRequest, System.Threading.CancellationToken) on controller Brasky.Api.Controllers.SiteSettingsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.SiteSettingsController.Update (Brasky.Api) in 4.7768ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.SiteSettingsController.Update (Brasky.Api)'
+warn: Brasky.Api.Middleware.ExceptionHandlingMiddleware[0]
+      Error controlado en /api/site-settings: Selecciona una imagen subida desde Personalización de página.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 PUT http://127.0.0.1:5082/api/site-settings - 400 - application/json;+charset=utf-8 6.0434ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings/public - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.SiteSettingsController.GetPublic (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/products/public/categories - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.ProductsController.GetPublicCategories (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "GetPublic", controller = "SiteSettings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPublic(System.Threading.CancellationToken) on controller Brasky.Api.Controllers.SiteSettingsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'Brasky.Application.DTOs.SiteSettings.SiteSettingsDto'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.SiteSettingsController.GetPublic (Brasky.Api) in 22.2528ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.SiteSettingsController.GetPublic (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings/public - 200 - application/json;+charset=utf-8 81.7484ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/products/public/featured?page=1&pageSize=20 - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/products/public/brands - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.ProductsController.GetPublicBrands (Brasky.Api)'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.ProductsController.GetPublicFeatured (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "GetPublicCategories", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPublicCategories(Brasky.Application.Services.CategoryService, System.Threading.CancellationToken) on controller Brasky.Api.Controllers.ProductsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "GetPublicBrands", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPublicBrands(Brasky.Application.Services.BrandService, System.Threading.CancellationToken) on controller Brasky.Api.Controllers.ProductsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "GetPublicFeatured", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPublicFeatured(Int32, Int32, System.Threading.CancellationToken) on controller Brasky.Api.Controllers.ProductsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Brasky.Application.DTOs.Brands.BrandDto, Brasky.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.ProductsController.GetPublicBrands (Brasky.Api) in 295.7856ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.ProductsController.GetPublicBrands (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/products/public/brands - 200 - application/json;+charset=utf-8 333.4433ms
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Brasky.Application.DTOs.Categories.CategoryDto, Brasky.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.ProductsController.GetPublicCategories (Brasky.Api) in 400.2229ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.ProductsController.GetPublicCategories (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/products/public/categories - 200 - application/json;+charset=utf-8 536.8646ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/products/public/active?page=1&pageSize=8&brandIds=5 - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.ProductsController.GetPublicActive (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "GetPublicActive", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPublicActive(Int32, Int32, System.String, System.Nullable`1[System.Int32], System.String, System.Threading.CancellationToken) on controller Brasky.Api.Controllers.ProductsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'Brasky.Application.Common.PagedResult`1[[Brasky.Application.DTOs.Products.ProductDto, Brasky.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/products/public/active?page=1&pageSize=8&categoryId=1 - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.ProductsController.GetPublicActive (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "GetPublicActive", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPublicActive(Int32, Int32, System.String, System.Nullable`1[System.Int32], System.String, System.Threading.CancellationToken) on controller Brasky.Api.Controllers.ProductsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.ProductsController.GetPublicFeatured (Brasky.Api) in 772.9022ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.ProductsController.GetPublicFeatured (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/products/public/featured?page=1&pageSize=20 - 200 - application/json;+charset=utf-8 814.4842ms
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'Brasky.Application.Common.PagedResult`1[[Brasky.Application.DTOs.Products.ProductDto, Brasky.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.ProductsController.GetPublicActive (Brasky.Api) in 219.1747ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.ProductsController.GetPublicActive (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/products/public/active?page=1&pageSize=8&categoryId=1 - 200 - application/json;+charset=utf-8 220.0489ms
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'Brasky.Application.Common.PagedResult`1[[Brasky.Application.DTOs.Products.ProductDto, Brasky.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.ProductsController.GetPublicActive (Brasky.Api) in 525.4885ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.ProductsController.GetPublicActive (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/products/public/active?page=1&pageSize=8&brandIds=5 - 200 - application/json;+charset=utf-8 588.2024ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/products?_t=1793032617707 - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.ProductsController.GetAll (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "GetAll", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll(System.Threading.CancellationToken) on controller Brasky.Api.Controllers.ProductsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Brasky.Application.DTOs.Products.ProductDto, Brasky.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.ProductsController.GetAll (Brasky.Api) in 390.699ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.ProductsController.GetAll (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/products?_t=1793032617707 - 200 - application/json;+charset=utf-8 424.1717ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/products/recent?limit=10&_t=1793032619171 - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.ProductsController.GetRecent (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/categories?_t=1793032619172 - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.CategoriesController.GetAll (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/nombremarcas?_t=1793032619173 - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.BrandsController.GetAll (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/categories?_t=1793032619174 - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.CategoriesController.GetAll (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/nombremarcas?_t=1793032619175 - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.BrandsController.GetAll (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "GetRecent", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetRecent(Int32, System.Threading.CancellationToken) on controller Brasky.Api.Controllers.ProductsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "GetAll", controller = "Categories"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll(System.Threading.CancellationToken) on controller Brasky.Api.Controllers.CategoriesController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "GetAll", controller = "Brands"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll(System.Threading.CancellationToken) on controller Brasky.Api.Controllers.BrandsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "GetAll", controller = "Categories"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll(System.Threading.CancellationToken) on controller Brasky.Api.Controllers.CategoriesController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Brasky.Application.DTOs.Products.ProductDto, Brasky.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.ProductsController.GetRecent (Brasky.Api) in 47.8517ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.ProductsController.GetRecent (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "GetAll", controller = "Brands"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll(System.Threading.CancellationToken) on controller Brasky.Api.Controllers.BrandsController (Brasky.Api).
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/products/recent?limit=10&_t=1793032619171 - 200 - application/json;+charset=utf-8 63.0592ms
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Brasky.Application.DTOs.Categories.CategoryDto, Brasky.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.CategoriesController.GetAll (Brasky.Api) in 46.7779ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.CategoriesController.GetAll (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/categories?_t=1793032619174 - 200 - application/json;+charset=utf-8 106.1266ms
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Brasky.Application.DTOs.Brands.BrandDto, Brasky.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.BrandsController.GetAll (Brasky.Api) in 55.1052ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.BrandsController.GetAll (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/nombremarcas?_t=1793032619175 - 200 - application/json;+charset=utf-8 115.3619ms
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Brasky.Application.DTOs.Categories.CategoryDto, Brasky.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.CategoriesController.GetAll (Brasky.Api) in 82.1988ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.CategoriesController.GetAll (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/categories?_t=1793032619172 - 200 - application/json;+charset=utf-8 131.5575ms
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Brasky.Application.DTOs.Brands.BrandDto, Brasky.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.BrandsController.GetAll (Brasky.Api) in 93.301ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.BrandsController.GetAll (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/nombremarcas?_t=1793032619173 - 200 - application/json;+charset=utf-8 148.0770ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings?_t=1793032620079 - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.SiteSettingsController.Get (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Get", controller = "SiteSettings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Get(System.Threading.CancellationToken) on controller Brasky.Api.Controllers.SiteSettingsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'Brasky.Application.DTOs.SiteSettings.SiteSettingsDto'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.SiteSettingsController.Get (Brasky.Api) in 8.8278ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.SiteSettingsController.Get (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings?_t=1793032620079 - 200 - application/json;+charset=utf-8 10.1895ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://127.0.0.1:5082/api/site-settings/images - multipart/form-data;+boundary=----WebKitFormBoundary6lTbaWA2bxptlB9M 94725
+info: Microsoft.AspNetCore.Cors.Infrastructure.CorsService[4]
+      CORS policy execution successful.
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.SiteSettingsController.Upload (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Upload", controller = "SiteSettings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Upload(Microsoft.AspNetCore.Http.IFormFile, System.Threading.CancellationToken) on controller Brasky.Api.Controllers.SiteSettingsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type '<>f__AnonymousType6`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.SiteSettingsController.Upload (Brasky.Api) in 21.0661ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.SiteSettingsController.Upload (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://127.0.0.1:5082/api/site-settings/images - 200 - application/json;+charset=utf-8 34.5688ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings/images/e319f4778f224f2287ee17e789429e9d.webp - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Image", controller = "SiteSettings"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Image(System.String) on controller Brasky.Api.Controllers.SiteSettingsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.PhysicalFileResultExecutor[1]
+      Executing PhysicalFileResult, sending file '/tmp/brasky-customization-test-images/e319f4778f224f2287ee17e789429e9d.webp' with download name '' ...
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api) in 45.1282ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings/images/e319f4778f224f2287ee17e789429e9d.webp - 200 94540 image/webp 48.0109ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://127.0.0.1:5082/api/site-settings/images - multipart/form-data;+boundary=----WebKitFormBoundaryLswUGVbNnsE3zDyu 102307
+info: Microsoft.AspNetCore.Cors.Infrastructure.CorsService[4]
+      CORS policy execution successful.
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.SiteSettingsController.Upload (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Upload", controller = "SiteSettings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Upload(Microsoft.AspNetCore.Http.IFormFile, System.Threading.CancellationToken) on controller Brasky.Api.Controllers.SiteSettingsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type '<>f__AnonymousType6`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.SiteSettingsController.Upload (Brasky.Api) in 38.5096ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.SiteSettingsController.Upload (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://127.0.0.1:5082/api/site-settings/images - 200 - application/json;+charset=utf-8 40.2110ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings/images/6443707634644599a8531be5472fdbdb.webp - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Image", controller = "SiteSettings"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Image(System.String) on controller Brasky.Api.Controllers.SiteSettingsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.PhysicalFileResultExecutor[1]
+      Executing PhysicalFileResult, sending file '/tmp/brasky-customization-test-images/6443707634644599a8531be5472fdbdb.webp' with download name '' ...
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api) in 2.2768ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings/images/6443707634644599a8531be5472fdbdb.webp - 200 102122 image/webp 2.9823ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://127.0.0.1:5082/api/site-settings/images - multipart/form-data;+boundary=----WebKitFormBoundaryWtMF2M9zJcQz3vQa 102307
+info: Microsoft.AspNetCore.Cors.Infrastructure.CorsService[4]
+      CORS policy execution successful.
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.SiteSettingsController.Upload (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Upload", controller = "SiteSettings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Upload(Microsoft.AspNetCore.Http.IFormFile, System.Threading.CancellationToken) on controller Brasky.Api.Controllers.SiteSettingsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type '<>f__AnonymousType6`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.SiteSettingsController.Upload (Brasky.Api) in 4.7493ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.SiteSettingsController.Upload (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://127.0.0.1:5082/api/site-settings/images - 200 - application/json;+charset=utf-8 8.4450ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings/images/573d788b28fe4b70a930c3d60b850da7.webp - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Image", controller = "SiteSettings"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Image(System.String) on controller Brasky.Api.Controllers.SiteSettingsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.PhysicalFileResultExecutor[1]
+      Executing PhysicalFileResult, sending file '/tmp/brasky-customization-test-images/573d788b28fe4b70a930c3d60b850da7.webp' with download name '' ...
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api) in 2.6182ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings/images/573d788b28fe4b70a930c3d60b850da7.webp - 200 102122 image/webp 3.7912ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://127.0.0.1:5082/api/site-settings/images - multipart/form-data;+boundary=----WebKitFormBoundarysvtZnVZAAOfl3ZSy 94725
+info: Microsoft.AspNetCore.Cors.Infrastructure.CorsService[4]
+      CORS policy execution successful.
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.SiteSettingsController.Upload (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Upload", controller = "SiteSettings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Upload(Microsoft.AspNetCore.Http.IFormFile, System.Threading.CancellationToken) on controller Brasky.Api.Controllers.SiteSettingsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type '<>f__AnonymousType6`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.SiteSettingsController.Upload (Brasky.Api) in 3.8635ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.SiteSettingsController.Upload (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://127.0.0.1:5082/api/site-settings/images - 200 - application/json;+charset=utf-8 5.9485ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings/images/baf79080c1fd4ec3bd4ef0b8de28ad70.webp - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Image", controller = "SiteSettings"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Image(System.String) on controller Brasky.Api.Controllers.SiteSettingsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.PhysicalFileResultExecutor[1]
+      Executing PhysicalFileResult, sending file '/tmp/brasky-customization-test-images/baf79080c1fd4ec3bd4ef0b8de28ad70.webp' with download name '' ...
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api) in 0.8711ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings/images/baf79080c1fd4ec3bd4ef0b8de28ad70.webp - 200 94540 image/webp 3.3197ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://127.0.0.1:5082/api/site-settings/images - multipart/form-data;+boundary=----WebKitFormBoundary4MtdAr6DiDElV0Gr 77625
+info: Microsoft.AspNetCore.Cors.Infrastructure.CorsService[4]
+      CORS policy execution successful.
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.SiteSettingsController.Upload (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Upload", controller = "SiteSettings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Upload(Microsoft.AspNetCore.Http.IFormFile, System.Threading.CancellationToken) on controller Brasky.Api.Controllers.SiteSettingsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type '<>f__AnonymousType6`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.SiteSettingsController.Upload (Brasky.Api) in 1.8447ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.SiteSettingsController.Upload (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://127.0.0.1:5082/api/site-settings/images - 200 - application/json;+charset=utf-8 3.5366ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings/images/b8f3771ac6e44fb9b2edff0222f0d4cd.webp - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Image", controller = "SiteSettings"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Image(System.String) on controller Brasky.Api.Controllers.SiteSettingsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.PhysicalFileResultExecutor[1]
+      Executing PhysicalFileResult, sending file '/tmp/brasky-customization-test-images/b8f3771ac6e44fb9b2edff0222f0d4cd.webp' with download name '' ...
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api) in 0.8946ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings/images/b8f3771ac6e44fb9b2edff0222f0d4cd.webp - 200 77440 image/webp 1.2552ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://127.0.0.1:5082/api/site-settings/images - multipart/form-data;+boundary=----WebKitFormBoundarytCiubmuFYA1HXJgY 9127
+info: Microsoft.AspNetCore.Cors.Infrastructure.CorsService[4]
+      CORS policy execution successful.
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.SiteSettingsController.Upload (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Upload", controller = "SiteSettings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Upload(Microsoft.AspNetCore.Http.IFormFile, System.Threading.CancellationToken) on controller Brasky.Api.Controllers.SiteSettingsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type '<>f__AnonymousType6`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.SiteSettingsController.Upload (Brasky.Api) in 1.2289ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.SiteSettingsController.Upload (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://127.0.0.1:5082/api/site-settings/images - 200 - application/json;+charset=utf-8 3.1972ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings/images/45588f6159dd410bb608ba2f2ebf1be6.webp - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Image", controller = "SiteSettings"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Image(System.String) on controller Brasky.Api.Controllers.SiteSettingsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.PhysicalFileResultExecutor[1]
+      Executing PhysicalFileResult, sending file '/tmp/brasky-customization-test-images/45588f6159dd410bb608ba2f2ebf1be6.webp' with download name '' ...
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api) in 0.5256ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings/images/45588f6159dd410bb608ba2f2ebf1be6.webp - 200 8942 image/webp 0.8575ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 PUT http://127.0.0.1:5082/api/site-settings - application/json 1676
+info: Microsoft.AspNetCore.Cors.Infrastructure.CorsService[4]
+      CORS policy execution successful.
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.SiteSettingsController.Update (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Update", controller = "SiteSettings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Update(Brasky.Application.DTOs.SiteSettings.SaveSiteSettingsRequest, System.Threading.CancellationToken) on controller Brasky.Api.Controllers.SiteSettingsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'Brasky.Application.DTOs.SiteSettings.SiteSettingsDto'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.SiteSettingsController.Update (Brasky.Api) in 164.6414ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.SiteSettingsController.Update (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 PUT http://127.0.0.1:5082/api/site-settings - 200 - application/json;+charset=utf-8 166.5373ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings/public - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.SiteSettingsController.GetPublic (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "GetPublic", controller = "SiteSettings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPublic(System.Threading.CancellationToken) on controller Brasky.Api.Controllers.SiteSettingsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'Brasky.Application.DTOs.SiteSettings.SiteSettingsDto'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.SiteSettingsController.GetPublic (Brasky.Api) in 3.6932ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.SiteSettingsController.GetPublic (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings/public - 200 - application/json;+charset=utf-8 4.4310ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings/images/45588f6159dd410bb608ba2f2ebf1be6.webp - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Image", controller = "SiteSettings"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Image(System.String) on controller Brasky.Api.Controllers.SiteSettingsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.PhysicalFileResultExecutor[1]
+      Executing PhysicalFileResult, sending file '/tmp/brasky-customization-test-images/45588f6159dd410bb608ba2f2ebf1be6.webp' with download name '' ...
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api) in 2.2901ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings/images/45588f6159dd410bb608ba2f2ebf1be6.webp - 200 8942 image/webp 2.6076ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings/images/45588f6159dd410bb608ba2f2ebf1be6.webp - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Image", controller = "SiteSettings"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Image(System.String) on controller Brasky.Api.Controllers.SiteSettingsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.PhysicalFileResultExecutor[1]
+      Executing PhysicalFileResult, sending file '/tmp/brasky-customization-test-images/45588f6159dd410bb608ba2f2ebf1be6.webp' with download name '' ...
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api) in 1.972ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings/images/45588f6159dd410bb608ba2f2ebf1be6.webp - 304 - - 2.3748ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings/images/45588f6159dd410bb608ba2f2ebf1be6.webp - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Image", controller = "SiteSettings"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Image(System.String) on controller Brasky.Api.Controllers.SiteSettingsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.PhysicalFileResultExecutor[1]
+      Executing PhysicalFileResult, sending file '/tmp/brasky-customization-test-images/45588f6159dd410bb608ba2f2ebf1be6.webp' with download name '' ...
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api) in 0.5056ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings/images/45588f6159dd410bb608ba2f2ebf1be6.webp - 200 8942 image/webp 0.9328ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings/images/e319f4778f224f2287ee17e789429e9d.webp - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Image", controller = "SiteSettings"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Image(System.String) on controller Brasky.Api.Controllers.SiteSettingsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.PhysicalFileResultExecutor[1]
+      Executing PhysicalFileResult, sending file '/tmp/brasky-customization-test-images/e319f4778f224f2287ee17e789429e9d.webp' with download name '' ...
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api) in 0.8311ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings/images/e319f4778f224f2287ee17e789429e9d.webp - 200 94540 image/webp 1.2085ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings/images/573d788b28fe4b70a930c3d60b850da7.webp - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Image", controller = "SiteSettings"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Image(System.String) on controller Brasky.Api.Controllers.SiteSettingsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.PhysicalFileResultExecutor[1]
+      Executing PhysicalFileResult, sending file '/tmp/brasky-customization-test-images/573d788b28fe4b70a930c3d60b850da7.webp' with download name '' ...
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api) in 0.9997ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings/images/573d788b28fe4b70a930c3d60b850da7.webp - 200 102122 image/webp 1.3337ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings/images/6443707634644599a8531be5472fdbdb.webp - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Image", controller = "SiteSettings"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Image(System.String) on controller Brasky.Api.Controllers.SiteSettingsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.PhysicalFileResultExecutor[1]
+      Executing PhysicalFileResult, sending file '/tmp/brasky-customization-test-images/6443707634644599a8531be5472fdbdb.webp' with download name '' ...
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api) in 8.5269ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings/images/6443707634644599a8531be5472fdbdb.webp - 200 102122 image/webp 9.0083ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings/images/baf79080c1fd4ec3bd4ef0b8de28ad70.webp - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Image", controller = "SiteSettings"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Image(System.String) on controller Brasky.Api.Controllers.SiteSettingsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.PhysicalFileResultExecutor[1]
+      Executing PhysicalFileResult, sending file '/tmp/brasky-customization-test-images/baf79080c1fd4ec3bd4ef0b8de28ad70.webp' with download name '' ...
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api) in 0.8913ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.SiteSettingsController.Image (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings/images/baf79080c1fd4ec3bd4ef0b8de28ad70.webp - 200 94540 image/webp 1.1752ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/products/public/active?page=1&pageSize=8&categoryId=1 - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.ProductsController.GetPublicActive (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "GetPublicActive", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPublicActive(Int32, Int32, System.String, System.Nullable`1[System.Int32], System.String, System.Threading.CancellationToken) on controller Brasky.Api.Controllers.ProductsController (Brasky.Api).
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/products/public/categories - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.ProductsController.GetPublicCategories (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "GetPublicCategories", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPublicCategories(Brasky.Application.Services.CategoryService, System.Threading.CancellationToken) on controller Brasky.Api.Controllers.ProductsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Brasky.Application.DTOs.Categories.CategoryDto, Brasky.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.ProductsController.GetPublicCategories (Brasky.Api) in 9.6552ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.ProductsController.GetPublicCategories (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/products/public/categories - 200 - application/json;+charset=utf-8 10.0873ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/products/public/featured?page=1&pageSize=20 - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.ProductsController.GetPublicFeatured (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/products/public/active?page=1&pageSize=8&brandIds=5 - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.ProductsController.GetPublicActive (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "GetPublicActive", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPublicActive(Int32, Int32, System.String, System.Nullable`1[System.Int32], System.String, System.Threading.CancellationToken) on controller Brasky.Api.Controllers.ProductsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "GetPublicFeatured", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPublicFeatured(Int32, Int32, System.Threading.CancellationToken) on controller Brasky.Api.Controllers.ProductsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'Brasky.Application.Common.PagedResult`1[[Brasky.Application.DTOs.Products.ProductDto, Brasky.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.ProductsController.GetPublicActive (Brasky.Api) in 24.569ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.ProductsController.GetPublicActive (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/products/public/active?page=1&pageSize=8&categoryId=1 - 200 - application/json;+charset=utf-8 24.9254ms
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'Brasky.Application.Common.PagedResult`1[[Brasky.Application.DTOs.Products.ProductDto, Brasky.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.ProductsController.GetPublicFeatured (Brasky.Api) in 11.3067ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.ProductsController.GetPublicFeatured (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/products/public/featured?page=1&pageSize=20 - 200 - application/json;+charset=utf-8 15.9253ms
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'Brasky.Application.Common.PagedResult`1[[Brasky.Application.DTOs.Products.ProductDto, Brasky.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/products/public/brands - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.ProductsController.GetPublicBrands (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.ProductsController.GetPublicActive (Brasky.Api) in 14.7603ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.ProductsController.GetPublicActive (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "GetPublicBrands", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPublicBrands(Brasky.Application.Services.BrandService, System.Threading.CancellationToken) on controller Brasky.Api.Controllers.ProductsController (Brasky.Api).
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/products/public/active?page=1&pageSize=8&brandIds=5 - 200 - application/json;+charset=utf-8 15.1685ms
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Brasky.Application.DTOs.Brands.BrandDto, Brasky.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.ProductsController.GetPublicBrands (Brasky.Api) in 5.9762ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.ProductsController.GetPublicBrands (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/products/public/brands - 200 - application/json;+charset=utf-8 6.4630ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings/public - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.SiteSettingsController.GetPublic (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "GetPublic", controller = "SiteSettings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPublic(System.Threading.CancellationToken) on controller Brasky.Api.Controllers.SiteSettingsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'Brasky.Application.DTOs.SiteSettings.SiteSettingsDto'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.SiteSettingsController.GetPublic (Brasky.Api) in 6.3407ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.SiteSettingsController.GetPublic (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings/public - 200 - application/json;+charset=utf-8 6.6804ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.SiteSettingsController.Get (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Get", controller = "SiteSettings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Get(System.Threading.CancellationToken) on controller Brasky.Api.Controllers.SiteSettingsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'Brasky.Application.DTOs.SiteSettings.SiteSettingsDto'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.SiteSettingsController.Get (Brasky.Api) in 24.4318ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.SiteSettingsController.Get (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings - 200 - application/json;+charset=utf-8 25.1639ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 PUT http://127.0.0.1:5082/api/site-settings - application/json 131
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.SiteSettingsController.Update (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Update", controller = "SiteSettings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Update(Brasky.Application.DTOs.SiteSettings.SaveSiteSettingsRequest, System.Threading.CancellationToken) on controller Brasky.Api.Controllers.SiteSettingsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'Brasky.Application.DTOs.SiteSettings.SiteSettingsDto'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.SiteSettingsController.Update (Brasky.Api) in 28.6975ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.SiteSettingsController.Update (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 PUT http://127.0.0.1:5082/api/site-settings - 200 - application/json;+charset=utf-8 29.3475ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings/public - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.SiteSettingsController.GetPublic (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "GetPublic", controller = "SiteSettings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPublic(System.Threading.CancellationToken) on controller Brasky.Api.Controllers.SiteSettingsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'Brasky.Application.DTOs.SiteSettings.SiteSettingsDto'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.SiteSettingsController.GetPublic (Brasky.Api) in 7.5149ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.SiteSettingsController.GetPublic (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings/public - 200 - application/json;+charset=utf-8 7.8436ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/products/public/categories - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.ProductsController.GetPublicCategories (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "GetPublicCategories", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPublicCategories(Brasky.Application.Services.CategoryService, System.Threading.CancellationToken) on controller Brasky.Api.Controllers.ProductsController (Brasky.Api).
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/products/public/active?page=1&pageSize=8&categoryId=1 - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.ProductsController.GetPublicActive (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "GetPublicActive", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPublicActive(Int32, Int32, System.String, System.Nullable`1[System.Int32], System.String, System.Threading.CancellationToken) on controller Brasky.Api.Controllers.ProductsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Brasky.Application.DTOs.Categories.CategoryDto, Brasky.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.ProductsController.GetPublicCategories (Brasky.Api) in 8.1733ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.ProductsController.GetPublicCategories (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/products/public/categories - 200 - application/json;+charset=utf-8 8.4238ms
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'Brasky.Application.Common.PagedResult`1[[Brasky.Application.DTOs.Products.ProductDto, Brasky.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.ProductsController.GetPublicActive (Brasky.Api) in 15.6894ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.ProductsController.GetPublicActive (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/products/public/active?page=1&pageSize=8&categoryId=1 - 200 - application/json;+charset=utf-8 16.3153ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/products/public/featured?page=1&pageSize=20 - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.ProductsController.GetPublicFeatured (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "GetPublicFeatured", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPublicFeatured(Int32, Int32, System.Threading.CancellationToken) on controller Brasky.Api.Controllers.ProductsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'Brasky.Application.Common.PagedResult`1[[Brasky.Application.DTOs.Products.ProductDto, Brasky.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.ProductsController.GetPublicFeatured (Brasky.Api) in 14.7568ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.ProductsController.GetPublicFeatured (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/products/public/featured?page=1&pageSize=20 - 200 - application/json;+charset=utf-8 15.1899ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/products/public/active?page=1&pageSize=8&brandIds=5 - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.ProductsController.GetPublicActive (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "GetPublicActive", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPublicActive(Int32, Int32, System.String, System.Nullable`1[System.Int32], System.String, System.Threading.CancellationToken) on controller Brasky.Api.Controllers.ProductsController (Brasky.Api).
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/products/public/brands - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.ProductsController.GetPublicBrands (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "GetPublicBrands", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPublicBrands(Brasky.Application.Services.BrandService, System.Threading.CancellationToken) on controller Brasky.Api.Controllers.ProductsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Brasky.Application.DTOs.Brands.BrandDto, Brasky.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.ProductsController.GetPublicBrands (Brasky.Api) in 7.2139ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.ProductsController.GetPublicBrands (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/products/public/brands - 200 - application/json;+charset=utf-8 7.5581ms
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'Brasky.Application.Common.PagedResult`1[[Brasky.Application.DTOs.Products.ProductDto, Brasky.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.ProductsController.GetPublicActive (Brasky.Api) in 18.7241ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.ProductsController.GetPublicActive (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/products/public/active?page=1&pageSize=8&brandIds=5 - 200 - application/json;+charset=utf-8 20.6556ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.SiteSettingsController.Get (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Get", controller = "SiteSettings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Get(System.Threading.CancellationToken) on controller Brasky.Api.Controllers.SiteSettingsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'Brasky.Application.DTOs.SiteSettings.SiteSettingsDto'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.SiteSettingsController.Get (Brasky.Api) in 7.7804ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.SiteSettingsController.Get (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5082/api/site-settings - 200 - application/json;+charset=utf-8 8.5359ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 PUT http://127.0.0.1:5082/api/site-settings - application/json 1610
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Brasky.Api.Controllers.SiteSettingsController.Update (Brasky.Api)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Update", controller = "SiteSettings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Update(Brasky.Application.DTOs.SiteSettings.SaveSiteSettingsRequest, System.Threading.CancellationToken) on controller Brasky.Api.Controllers.SiteSettingsController (Brasky.Api).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'Brasky.Application.DTOs.SiteSettings.SiteSettingsDto'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action Brasky.Api.Controllers.SiteSettingsController.Update (Brasky.Api) in 19.889ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Brasky.Api.Controllers.SiteSettingsController.Update (Brasky.Api)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 PUT http://127.0.0.1:5082/api/site-settings - 200 - application/json;+charset=utf-8 20.4657ms

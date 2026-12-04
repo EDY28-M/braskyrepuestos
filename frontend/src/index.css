@@ -1,0 +1,403 @@
+/* ========================================
+   GOOGLE FONTS (must be first)
+   ======================================== */
+
+/* ========================================
+   TAILWIND (v4, config JS legacy del sitio público)
+   ======================================== */
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--app-font-sans, 'Inter Variable', Inter, ui-sans-serif, system-ui, sans-serif);
+  --font-mono: var(--app-font-mono, 'JetBrains Mono', ui-monospace, monospace);
+  --font-heading: var(--font-sans);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+@custom-variant dark (&:is(.dark *));
+
+/* ========================================
+   SUPERFICIE INICIAL (FOUC / BACKGROUND FLASH)
+   El navegador pinta un fondo antes de que se
+   evalúen los CSS diferidos y React. Ese fondo
+   debe ser blanco puro en las superficies claras
+   (login, admin, vendedor) y el mismo oscuro de
+   la portada pública en las superficies oscuras.
+   `index.html` fija `data-surface` antes del
+   primer pintado; estos tokens solo lo reflejan.
+   ======================================== */
+
+:root {
+  --app-surface: #FFFFFF;
+  --app-ink: #283A50;
+  --app-muted: #5F7082;
+  --app-loader-track: #E3E9EF;
+  --app-loader-accent: #153B61;
+}
+
+html[data-surface="light"] {
+  color-scheme: light;
+}
+
+html[data-surface="dark"] {
+  color-scheme: dark;
+  --app-surface: #0C0E12;
+  --app-ink: #F5F7FA;
+  --app-muted: #A0A8B5;
+  --app-loader-track: #2A2F38;
+  --app-loader-accent: #159BFF;
+}
+
+/* ========================================
+   LOADER ÚNICO DE LA APLICACIÓN
+   Mismo lenguaje visual que el splash de arranque de index.html:
+   fondo de la superficie (blanco en login/admin/vendedor), anillo
+   giratorio y etiqueta. Se usa como fallback de Suspense, mientras
+   se restaura la sesión y al cargar datos de una página.
+   ======================================== */
+
+.app-loader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  color: var(--app-muted, #5F7082);
+  font-family: 'Inter', 'Inter Variable', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  background-color: var(--app-surface, #FFFFFF);
+}
+
+.app-loader-page {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  min-height: 100%;
+}
+
+.app-loader-content {
+  width: 100%;
+  min-height: 52vh;
+  padding: 32px 0;
+  background-color: transparent;
+}
+
+.app-loader-inline {
+  width: 100%;
+  padding: 36px 0;
+  background-color: transparent;
+}
+
+.app-loader p {
+  margin: 0;
+}
+
+.app-loader-spinner {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 4px solid var(--app-loader-track, #E3E9EF);
+  border-top-color: var(--app-loader-accent, #153B61);
+  animation: app-loader-spin 0.8s linear infinite;
+}
+
+@keyframes app-loader-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .app-loader-spinner {
+    animation: none;
+  }
+}
+
+/* Fotos de línea: recorte centrado a la forma de categoría (placa, corona, tuerca, empaque, anillo) */
+.cat-shape-art {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+}
+
+.cat-shape-photo,
+.cat-shape-overlay,
+.cat-shape-empty {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  z-index: 1;
+}
+
+.cat-shape-photo.is-contain,
+.cat-shape-overlay {
+  object-fit: contain;
+}
+
+.cat-shape-empty {
+  background: #f1f5f9;
+}
+
+.cat-shape-fallback .line-card-svg {
+  position: absolute;
+  inset: 10%;
+  width: 80%;
+  height: 80%;
+}
+
+.cat-shape-art .line-card-frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.cat-shape-art.is-plate .cat-shape-photo,
+.cat-shape-art.is-plate .cat-shape-overlay,
+.cat-shape-art.is-plate .cat-shape-empty {
+  clip-path: polygon(11% 4%, 89% 4%, 96% 11%, 96% 89%, 89% 96%, 11% 96%, 4% 89%, 4% 11%);
+}
+
+.cat-shape-art.is-hex .cat-shape-photo,
+.cat-shape-art.is-hex .cat-shape-overlay,
+.cat-shape-art.is-hex .cat-shape-empty {
+  clip-path: polygon(50% 6%, 87% 27%, 87% 73%, 50% 94%, 13% 73%, 13% 27%);
+}
+
+.cat-shape-art.is-gasket .cat-shape-photo,
+.cat-shape-art.is-gasket .cat-shape-overlay,
+.cat-shape-art.is-gasket .cat-shape-empty {
+  clip-path: inset(14% 7% 14% 7% round 9%);
+}
+
+.cat-shape-art.is-ring .cat-shape-photo,
+.cat-shape-art.is-ring .cat-shape-overlay,
+.cat-shape-art.is-ring .cat-shape-empty {
+  clip-path: circle(39% at 50% 50%);
+}
+
+.cat-shape-art.is-gear .cat-shape-photo,
+.cat-shape-art.is-gear .cat-shape-overlay,
+.cat-shape-art.is-gear .cat-shape-empty {
+  clip-path: circle(35% at 50% 50%);
+}
+
+/* ========================================
+   RESET CSS - GLOBAL
+   Permite scroll en páginas públicas
+   ======================================== */
+
+@layer base {
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  width: 100%;
+  height: 100%;
+  background-color: var(--app-surface, #FFFFFF);
+  overflow: hidden; /* Sin scroll en html */
+}
+
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', 'Montserrat', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--app-surface, #FFFFFF);
+  overflow: hidden; /* Sin scroll en body - cada página controla su scroll */
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--app-surface, #FFFFFF);
+  overflow: hidden; /* Sin scroll en #root */
+}
+
+/* Fuentes del diseño */
+.font-mono { 
+  font-family: 'JetBrains Mono', monospace; 
+}
+
+.font-display { 
+  font-family: 'Oswald', sans-serif; 
+}
+
+.font-sans {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Fuente para sistema Admin (estilo Facebook/mobile apps) */
+.font-admin {
+  font-family: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+}
+
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 0;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Sharp Switch */
+.sharp-switch {
+  appearance: none;
+  width: 36px;
+  height: 20px;
+  background: #e2e8f0;
+  cursor: pointer;
+  position: relative;
+  outline: none;
+  transition: background .2s;
+  border: 1px solid #cbd5e1;
+}
+
+.sharp-switch::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 14px;
+  height: 14px;
+  background: white;
+  transition: transform .2s;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
+
+.sharp-switch:checked {
+  background: #2563EB;
+  border-color: #2563EB;
+}
+
+.sharp-switch:checked::after {
+  transform: translateX(16px);
+}
+
+/* ========================================
+   ANIMATIONS FOR MODALS
+   ======================================== */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.2s ease-out;
+}
+
+.animate-slideUp {
+  animation: slideUp 0.3s ease-out;
+}
+
+.animate-slide-in {
+  animation: slideIn 0.3s ease-out;
+}
+
+/* Loading bar animation for fetching states */
+@keyframes loading {
+  0% {
+    transform: translateX(-100%);
+  }
+  50% {
+    transform: translateX(200%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}

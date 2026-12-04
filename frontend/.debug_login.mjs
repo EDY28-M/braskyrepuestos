@@ -1,0 +1,18 @@
+import { chromium } from 'playwright';
+import fs from 'node:fs';
+const creds = JSON.parse(fs.readFileSync('.demo/credentials.json','utf8')).accounts;
+const admin = creds.find(a=>a.username==='admin.demo');
+const browser = await chromium.launch();
+const page = await browser.newPage({ viewport:{width:1440,height:900} });
+page.on('console', m => console.log('[console]', m.type(), m.text()));
+page.on('response', r => { if (r.url().includes('/api/')) console.log('[api]', r.status(), r.url()); });
+await page.goto('http://127.0.0.1:5179/admin/login', { waitUntil:'domcontentloaded' });
+await page.waitForSelector('#usuario');
+await page.fill('#usuario', admin.username);
+await page.fill('#password', admin.password);
+await page.click('button[type="submit"]');
+await page.waitForTimeout(4000);
+console.log('URL:', page.url());
+console.log('body text:', (await page.evaluate(()=>document.body.innerText)).slice(0,400));
+await page.screenshot({path:'/tmp/login-debug.png'});
+await browser.close();

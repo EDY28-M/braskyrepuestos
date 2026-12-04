@@ -1,0 +1,84 @@
+
+> brasky-frontend@1.0.0 build
+> vite build
+
+vite v7.3.1 building client environment for production...
+transforming...
+Browserslist: browsers data (caniuse-lite) is 9 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+✓ 2123 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                       0.89 kB │ gzip:   0.48 kB
+dist/assets/inter-latin-wght-normal-Dx4kXJAl.woff2   48.26 kB
+dist/assets/Nosotros-BxKBHSRu.css                     5.31 kB │ gzip:   1.44 kB
+dist/assets/AuthFrame-B2dlTW4Z.css                    7.82 kB │ gzip:   2.19 kB
+dist/assets/inicio-BFR9fzJ6.css                      11.62 kB │ gzip:   2.98 kB
+dist/assets/index-Cb_fjYne.css                       88.05 kB │ gzip:  17.02 kB
+dist/assets/contactService-B8QJYqyq.js                0.12 kB │ gzip:   0.13 kB
+dist/assets/chevron-right-Dtqjpcru.js                 0.13 kB │ gzip:   0.14 kB
+dist/assets/loader-circle-CLGIOP5A.js                 0.14 kB │ gzip:   0.15 kB
+dist/assets/search-D5tfJEmU.js                        0.17 kB │ gzip:   0.16 kB
+dist/assets/DashboardRedirect-D4fpcWaZ.js             0.30 kB │ gzip:   0.22 kB
+dist/assets/shield-check-DAUG8Nao.js                  0.32 kB │ gzip:   0.25 kB
+dist/assets/Brand-F8r3EUwJ.js                         0.32 kB │ gzip:   0.25 kB
+dist/assets/usePublicBrands-D79RVmfa.js               0.34 kB │ gzip:   0.27 kB
+dist/assets/imageUtils-CDLecq6M.js                    0.55 kB │ gzip:   0.31 kB
+dist/assets/eye-baExwxdO.js                           0.64 kB │ gzip:   0.34 kB
+dist/assets/shapes-Dolnd2FY.js                        0.84 kB │ gzip:   0.48 kB
+dist/assets/fichaTecnica-DW-Kxo2J.js                  0.87 kB │ gzip:   0.45 kB
+dist/assets/ConfirmModal-jEYyi8Q2.js                  1.05 kB │ gzip:   0.57 kB
+dist/assets/Dashboard-eJW_ln2v.js                     1.25 kB │ gzip:   0.71 kB
+dist/assets/AccessDenied-DFtBL5cA.js                  1.53 kB │ gzip:   0.73 kB
+dist/assets/VendedorAccessDenied-BL45fqbS.js          1.53 kB │ gzip:   0.73 kB
+dist/assets/ForgotPassword-gv4CmNPu.js                1.55 kB │ gzip:   0.82 kB
+dist/assets/ErrorAlert-C-Ya6ErL.js                    1.66 kB │ gzip:   0.70 kB
+dist/assets/useDocumentMeta-B3gJb23F.js               1.79 kB │ gzip:   0.66 kB
+dist/assets/AuthFrame-Pe24Yb04.js                     1.97 kB │ gzip:   0.89 kB
+dist/assets/useUsers-BJt2Txws.js                      2.21 kB │ gzip:   0.81 kB
+dist/assets/ResetPassword-CAUm-Qrk.js                 2.30 kB │ gzip:   1.12 kB
+dist/assets/mediaUrl-C9H2_qCw.js                      2.34 kB │ gzip:   0.95 kB
+dist/assets/productService-BcuxNDc7.js                2.54 kB │ gzip:   0.80 kB
+dist/assets/NombreMarcaCreate-C5cpGQXK.js             2.60 kB │ gzip:   1.14 kB
+dist/assets/CategoriasCreate-DeVdKbGq.js              3.13 kB │ gzip:   1.24 kB
+dist/assets/useBrands-CEBUFZ9K.js                     3.13 kB │ gzip:   0.89 kB
+dist/assets/Login-BiY_D4FT.js                         3.13 kB │ gzip:   1.45 kB
+dist/assets/MobileMenu-BU61jE59.js                    3.22 kB │ gzip:   1.08 kB
+dist/assets/NombreMarcaEdit-Bbb0cEph.js               3.37 kB │ gzip:   1.40 kB
+dist/assets/CategoriasEdit-CEtN_p3T.js                3.55 kB │ gzip:   1.37 kB
+dist/assets/About-CCN6vB8S.js                         3.69 kB │ gzip:   1.33 kB
+dist/assets/UsuariosEdit-CNo1_Z1b.js                  4.23 kB │ gzip:   1.39 kB
+dist/assets/PublicLayout-DibVJdjL.js                  4.54 kB │ gzip:   1.08 kB
+dist/assets/UsuariosList-BHAxSLJ8.js                  4.69 kB │ gzip:   1.66 kB
+dist/assets/useCategories-CwuRBSTh.js                 4.74 kB │ gzip:   1.46 kB
+dist/assets/ProductCard-PHgZa0OH.js                   4.76 kB │ gzip:   1.98 kB
+dist/assets/NombreMarcaList-B7SwZUgk.js               5.08 kB │ gzip:   1.81 kB
+dist/assets/UsuariosCreate-WM3YV9ze.js                5.24 kB │ gzip:   1.49 kB
+dist/assets/CategoriasList-DelpM-c8.js                5.32 kB │ gzip:   1.85 kB
+dist/assets/FichaTecnicaEditor-BZFiE_Jz.js            6.26 kB │ gzip:   2.37 kB
+dist/assets/useProducts-BSWz7oO8.js                   6.27 kB │ gzip:   1.63 kB
+dist/assets/Contact-Bwp6vfJ4.js                       6.71 kB │ gzip:   1.74 kB
+dist/assets/RecentProductsPanel-BtCrF1VV.js           7.49 kB │ gzip:   2.97 kB
+dist/assets/Personalizacion-BvuWLStq.js               8.05 kB │ gzip:   2.81 kB
+dist/assets/ProductosDestacados-DzhwECil.js           8.56 kB │ gzip:   2.74 kB
+dist/assets/ProductosCreate-ErB3XQF6.js               9.01 kB │ gzip:   2.52 kB
+dist/assets/ProductosEdit-238KVSPi.js                10.34 kB │ gzip:   2.83 kB
+dist/assets/ProductDetailModal-BXE8rTE1.js           10.39 kB │ gzip:   3.50 kB
+dist/assets/VendedorLayout-DtFU6Y1h.js               10.98 kB │ gzip:   3.92 kB
+dist/assets/Home-BGmLNeXm.js                         12.04 kB │ gzip:   2.88 kB
+dist/assets/CategoryLinesShowcase-BotAI786.js        14.87 kB │ gzip:   4.16 kB
+dist/assets/Productos-DS2uk0iq.js                    24.19 kB │ gzip:   6.57 kB
+dist/assets/ProductoDetalle-rIeRQ6VZ.js              24.21 kB │ gzip:   6.82 kB
+dist/assets/Servicios-CRDIFKz4.js                    25.57 kB │ gzip:   5.71 kB
+dist/assets/Inicio-BdQiB4j_.js                       27.30 kB │ gzip:   7.98 kB
+dist/assets/dialog-BqSDWF_G.js                       29.57 kB │ gzip:   9.54 kB
+dist/assets/Nosotros-BT27tOre.js                     29.97 kB │ gzip:   7.34 kB
+dist/assets/index-B4QCfQ9f.js                        38.27 kB │ gzip:  13.02 kB
+dist/assets/react-vendor-mstufjBY.js                 39.98 kB │ gzip:  14.31 kB
+dist/assets/query-vendor-DJl7NIop.js                 47.70 kB │ gzip:  14.71 kB
+dist/assets/Productos-CgsRiT-h.js                    54.95 kB │ gzip:  16.44 kB
+dist/assets/tooltip-WsspFtvf.js                      64.53 kB │ gzip:  22.73 kB
+dist/assets/index-Bqr0a0Mg.js                       248.57 kB │ gzip:  82.30 kB
+dist/assets/xlsx-vendor-BojT3SgY.js                 424.38 kB │ gzip: 141.60 kB
+✓ built in 13.94s

@@ -1,0 +1,18 @@
+
+> brasky-frontend@1.0.0 test
+> playwright test --grep create, edit and delete product|desktop, tablet
+
+[WebServer] (node:1243543) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] Browserslist: browsers data (caniuse-lite) is 9 months old. Please run:
+[WebServer]   npx update-browserslist-db@latest
+[WebServer]   Why you should do it regularly: https://github.com/browserslist/update-db#readme
+
+Running 2 tests using 1 worker
+
+(node:1243594) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node-22 --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/e2e/brasky.spec.js:56:1 › create, edit and delete product with codes, image URLs and technical fields (23.9s)
+  ✓  2 tests/e2e/brasky.spec.js:81:1 › desktop, tablet, mobile drawer, reduced motion and WCAG checks (18.1s)
+
+  2 passed (53.7s)

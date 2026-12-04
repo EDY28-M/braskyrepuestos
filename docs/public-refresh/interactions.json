@@ -1,0 +1,34 @@
+[
+  {
+    "width": 1600,
+    "count": 12,
+    "firstImage": "/images/catalog-reference/oil-filter.webp",
+    "href": "https://wa.me/51960268264?text=Hola%2C%20quiero%20cotizar%20este%20repuesto%3A%0A%0AProducto%3A%20Filtro%20de%20aceite%0AC%C3%B3digo%3A%20BK-00001%0AMarca%3A%20Hyundai%0A%0A%C2%BFTienen%20disponibilidad%3F",
+    "quoteVisible": true,
+    "quoteOpacity": "1",
+    "page2": 5,
+    "filterURL": "http://127.0.0.1:5178/repuestos/motor",
+    "admin": {
+      "publicSite": 0,
+      "surface": "",
+      "loginForm": 1
+    },
+    "errors": []
+  },
+  {
+    "width": 390,
+    "count": 12,
+    "firstImage": "/images/catalog-reference/oil-filter.webp",
+    "href": "https://wa.me/51960268264?text=Hola%2C%20quiero%20cotizar%20este%20repuesto%3A%0A%0AProducto%3A%20Filtro%20de%20aceite%0AC%C3%B3digo%3A%20BK-00001%0AMarca%3A%20Hyundai%0A%0A%C2%BFTienen%20disponibilidad%3F",
+    "quoteVisible": true,
+    "quoteOpacity": "1",
+    "page2": 5,
+    "filterURL": "http://127.0.0.1:5178/repuestos/motor",
+    "admin": {
+      "publicSite": 0,
+      "surface": "",
+      "loginForm": 1
+    },
+    "errors": []
+  }
+]

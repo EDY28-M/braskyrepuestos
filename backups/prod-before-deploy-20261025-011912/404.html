@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/brand/braksy-original.png" />
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#FFFFFF" />
+    <meta name="description" content="Repuestos coreanos, japoneses y chinos para transporte liviano y pesado. Stock en Ate, Lima y envíos diarios a todo el Perú." />
+    <title>BRAKSY Repuestos | Repuestos para transporte liviano y pesado</title>
+    <!--
+      Superficie inicial (FOUC / destello de fondo).
+      Este bloque se pinta antes que cualquier CSS del bundle y antes de React:
+      las superficies claras (login, admin, vendedor) arrancan en blanco puro y
+      la portada pública conserva su lienzo oscuro definitivo. Además se pinta
+      un splash de carga (blanco + spinner) que cubre todo el arranque, para que
+      nunca se vea el fondo oscuro/gris azulado heredado mientras cargan los
+      chunks. El splash se retira en cuanto React monta la primera pantalla.
+    -->
+    <style>
+      html,
+      body,
+      #root {
+        background-color: #FFFFFF;
+      }
+
+      html {
+        color-scheme: light;
+      }
+
+      html[data-surface="dark"],
+      html[data-surface="dark"] body,
+      html[data-surface="dark"] #root {
+        background-color: #0C0E12;
+        color-scheme: dark;
+      }
+
+      /* Splash de arranque: mismo lenguaje visual que el loader de la app. */
+      #boot-splash {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 14px;
+        margin: 0;
+        background-color: #FFFFFF;
+        color: #5F7082;
+        font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+        font-size: 13px;
+        font-weight: 500;
+        letter-spacing: 0.01em;
+        opacity: 1;
+        transition: opacity 180ms ease-out;
+      }
+
+      #boot-splash.is-hidden {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+      }
+
+      #boot-splash .boot-splash-spinner {
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        border: 4px solid #E3E9EF;
+        border-top-color: #153B61;
+        animation: boot-splash-spin 0.8s linear infinite;
+      }
+
+      #boot-splash p {
+        margin: 0;
+      }
+
+      @keyframes boot-splash-spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+
+      html[data-surface="dark"] #boot-splash {
+        background-color: #0C0E12;
+        color: #A0A8B5;
+      }
+
+      html[data-surface="dark"] #boot-splash .boot-splash-spinner {
+        border-color: #2A2F38;
+        border-top-color: #159BFF;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        #boot-splash .boot-splash-spinner {
+          animation: none;
+        }
+      }
+    </style>
+    <script>
+      /*
+       * Se ejecuta en <head>, antes del primer pintado y antes de cargar el
+       * bundle: decide la superficie por ruta para que html/body/#root, el
+       * theme-color del navegador y el splash ya tengan el color definitivo.
+       * La página pública es clara (hero y secciones azules son bloques).
+       * El panel conserva su tema claro/oscuro guardado en localStorage.
+       */
+      (function () {
+        var path = window.location.pathname || '/';
+        var host = window.location.hostname || '';
+        var admin =
+          host.indexOf('admin.') === 0 ||
+          /^\/(admin|vendedor|login)(\/|$)/.test(path);
+        var root = document.documentElement;
+        var light = true;
+        if (admin) {
+          root.setAttribute('data-admincn', '');
+          try {
+            var savedTheme = localStorage.getItem('brasky:theme');
+            if (savedTheme === 'dark' || (savedTheme === 'system' && matchMedia('(prefers-color-scheme: dark)').matches)) {
+              root.classList.add('dark');
+              light = false;
+            }
+          } catch (_) {}
+        }
+        if (!admin) root.setAttribute('data-public', '');
+        var surface = light ? 'light' : 'dark';
+        var background = light ? '#FFFFFF' : '#171717';
+
+        root.setAttribute('data-surface', surface);
+        root.style.colorScheme = surface;
+        root.style.backgroundColor = background;
+
+        var theme = document.querySelector('meta[name="theme-color"]');
+        if (theme) theme.setAttribute('content', background);
+      })();
+    </script>
+    <script type="module" crossorigin src="/assets/index-Djt2gjzY.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/query-vendor-sNs2dych.js">
+    <link rel="modulepreload" crossorigin href="/assets/react-vendor-BU4sT6Ay.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-DrN_1XVA.css">
+  </head>
+  <body>
+    <div id="boot-splash" role="status" aria-live="polite" aria-label="Cargando BRAKSY">
+      <span class="boot-splash-spinner" aria-hidden="true"></span>
+      <p>Cargando…</p>
+    </div>
+    <div id="root"></div>
+    <script>
+      /*
+       * Retira el splash de arranque en cuanto React pinta el primer contenido.
+       * Si la app fallara antes de montar, se retira igualmente tras 10s para
+       * no dejar una pantalla de carga infinita.
+       */
+      (function () {
+        var splash = document.getElementById('boot-splash');
+        var root = document.getElementById('root');
+        if (!splash) return;
+
+        var removed = false;
+        function hideSplash() {
+          if (removed) return;
+          removed = true;
+          splash.classList.add('is-hidden');
+          window.setTimeout(function () {
+            if (splash && splash.parentNode) splash.parentNode.removeChild(splash);
+          }, 220);
+        }
+
+        window.__braskyHideSplash = hideSplash;
+
+        if (root && 'MutationObserver' in window) {
+          var observer = new MutationObserver(function () {
+            if (root.children.length > 0) {
+              observer.disconnect();
+              hideSplash();
+            }
+          });
+          observer.observe(root, { childList: true });
+        }
+
+        window.setTimeout(hideSplash, 10000);
+      })();
+    </script>
+  </body>
+</html>

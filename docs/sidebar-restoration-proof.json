@@ -1,0 +1,22 @@
+{
+  "src/features/CatalogOverview.jsx": {
+    "restored_exactly": true,
+    "sha256": "9c58b37620b22df884c6ee284584b38a288a5528c61cd1a3686b058a85d54b1b"
+  },
+  "src/features/CatalogCharts.jsx": {
+    "restored_exactly": true,
+    "sha256": "a7272189127e6939d6c13509023765ed60fc39fa57a0abfd8b6e491ef4404371"
+  },
+  "src/pages/Admin/Dashboard/Dashboard.jsx": {
+    "restored_exactly": true,
+    "sha256": "027dc7533ec37241c591ebb9f3617b1074012fdbb5013e541be20e2b8d7ea26f"
+  },
+  "src/styles/admincn.css": {
+    "restored_exactly": true,
+    "sha256": "af9724196e7cf59f9353dc2ebe7516007f10824c7cde150907e0e984923ef3e0"
+  },
+  "src/components/layout/Footer.jsx": {
+    "restored_exactly": true,
+    "sha256": "0389d06905031ec722e14d83bd6099f41c919b3e1e23d218e9809f530b56718b"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "protected_files": {
+    "/root/proyectos/Brasky/frontend/index.html": true,
+    "/root/proyectos/Brasky/frontend/functions/sitemap.js": true,
+    "/root/proyectos/Brasky/frontend/functions/seo-html.js": true,
+    "/root/proyectos/Brasky/frontend/src/components/public/seoContent.js": true,
+    "/var/www/brasky-frontend/robots.txt": true,
+    "/var/www/brasky-frontend/sitemap.xml": true,
+    "/etc/nginx/conf.d/api.orcinversionesperu.conf": true,
+    "/etc/nginx/conf.d/fronted.orcinversionesperu.conf": true,
+    "/etc/nginx/conf.d/universidaddemoservice.online.conf": true
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "routes": [
+    {
+      "route": "/",
+      "status": 200
+    },
+    {
+      "route": "/repuestos",
+      "status": 200
+    },
+    {
+      "route": "/admin/login",
+      "status": 200
+    }
+  ],
+  "serverContent": [
+    {
+      "text": "Tus envíos desde Ate, Lima con BRAKSY",
+      "found": true
+    },
+    {
+      "text": "Nos dedicamos a la importación y venta de repuestos automotrices",
+      "found": true
+    },
+    {
+      "text": "Confirmamos compatibilidad antes de enviar",
+      "found": true
+    },
+    {
+      "text": "por correo o WhatsApp a la brevedad.",
+      "found": true
+    },
+    {
+      "text": "Escribir al WhatsApp",
+      "found": true
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+==> Build de producción contra la API real (VITE_SITE_URL=https://braksyrepuestos.com)
+
+> brasky-frontend@1.0.0 build
+> vite build
+
+vite v7.3.1 building client environment for production...
+transforming...
+✓ 3050 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/assets/exo-vietnamese-wght-normal-BM3YF05o.woff2     7.06 kB
+dist/index.html                                           9.38 kB │ gzip:   3.35 kB
+dist/assets/geist-mono-latin-400-normal-DTRLJnHl.woff2    9.86 kB
+dist/assets/geist-mono-latin-500-normal-YINYabwD.woff2   10.12 kB
+dist/assets/geist-mono-latin-400-normal-B2yvC1Cq.woff    13.04 kB
+dist/assets/geist-mono-latin-500-normal-D-GG86Jb.woff    13.34 kB
+dist/assets/exo-latin-ext-wght-normal-BlrnetpZ.woff2     19.62 kB
+dist/assets/exo-latin-wght-normal-egmmEAiR.woff2         21.83 kB
+dist/assets/exo-latin-wght-italic-nl_UUfXF.woff2         23.73 kB
+dist/assets/geist-sans-latin-400-normal-gapTbOY8.woff2   33.40 kB
+dist/assets/geist-sans-latin-500-normal-uokXdC-Q.woff2   34.72 kB
+dist/assets/geist-sans-latin-600-normal-DFOURf8L.woff2   35.29 kB
+dist/assets/geist-sans-latin-700-normal-BmN9tIp5.woff2   35.48 kB
+dist/assets/geist-sans-latin-400-normal-BOaIZNA2.woff    38.91 kB
+dist/.vite/manifest.json                                 39.78 kB │ gzip:   3.89 kB
+dist/assets/geist-sans-latin-500-normal-CN2lyvyL.woff    40.52 kB
+dist/assets/geist-sans-latin-600-normal-CA1yjETN.woff    41.20 kB
+dist/assets/geist-sans-latin-700-normal-CjScfYeH.woff    41.40 kB
+dist/assets/inter-latin-wght-normal-Dx4kXJAl.woff2       48.26 kB
+dist/assets/Personalizacion-BhghyywC.css                  5.31 kB │ gzip:   1.40 kB
+dist/assets/Inicio-CVYBf3yv.css                           7.63 kB │ gzip:   1.94 kB
+dist/assets/VendedorLayout-aFB8QSpl.css                   8.08 kB │ gzip:   1.54 kB
+dist/assets/AuthShell-C29MOzOl.css                        9.26 kB │ gzip:   2.18 kB
+dist/assets/Productos-COSjZV3X.css                       10.20 kB │ gzip:   2.00 kB
+dist/assets/ProductosDestacados-DD57EImq.css             15.59 kB │ gzip:   2.82 kB
+dist/assets/admincn-BWriL5BU.css                         50.30 kB │ gzip:   8.36 kB
+dist/assets/publicSeo-DQ1AlQba.css                       54.01 kB │ gzip:  10.58 kB
+dist/assets/index-D9KqbkIr.css                          149.86 kB │ gzip:  25.36 kB
+dist/assets/check-B9qmpapB.js                             0.12 kB │ gzip:   0.14 kB
+dist/assets/chevron-left-WPOlVExC.js                      0.13 kB │ gzip:   0.14 kB
+dist/assets/loader-circle-CQJz4pOY.js                     0.14 kB │ gzip:   0.15 kB
+dist/assets/plus-D9sWUjfx.js                              0.15 kB │ gzip:   0.15 kB
+dist/assets/arrow-up-right-DosBri9x.js                    0.17 kB │ gzip:   0.16 kB
+dist/assets/user-round-C3HfmiBl.js                        0.18 kB │ gzip:   0.17 kB
+dist/assets/PageLoader-oPpvgjDm.js                        0.19 kB │ gzip:   0.18 kB
+dist/assets/upload-BEcag7gY.js                            0.23 kB │ gzip:   0.19 kB
+dist/assets/mediaUrl-BagrYCY5.js                          0.30 kB │ gzip:   0.21 kB
+dist/assets/DashboardRedirect-cIvP0Xtt.js                 0.30 kB │ gzip:   0.22 kB
+dist/assets/shield-check-D5l8BM6V.js                      0.32 kB │ gzip:   0.25 kB
+dist/assets/shield-x-BzLOVGZc.js                          0.36 kB │ gzip:   0.26 kB
+dist/assets/imageUtils-C3x92M47.js                        0.42 kB │ gzip:   0.28 kB
+dist/assets/eye-BP3mlp4g.js                               0.64 kB │ gzip:   0.34 kB
+dist/assets/catalogSummary-DPNillnC.js                    0.81 kB │ gzip:   0.45 kB
+dist/assets/fichaTecnica-DW-Kxo2J.js                      0.87 kB │ gzip:   0.45 kB
+dist/assets/NotFound-Bxo9LKzc.js                          0.88 kB │ gzip:   0.50 kB
+dist/assets/VendedorAccessDenied-D9-gcZQ-.js              0.89 kB │ gzip:   0.54 kB
+dist/assets/ErrorAlert-C4HciJ2C.js                        1.01 kB │ gzip:   0.53 kB
+dist/assets/useRender-nkklAmCk.js                         1.15 kB │ gzip:   0.61 kB
+dist/assets/AccessDenied-mQXyECq8.js                      1.32 kB │ gzip:   0.73 kB
+dist/assets/table-RQrp3WgU.js                             1.43 kB │ gzip:   0.62 kB
+dist/assets/siteSettingsService-CuhzNl0Z.js               1.47 kB │ gzip:   0.82 kB
+dist/assets/owner-BXSXmD9F.js                             1.54 kB │ gzip:   0.86 kB
+dist/assets/publicApi-C62T1RRS.js                         1.55 kB │ gzip:   0.60 kB
+dist/assets/card-Du-HImYx.js                              1.71 kB │ gzip:   0.71 kB
+dist/assets/NombreMarcaCreate-D_gqlsFx.js                 1.72 kB │ gzip:   0.96 kB
+dist/assets/CategoriasCreate-DLS-Z3bc.js                  1.79 kB │ gzip:   1.00 kB
+dist/assets/with-selector-DwcbnuxW.js                     1.81 kB │ gzip:   0.84 kB
+dist/assets/badge-rA3fTbBJ.js                             1.86 kB │ gzip:   0.89 kB
+dist/assets/FeatureIcons-BoGg30Lq.js                      1.92 kB │ gzip:   1.09 kB
+dist/assets/CategoriasEdit-B_11HWyJ.js                    1.94 kB │ gzip:   1.05 kB
+dist/assets/NombreMarcaEdit-Di8Demht.js                   1.99 kB │ gzip:   1.09 kB
+dist/assets/AuthShell-CH38-0T3.js                         2.05 kB │ gzip:   0.80 kB
+dist/assets/UsuariosEdit-B78B81sT.js                      2.06 kB │ gzip:   1.11 kB
+dist/assets/useUsers-DYEfy2Oa.js                          2.21 kB │ gzip:   0.81 kB
+dist/assets/ForgotPassword-C93glL3o.js                    2.34 kB │ gzip:   1.18 kB
+dist/assets/field-BR6kCOvZ.js                             2.35 kB │ gzip:   0.86 kB
+dist/assets/UsuariosCreate-Dj07RDy4.js                    2.58 kB │ gzip:   1.23 kB
+dist/assets/productService-xtgeMFEx.js                    2.60 kB │ gzip:   0.82 kB
+dist/assets/EntityForm-CN_rSpSL.js                        2.62 kB │ gzip:   1.07 kB
+dist/assets/useBrands-CJJOQGrk.js                         3.13 kB │ gzip:   0.89 kB
+dist/assets/Primitives-DgRGHMSd.js                        3.54 kB │ gzip:   1.46 kB
+dist/assets/ProductosCreate-CV-70FqY.js                   3.63 kB │ gzip:   1.59 kB
+dist/assets/CategoriasList-Be4kN0Ap.js                    3.66 kB │ gzip:   1.73 kB
+dist/assets/NombreMarcaList-IonFZfXF.js                   3.91 kB │ gzip:   1.85 kB
+dist/assets/Login-DqG2G_dV.js                             3.94 kB │ gzip:   1.71 kB
+dist/assets/UsuariosList-DjOE7Q5m.js                      4.06 kB │ gzip:   1.90 kB
+dist/assets/ProductosEdit-nad4usd6.js                     4.08 kB │ gzip:   1.79 kB
+dist/assets/input-BXXrXxCo.js                             4.63 kB │ gzip:   2.09 kB
+dist/assets/useCategories-D_X4U_Hp.js                     4.74 kB │ gzip:   1.46 kB
+dist/assets/ResetPassword-CQP41ArW.js                     5.88 kB │ gzip:   2.37 kB
+dist/assets/useProducts-SNvKXUf1.js                       6.27 kB │ gzip:   1.63 kB
+dist/assets/usePublicProducts-DDiN9JDq.js                 7.03 kB │ gzip:   2.91 kB
+dist/assets/ProductoDetalle-CAcXR9vv.js                   8.47 kB │ gzip:   3.05 kB
+dist/assets/Controls-Dcw1t8un.js                          9.79 kB │ gzip:   3.44 kB
+dist/assets/ProductForm-r4gLpYiF.js                       9.95 kB │ gzip:   3.55 kB
+dist/assets/Dashboard-MxQQi9ZT.js                        12.23 kB │ gzip:   4.15 kB
+dist/assets/Personalizacion-CBJZx_8A.js                  12.53 kB │ gzip:   4.22 kB
+dist/assets/Productos-BCevUkcz.js                        16.60 kB │ gzip:   5.67 kB
+dist/assets/ProductosDestacados-DG52jTsB.js              21.29 kB │ gzip:   6.85 kB
+dist/assets/publicSeo-CmJVx-zS.js                        23.80 kB │ gzip:   8.22 kB
+dist/assets/adminSearch-D_d4qIa2.js                      23.85 kB │ gzip:   9.41 kB
+dist/assets/Inicio-P1DL1Uzd.js                           25.10 kB │ gzip:   8.31 kB
+dist/assets/react-vendor-CD3f2fkH.js                     40.03 kB │ gzip:  14.32 kB
+dist/assets/button-DLc8K1f_.js                           40.46 kB │ gzip:  13.53 kB
+dist/assets/dialog-legacy-n6tq625m.js                    40.90 kB │ gzip:  13.88 kB
+dist/assets/query-vendor-DCwph86Q.js                     49.98 kB │ gzip:  15.36 kB
+dist/assets/Productos-D5Dun_MZ.js                        51.81 kB │ gzip:  16.64 kB
+dist/assets/CategoryLinesShowcase-Dr-Ycl3m.js            60.23 kB │ gzip:  19.79 kB
+dist/assets/VendedorLayout-eQ4NPWSk.js                  180.51 kB │ gzip:  56.72 kB
+dist/assets/index-Bpbkuj81.js                           255.06 kB │ gzip:  84.63 kB
+dist/assets/CatalogCharts-3OwAGgaV.js                   415.78 kB │ gzip: 120.24 kB
+dist/assets/xlsx-vendor-BojT3SgY.js                     424.38 kB │ gzip: 141.60 kB
+✓ built in 16.85s
+
+> brasky-frontend@1.0.0 build:seo
+> vite build --config vite.seo.config.js
+
+vite v7.3.1 building ssr environment for production...
+transforming...
+✓ 2093 modules transformed.
+rendering chunks...
+server-dist/render.mjs  2,470.07 kB
+✓ built in 7.18s
+==> Publicando estáticos en /var/www/brasky-frontend
+==> Instalando renderizado público y sitemap de BRAKSY
+Created symlink '/etc/systemd/system/multi-user.target.wants/brasky-seo.service' → '/etc/systemd/system/brasky-seo.service'.
+==> Instalando y recargando nginx
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+==> Verificando la API .NET
+==> Listo: https://braksyrepuestos.com/admin/login
+    Backend: systemctl status brasky-api.service

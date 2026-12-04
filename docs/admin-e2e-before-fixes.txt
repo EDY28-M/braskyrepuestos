@@ -1,0 +1,198 @@
+
+> brasky-frontend@1.0.0 test
+> playwright test
+
+[WebServer] (node:1252800) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] Browserslist: browsers data (caniuse-lite) is 9 months old. Please run:
+[WebServer]   npx update-browserslist-db@latest
+[WebServer]   Why you should do it regularly: https://github.com/browserslist/update-db#readme
+
+Running 17 tests using 1 worker
+
+(node:1252828) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node-22 --trace-warnings ...` to show where the warning was created)
+  ✓   1 tests/e2e/brasky.spec.js:12:1 › login errors, manual credentials, role redirect, reload and logout (14.1s)
+  ✓   2 tests/e2e/brasky.spec.js:19:1 › all original admin and public routes render including slugs and redirects (1.1m)
+  ✘   3 tests/e2e/brasky.spec.js:29:1 › product filters, AND search, page size, pagination, publishing and featured (15.5s)
+(node:1253184) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node-22 --trace-warnings ...` to show where the warning was created)
+  ✓   4 tests/e2e/brasky.spec.js:38:1 › category CRUD validates and keeps delete confirmation focus (15.2s)
+  ✓   5 tests/e2e/brasky.spec.js:45:1 › brand CRUD preserves name, state and deletion (13.9s)
+  ✘   6 tests/e2e/brasky.spec.js:50:1 › user CRUD, mismatched password validation and edit role payload (23.2s)
+(node:1253422) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node-22 --trace-warnings ...` to show where the warning was created)
+  ✘   7 tests/e2e/brasky.spec.js:56:1 › create, edit and delete product with codes, image URLs and technical fields (46.3s)
+(node:1253679) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node-22 --trace-warnings ...` to show where the warning was created)
+  ✓   8 tests/e2e/brasky.spec.js:62:1 › Excel export downloads all actual rows and import maps an actual workbook (8.6s)
+  ✘   9 tests/e2e/brasky.spec.js:68:1 › seller has no edit controls and admin routes deny access (14.7s)
+(node:1253814) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node-22 --trace-warnings ...` to show where the warning was created)
+  ✓  10 tests/e2e/brasky.spec.js:72:1 › recovery and reset run against local mail without sending email (8.3s)
+  ✓  11 tests/e2e/brasky.spec.js:77:1 › personalization saves logo, category media and shape through existing endpoints (7.5s)
+  ✓  12 tests/e2e/brasky.spec.js:81:1 › desktop, tablet, mobile drawer, reduced motion and WCAG checks (15.2s)
+  ✓  13 tests/e2e/brasky.spec.js:88:1 › server-side session revocation clears auth and protected query state (9.4s)
+  ✓  14 tests/e2e/brasky.spec.js:94:1 › available products support search, category and accessible detail modal (10.4s)
+  ✓  15 tests/e2e/brasky.spec.js:101:1 › admin hostname retains root and login aliases (3.1s)
+  ✓  16 tests/e2e/brasky.spec.js:106:2 › session persistence follows remember me = false (10.2s)
+  ✓  17 tests/e2e/brasky.spec.js:106:2 › session persistence follows remember me = true (17.3s)
+
+
+  1) tests/e2e/brasky.spec.js:29:1 › product filters, AND search, page size, pagination, publishing and featured 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  locator('tbody tr')
+    Expected: 5
+    Received: 1
+    Timeout:  10000ms
+
+    Call log:
+      - Expect "toHaveCount" locator('tbody tr') with timeout 10000ms
+      - waiting for locator('tbody tr')
+        - locator resolved to 7 elements
+        - unexpected value "7"
+        23 × locator resolved to 1 element
+           - unexpected value "1"
+
+
+      30 |  await login(page);await page.getByRole('textbox',{name:'Buscar productos',exact:true}).fill('filtro Hyundai');await expect(page.locator('tbody tr')).toHaveCount(1);await expect(page.locator('tbody')).toContainText('Filtro de aceite');
+      31 |  await page.getByRole('textbox',{name:'Buscar productos',exact:true}).fill('zzzz-no-existe');await expect(page.locator('tbody')).toContainText('No hay productos');await page.getByRole('textbox',{name:'Buscar productos',exact:true}).fill('');
+    > 32 |  await page.getByRole('button',{name:'Borradores',exact:true}).click();await expect(page).toHaveURL(/filter=borradores/);await expect(page.locator('tbody tr')).toHaveCount(5);
+         |                                                                                                                                                                 ^
+      33 |  await page.getByRole('button',{name:'Publicar',exact:true}).click();await page.getByRole('checkbox',{name:'Publicar Filtro de aceite',exact:true}).uncheck();await expect(page.getByRole('checkbox',{name:'Publicar Filtro de aceite',exact:true})).not.toBeChecked();await page.getByRole('checkbox',{name:'Publicar Filtro de aceite',exact:true}).check();
+      34 |  const featured=page.getByRole('checkbox',{name:'Destacar Filtro de aceite',exact:true});await featured.uncheck();await expect(featured).not.toBeChecked();await featured.check();
+      35 |  await page.getByRole('button',{name:'Todos',exact:true}).click();await page.getByRole('combobox',{name:'Registros por página',exact:true}).selectOption('20');await expect(page.locator('tbody tr')).toHaveCount(18);await page.getByRole('combobox',{name:'Registros por página',exact:true}).selectOption('7');await page.getByRole('button',{name:'Página siguiente',exact:true}).click();await expect(page).toHaveURL(/page=2/);await expect(page.locator('tbody tr')).toHaveCount(7);
+        at /root/proyectos/Brasky/frontend/tests/e2e/brasky.spec.js:32:161
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/brasky-product-filters-AND-19834-ion-publishing-and-featured/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/brasky-product-filters-AND-19834-ion-publishing-and-featured/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/brasky-product-filters-AND-19834-ion-publishing-and-featured/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/brasky-product-filters-AND-19834-ion-publishing-and-featured/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) tests/e2e/brasky.spec.js:50:1 › user CRUD, mismatched password validation and edit role payload 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: locator('main')
+    Expected substring: "no coinciden"
+    Received string:    "InicioUsuariosCrear registroVolver al listadoCrear UsuarioPrepara el acceso de un nuevo integrante del equipo.Datos de accesoCompleta los datos para mantener tu catálogo organizado.Nombre de usuario *Correo electrónico *Contraseña *Debe contener al menos 6 caracteres.Confirmar contraseña *RolAdministradorVendedorAntes de guardarAdministrador puede gestionar el catálogo y el equipo. Vendedor dispone de acceso de consulta a los productos.Puedes volver al listado para revisar o modificar este registro.Los campos con * son obligatorios.CancelarGuardar Usuario© 2026 BRAKSY RepuestosGestión de catálogo"
+    Timeout: 10000ms
+
+    Call log:
+      - Expect "toContainText" locator('main') with timeout 10000ms
+      - waiting for locator('main')
+        22 × locator resolved to <main tabindex="-1" id="main-content" class="workspace-content">…</main>
+           - unexpected value "InicioUsuariosCrear registroVolver al listadoCrear UsuarioPrepara el acceso de un nuevo integrante del equipo.Datos de accesoCompleta los datos para mantener tu catálogo organizado.Nombre de usuario *Correo electrónico *Contraseña *Debe contener al menos 6 caracteres.Confirmar contraseña *RolAdministradorVendedorAntes de guardarAdministrador puede gestionar el catálogo y el equipo. Vendedor dispone de acceso de consulta a los productos.Puedes volver al listado para revisar o modificar este registro.Los campos con * son obligatorios.CancelarGuardar Usuario© 2026 BRAKSY RepuestosGestión de catálogo"
+
+
+      49 |
+      50 | test('user CRUD, mismatched password validation and edit role payload',async({page,request})=>{
+    > 51 |  await login(page);await page.goto('/admin/usuarios/crear');await page.getByRole('textbox',{name:'Nombre de usuario',exact:true}).fill('e2e.user');await page.getByRole('textbox',{name:'Correo electrónico',exact:true}).fill('e2e.user@example.test');await page.locator('[name=password]').fill('Local!E2E423');await page.locator('[name=confirmPassword]').fill('Diferente!');await page.getByRole('button',{name:/Guardar Usuario/}).click();await expect(page.locator('main')).toContainText('no coinciden');await page.locator('[name=confirmPassword]').fill('Local!E2E423');await page.getByRole('combobox',{name:'Rol',exact:true}).selectOption('2');await page.getByRole('button',{name:/Guardar Usuario/}).click();await page.waitForURL('**/admin/usuarios');
+         |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       ^
+      52 |  let row=page.getByRole('row').filter({hasText:'e2e.user'});await row.getByRole('link',{name:'Editar registro'}).click();await page.getByRole('combobox',{name:'Rol',exact:true}).selectOption('Administrador');await page.getByRole('button',{name:/Actualizar|Guardar/}).click();await page.waitForURL('**/admin/usuarios');row=page.getByRole('row').filter({hasText:'e2e.user'});await expect(row).toContainText('Administrador');const auth=await request.post('/api/auth/login',{data:{username:'e2e.user',password:'Local!E2E423'}});expect((await auth.json()).role).toBe('Administrador');
+      53 |  await row.getByRole('button',{name:'Eliminar registro'}).click();await page.getByRole('dialog').getByRole('button',{name:'Eliminar',exact:true}).click();await expect(row).toHaveCount(0);
+      54 | });
+        at /root/proyectos/Brasky/frontend/tests/e2e/brasky.spec.js:51:471
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/brasky-user-CRUD-mismatche-12e98-ation-and-edit-role-payload/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/brasky-user-CRUD-mismatche-12e98-ation-and-edit-role-payload/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/brasky-user-CRUD-mismatche-12e98-ation-and-edit-role-payload/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/brasky-user-CRUD-mismatche-12e98-ation-and-edit-role-payload/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) tests/e2e/brasky.spec.js:56:1 › create, edit and delete product with codes, image URLs and technical fields 
+
+    Test timeout of 45000ms exceeded.
+
+    Error: locator.click: Test timeout of 45000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Agregar', exact: true })
+
+
+      56 | test('create, edit and delete product with codes, image URLs and technical fields',async({page})=>{
+      57 |  await login(page);await page.goto('/admin/productos/crear');await page.locator('[name=codigo]').fill('E2E-999');await page.locator('[name=codigoComer]').fill('COM-E2E-999');await page.locator('[name=producto]').fill('Producto E2E temporal');await page.locator('[name=marcaId]').selectOption('1');await page.locator('[name=categoryId]').selectOption('1');await page.locator('[name=descripcion]').fill('Registro automatizado local');
+    > 58 |  await page.getByPlaceholder('https://ejemplo.com/repuesto.jpg').fill('http://127.0.0.1:5188/images/parts-finder-piston.jpg');await page.getByRole('button',{name:'Agregar',exact:true}).click();await page.getByRole('button',{name:/Agregar Campo/}).click();await page.getByPlaceholder('Etiqueta (ej: Material)').fill('Modelo');await page.getByPlaceholder('Valor (ej: Aluminio Brazed)').fill('Ejemplo local');await page.getByRole('button',{name:'Guardar Producto',exact:true}).click();await page.waitForURL('**/admin/productos');
+         |                                                                                                                                                                                          ^
+      59 |  await page.getByRole('textbox',{name:'Buscar productos',exact:true}).fill('E2E-999');let row=page.locator('tbody tr').filter({hasText:'E2E-999'});await expect(row).toContainText('Producto E2E temporal');await row.getByRole('link',{name:'Editar registro'}).click();await page.locator('[name=producto]').fill('Producto E2E editado');await page.getByRole('button',{name:/Actualizar Producto|Guardar Cambios/}).click();await page.waitForURL('**/admin/productos*');await page.getByRole('textbox',{name:'Buscar productos',exact:true}).fill('E2E-999');row=page.locator('tbody tr').filter({hasText:'E2E-999'});await expect(row).toContainText('Producto E2E editado');await row.getByRole('button',{name:'Eliminar registro'}).click();await page.getByRole('dialog').getByRole('button',{name:'Eliminar',exact:true}).click();await expect(page.locator('tbody')).toContainText('No hay productos');
+      60 | });
+      61 |
+        at /root/proyectos/Brasky/frontend/tests/e2e/brasky.spec.js:58:186
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/brasky-create-edit-and-del-8bb8f-e-URLs-and-technical-fields/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/brasky-create-edit-and-del-8bb8f-e-URLs-and-technical-fields/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/brasky-create-edit-and-del-8bb8f-e-URLs-and-technical-fields/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/brasky-create-edit-and-del-8bb8f-e-URLs-and-technical-fields/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) tests/e2e/brasky.spec.js:68:1 › seller has no edit controls and admin routes deny access ──────
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: locator('tbody')
+    Expected substring: "Solo lectura"
+    Received string:    "Importado Excel E2EE2E-IMPORT-1 · E2E-COM-IMPORT-1Ejemplo importado localHyundaiMotorFiltro de aceiteBK-00001 · RP-1001Filtro de aceite para transporte liviano y pesado. Registro de demostración local.HyundaiMotorPastillas de frenoBK-00002 · RP-1002Pastillas de freno para transporte liviano y pesado. Registro de demostración local.ToyotaSistema de frenosAmortiguador delanteroBK-00003 · RP-1003Amortiguador delantero para transporte liviano y pesado. Registro de demostración local.IsuzuSuspensiónKit de embragueBK-00004 · RP-1004Kit de embrague para transporte liviano y pesado. Registro de demostración local.JACTransmisiónAlternadorBK-00005 · RP-1005Alternador para transporte liviano y pesado. Registro de demostración local.FotonSistema eléctricoEmpaque de culataBK-00006 · RP-1006Empaque de culata para transporte liviano y pesado. Registro de demostración local.NissanMotor"
+    Timeout: 10000ms
+
+    Call log:
+      - Expect "toContainText" locator('tbody') with timeout 10000ms
+      - waiting for locator('tbody')
+        23 × locator resolved to <tbody>…</tbody>
+           - unexpected value "Importado Excel E2EE2E-IMPORT-1 · E2E-COM-IMPORT-1Ejemplo importado localHyundaiMotorFiltro de aceiteBK-00001 · RP-1001Filtro de aceite para transporte liviano y pesado. Registro de demostración local.HyundaiMotorPastillas de frenoBK-00002 · RP-1002Pastillas de freno para transporte liviano y pesado. Registro de demostración local.ToyotaSistema de frenosAmortiguador delanteroBK-00003 · RP-1003Amortiguador delantero para transporte liviano y pesado. Registro de demostración local.IsuzuSuspensiónKit de embragueBK-00004 · RP-1004Kit de embrague para transporte liviano y pesado. Registro de demostración local.JACTransmisiónAlternadorBK-00005 · RP-1005Alternador para transporte liviano y pesado. Registro de demostración local.FotonSistema eléctricoEmpaque de culataBK-00006 · RP-1006Empaque de culata para transporte liviano y pesado. Registro de demostración local.NissanMotor"
+
+
+      67 |
+      68 | test('seller has no edit controls and admin routes deny access',async({page,request})=>{
+    > 69 |  await login(page,seller);await expect(page.getByRole('button',{name:'Importar',exact:true})).toHaveCount(0);await expect(page.getByRole('link',{name:'Editar registro'})).toHaveCount(0);await expect(page.locator('tbody')).toContainText('Solo lectura');await page.goto('/admin/usuarios');await page.waitForURL('**/vendedor/acceso-denegado');await expect(page.getByRole('heading',{name:/Acceso/})).toBeVisible();const token=await apiToken(request,seller);expect((await request.delete('/api/products/1',{headers:{Authorization:`Bearer ${token}`}})).status()).toBe(403);await page.goto('/vendedor/productos/destacados');await expect(page.locator('h1')).toContainText('Productos');
+         |                                                                                                                                                                                                                               ^
+      70 | });
+      71 |
+      72 | test('recovery and reset run against local mail without sending email',async({page,request})=>{
+        at /root/proyectos/Brasky/frontend/tests/e2e/brasky.spec.js:69:223
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/brasky-seller-has-no-edit--76080-nd-admin-routes-deny-access/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/brasky-seller-has-no-edit--76080-nd-admin-routes-deny-access/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/brasky-seller-has-no-edit--76080-nd-admin-routes-deny-access/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/brasky-seller-has-no-edit--76080-nd-admin-routes-deny-access/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4 failed
+    tests/e2e/brasky.spec.js:29:1 › product filters, AND search, page size, pagination, publishing and featured 
+    tests/e2e/brasky.spec.js:50:1 › user CRUD, mismatched password validation and edit role payload 
+    tests/e2e/brasky.spec.js:56:1 › create, edit and delete product with codes, image URLs and technical fields 
+    tests/e2e/brasky.spec.js:68:1 › seller has no edit controls and admin routes deny access ───────
+  13 passed (5.4m)

@@ -1,0 +1,20 @@
+[
+  {
+    "width": 1440,
+    "path": "/",
+    "duration": "2s, 2.4s",
+    "before": 5029,
+    "after": 5029,
+    "manualScrollingWorks": true,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "path": "/#categorias",
+    "duration": "2s, 2.4s",
+    "before": 4794,
+    "after": 4794,
+    "manualScrollingWorks": true,
+    "errors": []
+  }
+]

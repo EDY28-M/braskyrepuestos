@@ -1,0 +1,161 @@
+{
+  "base": "http://127.0.0.1:5185",
+  "checks": [
+    "Dynamic XML sitemap: 14 published products; 37 canonical, indexable URLs all return HTTP 200",
+    "Product name, both codes and content are in the initial HTML; Googlebot and regular visitors get identical pages; HEAD/ETag work",
+    "Legacy IDs/slugs/filters redirect; unknown, unpublished and removed products return 404; empty categories/search/facets stay outside the index and sitemap",
+    "Without JavaScript, product details, WhatsApp links and page 2 remain visible and usable",
+    "Hydration, SPA navigation, pagination URLs/canonicals, structured JSON, WhatsApp quantity and robots updates work on desktop/mobile without runtime errors"
+  ],
+  "errors": [],
+  "urls": [
+    {
+      "url": "https://braksyrepuestos.com/",
+      "status": 200
+    },
+    {
+      "url": "https://braksyrepuestos.com/repuestos",
+      "status": 200
+    },
+    {
+      "url": "https://braksyrepuestos.com/repuestos?page=2",
+      "status": 200
+    },
+    {
+      "url": "https://braksyrepuestos.com/repuestos/motor",
+      "status": 200
+    },
+    {
+      "url": "https://braksyrepuestos.com/repuestos/marcas/nissan",
+      "status": 200
+    },
+    {
+      "url": "https://braksyrepuestos.com/repuestos/motor/nissan",
+      "status": 200
+    },
+    {
+      "url": "https://braksyrepuestos.com/repuestos/suspension",
+      "status": 200
+    },
+    {
+      "url": "https://braksyrepuestos.com/repuestos/marcas/toyota",
+      "status": 200
+    },
+    {
+      "url": "https://braksyrepuestos.com/repuestos/suspension/toyota",
+      "status": 200
+    },
+    {
+      "url": "https://braksyrepuestos.com/repuestos/sistema-electrico",
+      "status": 200
+    },
+    {
+      "url": "https://braksyrepuestos.com/repuestos/marcas/jac",
+      "status": 200
+    },
+    {
+      "url": "https://braksyrepuestos.com/repuestos/sistema-electrico/jac",
+      "status": 200
+    },
+    {
+      "url": "https://braksyrepuestos.com/repuestos/marcas/foton",
+      "status": 200
+    },
+    {
+      "url": "https://braksyrepuestos.com/repuestos/motor/foton",
+      "status": 200
+    },
+    {
+      "url": "https://braksyrepuestos.com/repuestos/sistema-electrico/toyota",
+      "status": 200
+    },
+    {
+      "url": "https://braksyrepuestos.com/repuestos/marcas/hyundai",
+      "status": 200
+    },
+    {
+      "url": "https://braksyrepuestos.com/repuestos/suspension/hyundai",
+      "status": 200
+    },
+    {
+      "url": "https://braksyrepuestos.com/repuestos/motor/hyundai",
+      "status": 200
+    },
+    {
+      "url": "https://braksyrepuestos.com/repuestos/marcas/isuzu",
+      "status": 200
+    },
+    {
+      "url": "https://braksyrepuestos.com/repuestos/suspension/isuzu",
+      "status": 200
+    },
+    {
+      "url": "https://braksyrepuestos.com/repuestos/sistema-electrico/foton",
+      "status": 200
+    },
+    {
+      "url": "https://braksyrepuestos.com/repuestos/sistema-electrico/isuzu",
+      "status": 200
+    },
+    {
+      "url": "https://braksyrepuestos.com/repuestos/motor/jac",
+      "status": 200
+    },
+    {
+      "url": "https://braksyrepuestos.com/repuestos/motor/nissan/empaque-de-culata-6",
+      "status": 200
+    },
+    {
+      "url": "https://braksyrepuestos.com/repuestos/suspension/toyota/terminal-de-direccion-8",
+      "status": 200
+    },
+    {
+      "url": "https://braksyrepuestos.com/repuestos/sistema-electrico/jac/motor-de-arranque-10",
+      "status": 200
+    },
+    {
+      "url": "https://braksyrepuestos.com/repuestos/motor/foton/filtro-de-combustible-11",
+      "status": 200
+    },
+    {
+      "url": "https://braksyrepuestos.com/repuestos/sistema-electrico/toyota/sensor-de-oxigeno-21",
+      "status": 200
+    },
+    {
+      "url": "https://braksyrepuestos.com/repuestos/suspension/hyundai/bomba-de-direccion-hidraulica-20",
+      "status": 200
+    },
+    {
+      "url": "https://braksyrepuestos.com/repuestos/motor/hyundai/filtro-de-aceite-1",
+      "status": 200
+    },
+    {
+      "url": "https://braksyrepuestos.com/repuestos/suspension/isuzu/amortiguador-delantero-3",
+      "status": 200
+    },
+    {
+      "url": "https://braksyrepuestos.com/repuestos/sistema-electrico/foton/alternador-5",
+      "status": 200
+    },
+    {
+      "url": "https://braksyrepuestos.com/repuestos/suspension/hyundai/buje-de-suspension-13",
+      "status": 200
+    },
+    {
+      "url": "https://braksyrepuestos.com/repuestos/sistema-electrico/isuzu/sensor-de-temperatura-15",
+      "status": 200
+    },
+    {
+      "url": "https://braksyrepuestos.com/repuestos/motor/jac/anillo-de-piston-16",
+      "status": 200
+    },
+    {
+      "url": "https://braksyrepuestos.com/repuestos/motor/foton/bomba-de-agua-17",
+      "status": 200
+    },
+    {
+      "url": "https://braksyrepuestos.com/repuestos/motor/nissan/correa-de-distribucion-18",
+      "status": 200
+    }
+  ]
+}

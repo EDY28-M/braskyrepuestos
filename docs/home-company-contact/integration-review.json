@@ -1,0 +1,8 @@
+{
+  "checks": [
+    "Email/message-only form, API validation, preserved errors, SMTP delivery, Reply-To, success animation and WCAG",
+    "Mobile320/390, reduced-motion, honest queued status, encrypted durable spool and background retry",
+    "Recovery email uses Brasky URL, real reset updates password, reset token can only be used once"
+  ],
+  "errors": []
+}

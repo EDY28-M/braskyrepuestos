@@ -1,0 +1,45 @@
+{
+  "errors": [],
+  "report": [
+    {
+      "name": "products",
+      "violations": []
+    },
+    {
+      "name": "dashboard",
+      "violations": []
+    },
+    {
+      "name": "create-product",
+      "violations": []
+    },
+    {
+      "name": "categories",
+      "violations": []
+    },
+    {
+      "name": "create-category",
+      "violations": []
+    },
+    {
+      "name": "brands",
+      "violations": []
+    },
+    {
+      "name": "users",
+      "violations": []
+    },
+    {
+      "name": "create-user",
+      "violations": []
+    },
+    {
+      "name": "settings",
+      "violations": []
+    },
+    {
+      "name": "available",
+      "violations": []
+    }
+  ]
+}

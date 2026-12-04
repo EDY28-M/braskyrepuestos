@@ -1,0 +1,53 @@
+{
+  "name": "BRAKSY Repuestos",
+  "short_name": "BRAKSY",
+  "description": "L\u00edderes en importaci\u00f3n de repuestos coreanos y chinos para veh\u00edculos",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0C0E12",
+  "theme_color": "#0C0E12",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/brand/braksy-original.png",
+      "sizes": "1448x1086",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "categories": [
+    "business",
+    "shopping",
+    "automotive"
+  ],
+  "lang": "es-PE",
+  "dir": "ltr",
+  "prefer_related_applications": false,
+  "shortcuts": [
+    {
+      "name": "Cat\u00e1logo",
+      "short_name": "Cat\u00e1logo",
+      "description": "Ver cat\u00e1logo de productos",
+      "url": "/productos",
+      "icons": [
+        {
+          "src": "/icon-96x96.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Nosotros",
+      "short_name": "Nosotros",
+      "description": "Con\u00f3cenos",
+      "url": "/nosotros",
+      "icons": [
+        {
+          "src": "/icon-96x96.png",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ]
+}

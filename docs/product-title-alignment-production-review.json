@@ -1,0 +1,21 @@
+{
+  "base": "http://173.249.205.5:8081",
+  "errors": [],
+  "checks": [
+    {
+      "width": 1440,
+      "rows": 7,
+      "maxDifference": 0.0078125
+    },
+    {
+      "width": 390,
+      "rows": 7,
+      "maxDifference": 0.0078125
+    },
+    {
+      "width": 320,
+      "rows": 7,
+      "maxDifference": 0.0078125
+    }
+  ]
+}

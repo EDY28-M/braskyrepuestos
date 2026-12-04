@@ -1,0 +1,22 @@
+
+> brasky-frontend@1.0.0 test
+> playwright test --grep login errors|session persistence|server-side session revocation|recovery and reset|admin hostname
+
+[WebServer] (node:1247098) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 6 tests using 1 worker
+
+[WebServer] Browserslist: browsers data (caniuse-lite) is 9 months old. Please run:
+[WebServer]   npx update-browserslist-db@latest
+[WebServer]   Why you should do it regularly: https://github.com/browserslist/update-db#readme
+(node:1247119) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node-22 --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/e2e/brasky.spec.js:12:1 › login errors, manual credentials, role redirect, reload and logout (14.7s)
+  ✓  2 tests/e2e/brasky.spec.js:72:1 › recovery and reset run against local mail without sending email (7.3s)
+  ✓  3 tests/e2e/brasky.spec.js:88:1 › server-side session revocation clears auth and protected query state (7.4s)
+  ✓  4 tests/e2e/brasky.spec.js:101:1 › admin hostname retains root and login aliases (3.9s)
+  ✓  5 tests/e2e/brasky.spec.js:106:2 › session persistence follows remember me = false (13.7s)
+  ✓  6 tests/e2e/brasky.spec.js:106:2 › session persistence follows remember me = true (12.8s)
+
+  6 passed (1.1m)

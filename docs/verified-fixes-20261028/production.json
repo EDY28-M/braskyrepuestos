@@ -1,0 +1,36 @@
+{
+  "readonly": true,
+  "checks": [
+    "Production: 20 records preserved, 14 published, no brake products, compatibility search works and public category counts match publication",
+    "Production desktop/mobile: correct product URLs in WhatsApp, populated home categories and no horizontal overflow",
+    "Production admin: existing editor and personalization load; local photo control fits 320/390/1440 px; no production catalog edits made by the smoke test"
+  ],
+  "errors": [],
+  "layouts": [
+    {
+      "surface": "public home and product",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "surface": "public home and product",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "surface": "product editor",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "surface": "product editor",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "surface": "product editor",
+      "width": 1440,
+      "overflow": false
+    }
+  ]
+}

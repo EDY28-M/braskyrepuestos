@@ -1,0 +1,1 @@
+function e(i){if(!i)return"";const t=String(i).trim();if(!t)return"";if(/^https?:\/\//i.test(t)||t.startsWith("data:")||t.startsWith("blob:"))return t;const s="/api",r=t.startsWith("/")?t:`/${t}`;if(/^https?:\/\//i.test(s))try{return`${new URL(s).origin}${r}`}catch{return r}return r}export{e as r};

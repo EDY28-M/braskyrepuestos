@@ -1,0 +1,40 @@
+{
+  "Admin": {
+    "login": 200,
+    "readonly_checks": {
+      "/api/products": {
+        "status": 200,
+        "count": 20
+      },
+      "/api/categories": {
+        "status": 200,
+        "count": 5
+      },
+      "/api/nombremarcas": {
+        "status": 200,
+        "count": 6
+      },
+      "/api/site-settings": {
+        "status": 200,
+        "count": null
+      }
+    }
+  },
+  "Vendedor": {
+    "login": 200,
+    "readonly_checks": {
+      "/api/products": {
+        "status": 200,
+        "count": 20
+      },
+      "/api/categories": {
+        "status": 200,
+        "count": 5
+      },
+      "/api/nombremarcas": {
+        "status": 200,
+        "count": 6
+      }
+    }
+  }
+}

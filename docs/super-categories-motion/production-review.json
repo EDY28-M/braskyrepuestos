@@ -1,0 +1,24 @@
+[
+  {
+    "width": 1440,
+    "animatedCards": 3,
+    "duration": 600,
+    "delays": [
+      0,
+      97,
+      188
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "animatedCards": 3,
+    "duration": 600,
+    "delays": [
+      0,
+      97,
+      188
+    ],
+    "errors": []
+  }
+]

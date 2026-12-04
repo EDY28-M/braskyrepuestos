@@ -1,0 +1,11 @@
+{
+  "url": "http://173.249.205.5:8081/",
+  "requestedLimit": 20,
+  "eligibleFeaturedProducts": 12,
+  "rendered": 12,
+  "advances": 8,
+  "lastReachable": true,
+  "previousWorks": true,
+  "errors": [],
+  "apiStatus": 200
+}

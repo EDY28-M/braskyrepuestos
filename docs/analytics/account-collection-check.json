@@ -1,0 +1,26 @@
+{
+  "accountReportsAccess": false,
+  "accepted": [
+    {
+      "event": "page_view",
+      "measurementId": "G-2QRYTL6EXY",
+      "status": 204,
+      "keyEvent": false,
+      "debug": false
+    },
+    {
+      "event": "scroll",
+      "measurementId": "G-2QRYTL6EXY",
+      "status": 204,
+      "keyEvent": false,
+      "debug": false
+    },
+    {
+      "event": "whatsapp_click",
+      "measurementId": "G-2QRYTL6EXY",
+      "status": 204,
+      "keyEvent": true,
+      "debug": false
+    }
+  ]
+}

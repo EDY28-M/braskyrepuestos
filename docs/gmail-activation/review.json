@@ -1,0 +1,13 @@
+{
+  "smtp": "Gmail STARTTLS authentication accepted",
+  "checks": [
+    "Production Home form delivered the test consultation to Gmail SMTP and displayed sent confirmation",
+    "Contact test confirmed in the configured Gmail INBOX via read-only IMAP",
+    "Production recovery response excludes tokens; database stores an unexpired token hash; account password unchanged",
+    "New production password-recovery email confirmed in Gmail INBOX via read-only IMAP without reading its token"
+  ],
+  "errors": [],
+  "deliveryStatus": "sent",
+  "contactReceivedInInbox": true,
+  "recoveryReceivedInInbox": true
+}

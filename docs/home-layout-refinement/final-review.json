@@ -1,0 +1,40 @@
+{
+  "checks": [
+    "Exact existing copy, font families, sizes, weights and text colors preserved",
+    "1440/1000/900/768/390/320 layout, aligned desktop columns, mobile gaps, WCAG, preserved error/retry and success animation",
+    "Personalization supports empty, one-photo and six-photo company layouts without changing production data"
+  ],
+  "errors": [],
+  "sizes": [
+    {
+      "width": 1440,
+      "contactColumns": 2,
+      "gap": 48
+    },
+    {
+      "width": 1000,
+      "contactColumns": 2,
+      "gap": 28
+    },
+    {
+      "width": 900,
+      "contactColumns": 1,
+      "gap": 32
+    },
+    {
+      "width": 768,
+      "contactColumns": 1,
+      "gap": 32
+    },
+    {
+      "width": 390,
+      "contactColumns": 1,
+      "gap": 32
+    },
+    {
+      "width": 320,
+      "contactColumns": 1,
+      "gap": 32
+    }
+  ]
+}

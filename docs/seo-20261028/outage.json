@@ -1,0 +1,5 @@
+{
+  "api_outage_status": 503,
+  "retry_after": "30",
+  "no_false_404": true
+}

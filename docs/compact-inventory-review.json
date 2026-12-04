@@ -1,0 +1,62 @@
+{
+  "base": "http://127.0.0.1:5179",
+  "errors": [],
+  "checks": [
+    "Inline description and technical details expand and collapse",
+    "Category and search compose, persist in URL, and clear together",
+    "Seller remains read-only and can inspect product details"
+  ],
+  "layouts": [
+    {
+      "width": 1440,
+      "scroll": 1440
+    },
+    {
+      "width": 1024,
+      "scroll": 1024
+    },
+    {
+      "width": 768,
+      "scroll": 768
+    },
+    {
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "width": 320,
+      "scroll": 320
+    }
+  ],
+  "accessibility": [
+    {
+      "state": "desktop",
+      "violations": []
+    },
+    {
+      "state": "expanded",
+      "violations": []
+    },
+    {
+      "state": "publishing",
+      "violations": []
+    },
+    {
+      "state": "mobile",
+      "violations": []
+    },
+    {
+      "state": "dark",
+      "violations": []
+    },
+    {
+      "state": "empty",
+      "violations": []
+    },
+    {
+      "state": "seller-mobile",
+      "violations": []
+    }
+  ],
+  "rowHeight": 77
+}

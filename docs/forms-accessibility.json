@@ -1,0 +1,38 @@
+[
+  {
+    "route": "/admin/productos/crear",
+    "violations": []
+  },
+  {
+    "route": "/admin/productos/editar/1",
+    "violations": []
+  },
+  {
+    "route": "/admin/categorias",
+    "violations": []
+  },
+  {
+    "route": "/admin/categorias/crear",
+    "violations": []
+  },
+  {
+    "route": "/admin/nombre-marca",
+    "violations": []
+  },
+  {
+    "route": "/admin/usuarios",
+    "violations": []
+  },
+  {
+    "route": "/admin/usuarios/crear",
+    "violations": []
+  },
+  {
+    "route": "/admin/personalizacion",
+    "violations": []
+  },
+  {
+    "route": "/admin/productos/destacados",
+    "violations": []
+  }
+]

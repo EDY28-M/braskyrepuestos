@@ -1,0 +1,10 @@
+import {Client} from '@modelcontextprotocol/sdk/client/index.js';
+import {StdioClientTransport} from '@modelcontextprotocol/sdk/client/stdio.js';
+import fs from 'node:fs/promises';
+const transport=new StdioClientTransport({command:'/root/.npm/_npx/9b9809298fe40d2c/node_modules/.bin/rea',args:['mcp'],stderr:'pipe'});
+const client=new Client({name:'brasky-reference-review',version:'1.0.0'});
+await client.connect(transport);
+const {tools}=await client.listTools();
+await fs.writeFile('docs/public-refresh/rea-tools.json',JSON.stringify(tools.filter(t=>/browser|web_screenshot|web_page/.test(t.name)),null,2));
+console.log('REA MCP conectado:',tools.length,'herramientas disponibles');
+await client.close();

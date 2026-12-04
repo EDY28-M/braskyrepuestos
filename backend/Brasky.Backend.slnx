@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Brasky.Api/Brasky.Api.csproj" />
+    <Project Path="src/Brasky.Application/Brasky.Application.csproj" />
+    <Project Path="src/Brasky.Domain/Brasky.Domain.csproj" />
+    <Project Path="src/Brasky.Infrastructure/Brasky.Infrastructure.csproj" />
+  </Folder>
+</Solution>

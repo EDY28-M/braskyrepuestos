@@ -1,0 +1,10 @@
+{
+  "originalFilesVerified": 206,
+  "migratedSourceFiles": 118,
+  "originalRouteDeclarations": 39,
+  "migratedRouteDeclarations": 40,
+  "unchangedServiceFiles": 4,
+  "unchangedFunctionalFiles": 11,
+  "missingRoutes": 0,
+  "originalAvailable": true
+}

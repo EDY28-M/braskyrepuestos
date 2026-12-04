@@ -1,0 +1,38 @@
+
+> brasky-frontend@1.0.0 test:unit
+> node --test tests/unit/*.test.mjs
+
+TAP version 13
+# Subtest: protected API rejects missing, fake and modified JWTs
+ok 1 - protected API rejects missing, fake and modified JWTs
+  ---
+  duration_ms: 1885.449012
+  type: 'test'
+  ...
+# Subtest: seller cannot mutate or read users; logout revokes token
+ok 2 - seller cannot mutate or read users; logout revokes token
+  ---
+  duration_ms: 1288.293277
+  type: 'test'
+  ...
+# Subtest: password reset is one use and changes actual authentication
+ok 3 - password reset is one use and changes actual authentication
+  ---
+  duration_ms: 944.731341
+  type: 'test'
+  ...
+# Subtest: delete category in use fails; duplicate codes fail; public filter hides inactive
+ok 4 - delete category in use fails; duplicate codes fail; public filter hides inactive
+  ---
+  duration_ms: 978.281392
+  type: 'test'
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 4
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 9441.046022

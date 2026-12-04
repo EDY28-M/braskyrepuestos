@@ -1,0 +1,30 @@
+{
+  "results": [
+    {
+      "width": 1440,
+      "status": 200,
+      "renderedInHtml": true,
+      "service": "Atención presencial en Ate, Lima · Envíos a todo el Perú",
+      "phone": "+51 960 268 264",
+      "href": "tel:+51960268264",
+      "flag": "Perú",
+      "overflow": false,
+      "errors": [],
+      "assetFailures": []
+    },
+    {
+      "width": 390,
+      "status": 200,
+      "renderedInHtml": true,
+      "service": "Atención presencial en Ate, Lima · Envíos a todo el Perú",
+      "phone": "+51 960 268 264",
+      "href": "tel:+51960268264",
+      "flag": "Perú",
+      "overflow": false,
+      "contactNavigation": "https://braksyrepuestos.com/#contacto",
+      "errors": [],
+      "assetFailures": []
+    }
+  ],
+  "identicalIndex": true
+}

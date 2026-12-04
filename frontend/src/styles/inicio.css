@@ -1,0 +1,852 @@
+/* ========================================
+   ESTILOS PIXEL-PERFECT PARA INICIO
+   Migración fiel del HTML original (Google Stitch)
+   Ajustes de escala para laptop sin cambiar diseño
+   ======================================== */
+
+/* ========================================
+   WRAPPER PRINCIPAL - SCROLL GARANTIZADO
+   ======================================== */
+
+
+.inicio-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* ========================================
+   CONTAINER GLOBAL - ALINEACIÓN CONSISTENTE
+   Un solo container para todo el contenido.
+   Reduce gutters y alinea logo con hero.
+   ======================================== */
+.page-container {
+  width: 100%;
+  max-width: 1500px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  /* 16px móvil */
+  padding-right: 1rem;
+}
+
+
+@media (min-width: 640px) {
+  .page-container {
+    padding-left: 1rem;
+    /* 24px tablet */
+    padding-right: 1rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .page-container {
+    padding-left: 2rem;
+    /* 32px desktop */
+    padding-right: 2rem;
+  }
+}
+
+/* ========================================
+   HOVER EFFECTS & CARD LAYOUT
+   ======================================== */
+.grid-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.grid-card:hover .card-img {
+  transform: scale(1.05);
+}
+
+/* Ensure grid items stretch to equal height */
+.grid-cols-1.md\\:grid-cols-2.lg\\:grid-cols-3 {
+  align-items: stretch;
+}
+
+.grid-cols-1.md\\:grid-cols-2.lg\\:grid-cols-3>* {
+  height: 100%;
+}
+
+/* ========================================
+   NAVIGATION ACTIVE STATE ANIMATION - PIXEL-PERFECT UNDERLINE BAR
+   ======================================== */
+.nav-link {
+  position: relative;
+  padding-bottom: 12px;
+  /* Space for the underline bar */
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%) scaleX(0);
+  width: 100%;
+  /* Match the text width exactly */
+  max-width: 60px;
+  /* Maximum width to prevent oversized bars */
+  height: 3px;
+  background-color: #001aff;
+  transform-origin: center;
+  transition: transform 220ms ease, opacity 220ms ease;
+  opacity: 0;
+  border-radius: 1px;
+  /* Slightly rounded edges if desired */
+}
+
+.nav-link.active::after,
+.nav-link[aria-current="page"]::after {
+  transform: translateX(-50%) scaleX(1);
+  opacity: 1;
+}
+
+/* Handle the NavLink active state */
+a[aria-current="page"] .nav-link::after {
+  transform: translateX(-50%) scaleX(1);
+  opacity: 1;
+}
+
+/* ========================================
+   ELEMENTOS DECORATIVOS
+   ======================================== */
+.asymmetrical-line {
+  height: 120%;
+  width: 4px;
+  background-color: #001aff;
+  position: absolute;
+  left: -20px;
+  top: -10%;
+}
+
+/* ========================================
+   NEWSLETTER INPUT (FOOTER)
+   ======================================== */
+.newsletter-input {
+  background-color: transparent;
+  width: 100%;
+  outline: none;
+  color: white;
+  border: none;
+  padding: 0;
+}
+
+.newsletter-input::placeholder {
+  color: #93c5fd;
+}
+
+.newsletter-input:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+/* ========================================
+   RESPONSIVE - MOBILE (<=640px)
+   ======================================== */
+@media (max-width: 640px) {
+  .hero-section {
+    min-height: auto;
+    padding-top: 0rem;
+    padding-bottom: 1rem;
+  }
+
+  .product-card-content {
+    padding: 1rem;
+  }
+
+  .header-container {
+    height: 3.5rem;
+  }
+
+  .mobile-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 0.75rem 0;
+    border-top: 1px solid #e5e7eb;
+  }
+
+  .footer-grid {
+    gap: 1.5rem;
+  }
+}
+
+/* ========================================
+   RESPONSIVE - TABLET (641-1023px)
+   ======================================== */
+@media (min-width: 641px) and (max-width: 1023px) {
+  .hero-section {
+    min-height: 50vh;
+  }
+}
+
+/* ========================================
+   RESPONSIVE - DESKTOP (>=1024px)
+   ======================================== */
+@media (min-width: 1024px) {
+  .hero-section {
+    min-height: 480px;
+  }
+}
+
+/* ========================================
+   RESPONSIVE - LARGE DESKTOP (>=1440px)
+   ======================================== */
+@media (min-width: 1440px) {
+  .hero-section {
+    min-height: 540px;
+  }
+}
+
+/* ========================================
+   BRAND CAROUSEL - INFINITE SCROLL
+   ======================================== */
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes scroll-right {
+  0% {
+    transform: translateX(-50%);
+  }
+
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.brand-carousel {
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+}
+
+.brand-carousel::before,
+.brand-carousel::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 100px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.brand-carousel::before {
+  left: 0;
+  background: linear-gradient(to right, white, transparent);
+}
+
+.brand-carousel::after {
+  right: 0;
+  background: linear-gradient(to left, white, transparent);
+}
+
+.brand-carousel-track {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  padding: 1rem 0;
+  animation: scroll-left 25s linear infinite;
+  width: max-content;
+}
+
+.brand-carousel-track:hover {
+  animation-play-state: paused;
+}
+
+.brand-carousel-track.reverse {
+  animation: scroll-right 25s linear infinite;
+}
+
+.brand-carousel-track img {
+  height: 3rem;
+  width: auto;
+  opacity: 0.7;
+  filter: grayscale(100%);
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.brand-carousel-track img:hover {
+  opacity: 1;
+  filter: grayscale(0%);
+  transform: scale(1.1);
+}
+
+@media (min-width: 768px) {
+  .brand-carousel-track {
+    gap: 4rem;
+  }
+
+  .brand-carousel-track img {
+    height: 4rem;
+  }
+}
+
+/* ========================================
+   SELECTOR DEL HERO — corona de diferencial
+   Pieza circular con dientes, cubo de vidrio.
+   ======================================== */
+.parts-finder {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  aspect-ratio: 1 / 1;
+  height: auto;
+  flex-shrink: 0;
+  overflow: hidden;
+  color: #fff;
+  filter: drop-shadow(0 18px 32px rgba(0, 8, 40, 0.5));
+}
+
+.parts-finder-chrome {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.parts-finder-glass {
+  position: absolute;
+  inset: 11.5%;
+  border-radius: 50%;
+  background: linear-gradient(120deg, rgba(0, 8, 40, 0.62) 0%, rgba(0, 20, 204, 0.48) 55%, rgba(0, 8, 40, 0.7) 100%);
+  box-shadow: inset 0 0 40px rgba(0, 0, 0, 0.35), 0 0 24px rgba(250, 204, 21, 0.12);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  z-index: 2;
+  pointer-events: none;
+}
+
+.parts-finder-form {
+  position: absolute;
+  inset: 15% 16% 16%;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 0.7rem;
+  min-height: 0;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.parts-finder-form.is-compact {
+  inset: 14% 15.5% 15%;
+  gap: 0.48rem;
+}
+
+.parts-finder-kicker {
+  display: inline-block;
+  margin-bottom: 0.55rem;
+  padding: 0.22rem 0.7rem;
+  background: #159bff;
+  color: var(--text-primary);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  box-shadow: 0 8px 18px rgba(250, 204, 21, 0.35);
+}
+
+.parts-finder-title {
+  margin: 0;
+  font-family: 'Oswald', sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: #fff;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.55);
+}
+
+.parts-finder-title span {
+  display: block;
+  color: #159bff;
+  text-shadow: 0 0 20px rgba(255, 204, 0, 0.5), 2px 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.parts-finder-form.is-compact .parts-finder-title {
+  font-size: 22px;
+}
+
+.parts-finder-form.is-compact .parts-finder-select {
+  padding: 0.5rem 2.1rem 0.5rem 0.65rem;
+}
+
+.parts-finder-form.is-compact .parts-finder-submit {
+  padding: 0.62rem 0.75rem;
+}
+
+.parts-finder-form > header,
+.parts-finder-form > .parts-finder-submit {
+  flex: 0 0 auto;
+}
+
+.parts-finder-form > .parts-finder-submit {
+  margin-top: 0.15rem;
+}
+
+.parts-finder-block {
+  flex: 0 0 auto;
+}
+
+.parts-finder-block-lines {
+  flex: 0 1 auto;
+  min-height: 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.parts-finder-label {
+  display: block;
+  font-family: 'Oswald', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #159bff;
+  margin-bottom: 0.4rem;
+  text-shadow: 0 0 12px rgba(250, 204, 21, 0.45), 1px 1px 3px rgba(0, 0, 0, 0.65);
+}
+
+.parts-finder-select {
+  width: 100%;
+  appearance: none;
+  background: rgba(0, 8, 40, 0.72);
+  border: 1px solid rgba(250, 204, 21, 0.45);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.3;
+  padding: 0.62rem 2.25rem 0.62rem 0.75rem;
+  outline: none;
+  cursor: pointer;
+  border-radius: 0;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.55);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08), 0 0 12px rgba(250, 204, 21, 0.12);
+  transition: border-color 160ms ease, background 160ms ease, box-shadow 160ms ease;
+}
+
+.parts-finder-select:hover,
+.parts-finder-select:focus {
+  border-color: #159bff;
+  background: rgba(0, 8, 70, 0.72);
+}
+
+.parts-finder-select:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.parts-finder-select option {
+  background: #0014cc;
+  color: #fff;
+}
+
+.parts-finder-chevron {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 2.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #159bff;
+  pointer-events: none;
+}
+
+.parts-finder-empty {
+  margin: 0;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.parts-finder-chips {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-auto-rows: min-content;
+  align-content: start;
+  gap: 8px;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  max-height: 8.8rem;
+  padding-right: 2px;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(250, 204, 21, 0.7) transparent;
+}
+
+.parts-finder-chips.is-single {
+  grid-template-columns: 1fr;
+}
+
+.parts-finder-chips.is-single .parts-finder-chip-photo {
+  height: 64px;
+}
+
+.parts-finder-chips.is-many {
+  gap: 6px;
+  max-height: 7.2rem;
+}
+
+.parts-finder-chips.is-many .parts-finder-chip-photo {
+  height: 36px;
+}
+
+.parts-finder-chips.is-many .parts-finder-chip-name {
+  padding: 0.28rem 0.35rem 0.32rem;
+  font-size: 12px;
+}
+
+.parts-finder-chips::-webkit-scrollbar {
+  width: 4px;
+}
+
+.parts-finder-chips::-webkit-scrollbar-thumb {
+  background: rgba(250, 204, 21, 0.75);
+}
+
+.parts-finder-chip {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  flex: 0 0 auto;
+  min-height: 0;
+  background: rgba(0, 10, 70, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  cursor: pointer;
+  text-align: left;
+  overflow: hidden;
+  transition: border-color 160ms ease, box-shadow 160ms ease, background 160ms ease;
+}
+
+.parts-finder-chip:hover {
+  border-color: rgba(250, 204, 21, 0.7);
+}
+
+.parts-finder-chip.is-active {
+  border-color: #159bff;
+  box-shadow: inset 0 0 0 1px #159bff;
+  background: rgba(0, 8, 70, 0.7);
+}
+
+.parts-finder-chip-photo {
+  display: block;
+  position: relative;
+  flex: 0 0 auto;
+  height: 52px;
+  overflow: hidden;
+  background: rgba(0, 26, 255, 0.25);
+}
+
+.parts-finder-chip-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.parts-finder-chip-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.parts-finder-chip-name {
+  flex: 0 0 auto;
+  font-family: 'Oswald', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #fff;
+  padding: 0.35rem 0.45rem 0.4rem;
+  line-height: 1.2;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.75), 0 0 10px rgba(0, 0, 0, 0.35);
+}
+
+.parts-finder-chip.is-active .parts-finder-chip-name {
+  color: #159bff;
+  text-shadow: 0 0 14px rgba(250, 204, 21, 0.55), 1px 1px 3px rgba(0, 0, 0, 0.7);
+}
+
+.parts-finder-submit {
+  width: 100%;
+  background: #159bff;
+  color: var(--text-primary);
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 0.78rem 0.8rem;
+  border: 0;
+  cursor: pointer;
+  box-shadow: 0 10px 22px rgba(250, 204, 21, 0.42);
+  transition: background 160ms ease, transform 160ms ease, box-shadow 160ms ease;
+}
+
+.parts-finder-submit:hover {
+  background: #fde047;
+  box-shadow: 0 12px 26px rgba(250, 204, 21, 0.55);
+}
+
+.parts-finder-submit:active {
+  transform: scale(0.99);
+}
+
+@media (max-width: 1023px) {
+  .parts-finder-form {
+    inset: 14% 15% 15.5%;
+    gap: 0.55rem;
+  }
+
+  .parts-finder-form.is-compact {
+    inset: 13% 14.5% 14.5%;
+    gap: 0.4rem;
+  }
+
+  .parts-finder-kicker {
+    margin-bottom: 0.4rem;
+    font-size: 10px;
+  }
+
+  .parts-finder-title {
+    font-size: 22px;
+  }
+
+  .parts-finder-form.is-compact .parts-finder-title {
+    font-size: 20px;
+  }
+
+  .parts-finder-label {
+    margin-bottom: 0.28rem;
+    font-size: 11px;
+  }
+
+  .parts-finder-select {
+    padding: 0.55rem 2.1rem 0.55rem 0.7rem;
+    font-size: 14px;
+  }
+
+  .parts-finder-submit {
+    padding: 0.7rem 0.75rem;
+    font-size: 12px;
+  }
+
+  .parts-finder-chip-photo {
+    height: 42px;
+  }
+
+  .parts-finder-chips {
+    max-height: 8.2rem;
+    gap: 7px;
+  }
+
+  .parts-finder-chips.is-single .parts-finder-chip-photo {
+    height: 52px;
+  }
+
+  .parts-finder-chips.is-many {
+    max-height: 7.4rem;
+  }
+
+  .parts-finder-chips.is-many .parts-finder-chip-photo {
+    height: 34px;
+  }
+
+  .parts-finder-chip-name {
+    padding: 0.3rem 0.4rem 0.34rem;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 420px) {
+  .parts-finder-form {
+    inset: 13.5% 14.5% 15%;
+    gap: 0.45rem;
+  }
+
+  .parts-finder-title {
+    font-size: 20px;
+  }
+
+  .parts-finder-chip-photo {
+    height: 36px;
+  }
+
+  .parts-finder-chips.is-many .parts-finder-chip-photo {
+    height: 32px;
+  }
+
+  .parts-finder-chip-name {
+    font-size: 11px;
+  }
+}
+
+/* ========================================
+   VITRINA DE LÍNEAS — fichas técnicas sobre blanco
+   ======================================== */
+.line-showcase {
+  width: 100%;
+  background: var(--surface);
+  border-bottom: 1px solid #f3f4f6;
+  padding: 3rem 0 3.25rem;
+}
+
+.line-showcase-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .line-showcase-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1180px) {
+  .line-showcase-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.line-card {
+  display: grid;
+  grid-template-columns: 132px 1fr;
+  gap: 1rem 1.15rem;
+  align-items: center;
+  min-height: 168px;
+  padding: 1rem 1.15rem 1.1rem 1rem;
+  background: var(--surface);
+  border: 1px solid #e5e7eb;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
+}
+
+.line-card:hover {
+  border-color: #0014cc;
+  box-shadow: 0 12px 28px rgba(0, 20, 204, 0.08);
+  transform: translateY(-2px);
+}
+
+.line-card-art {
+  position: relative;
+  width: 132px;
+  height: 132px;
+  flex-shrink: 0;
+}
+
+.line-card-frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.line-card-art .cat-shape-art {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+}
+
+.line-card-svg,
+.line-card-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: 1;
+}
+
+.line-card-copy {
+  min-width: 0;
+}
+
+.line-card-kicker {
+  margin: 0 0 0.3rem;
+  font-family: 'Oswald', sans-serif;
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #ca8a04;
+}
+
+.line-card-copy h3 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.2rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #0014cc;
+  margin: 0 0 0.4rem;
+  line-height: 1.15;
+}
+
+.line-card-desc {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.45;
+  color: #4b5563;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.line-card-go {
+  display: inline-block;
+  margin-top: 0.7rem;
+  font-family: 'Oswald', sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+  border-bottom: 2px solid #159bff;
+}
+
+.line-card:hover .line-card-go {
+  color: #0014cc;
+}
+
+.line-card-skeleton {
+  min-height: 168px;
+  background: #f3f4f6;
+}
+
+@media (max-width: 520px) {
+  .line-card {
+    grid-template-columns: 1fr;
+    text-align: left;
+  }
+
+  .line-card-art {
+    width: 112px;
+    height: 112px;
+  }
+}

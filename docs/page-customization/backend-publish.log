@@ -1,0 +1,7 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  Brasky.Domain -> /root/proyectos/Brasky/backend/src/Brasky.Domain/bin/Release/net10.0/Brasky.Domain.dll
+  Brasky.Application -> /root/proyectos/Brasky/backend/src/Brasky.Application/bin/Release/net10.0/Brasky.Application.dll
+  Brasky.Infrastructure -> /root/proyectos/Brasky/backend/src/Brasky.Infrastructure/bin/Release/net10.0/Brasky.Infrastructure.dll
+  Brasky.Api -> /root/proyectos/Brasky/backend/src/Brasky.Api/bin/Release/net10.0/Brasky.Api.dll
+  Brasky.Api -> /tmp/brasky-api-page-customization/

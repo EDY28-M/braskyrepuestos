@@ -1,0 +1,40 @@
+{
+  "base": "http://173.249.205.5:8081",
+  "roles": [
+    {
+      "role": "Administrador",
+      "numbering": "1–7 y 8–14",
+      "details": true,
+      "widths": [
+        {
+          "width": 390,
+          "table": 348,
+          "container": 348
+        },
+        {
+          "width": 320,
+          "table": 278,
+          "container": 278
+        }
+      ]
+    },
+    {
+      "role": "Vendedor",
+      "numbering": "1–7 y 8–14",
+      "details": true,
+      "widths": [
+        {
+          "width": 390,
+          "table": 348,
+          "container": 348
+        },
+        {
+          "width": 320,
+          "table": 278,
+          "container": 278
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

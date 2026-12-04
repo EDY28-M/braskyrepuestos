@@ -1,0 +1,454 @@
+{
+  "original": [
+    {
+      "route": "/",
+      "index": false,
+      "components": [
+        "LazyWrapper",
+        "Inicio"
+      ],
+      "permission": "",
+      "expression": "<LazyWrapper><Inicio /></LazyWrapper>",
+      "status": "Migrada"
+    },
+    {
+      "route": "/productos",
+      "index": false,
+      "components": [
+        "RedirectToCatalog"
+      ],
+      "permission": "",
+      "expression": "<RedirectToCatalog />",
+      "status": "Migrada"
+    },
+    {
+      "route": "/productos/:id",
+      "index": false,
+      "components": [
+        "LazyWrapper",
+        "ProductoDetalle"
+      ],
+      "permission": "",
+      "expression": "<LazyWrapper><ProductoDetalle /></LazyWrapper>",
+      "status": "Migrada"
+    },
+    {
+      "route": "/repuestos",
+      "index": false,
+      "components": [
+        "LazyWrapper",
+        "Productos"
+      ],
+      "permission": "",
+      "expression": "<LazyWrapper><Productos /></LazyWrapper>",
+      "status": "Migrada"
+    },
+    {
+      "route": "/repuestos/marcas/:marcaSlug",
+      "index": false,
+      "components": [
+        "LazyWrapper",
+        "Productos"
+      ],
+      "permission": "",
+      "expression": "<LazyWrapper><Productos /></LazyWrapper>",
+      "status": "Migrada"
+    },
+    {
+      "route": "/repuestos/:slug",
+      "index": false,
+      "components": [
+        "LazyWrapper",
+        "Productos"
+      ],
+      "permission": "",
+      "expression": "<LazyWrapper><Productos /></LazyWrapper>",
+      "status": "Migrada"
+    },
+    {
+      "route": "/repuestos/:categoriaSlug/:leafSlug",
+      "index": false,
+      "components": [
+        "RepuestosLeaf"
+      ],
+      "permission": "",
+      "expression": "<RepuestosLeaf />",
+      "status": "Migrada"
+    },
+    {
+      "route": "/repuestos/:categoriaSlug/:marcaSlug/:productoSlug",
+      "index": false,
+      "components": [
+        "LazyWrapper",
+        "ProductoDetalle"
+      ],
+      "permission": "",
+      "expression": "<LazyWrapper><ProductoDetalle /></LazyWrapper>",
+      "status": "Migrada"
+    },
+    {
+      "route": "/:categoriaSlug/:marcaSlug/:productoSlug",
+      "index": false,
+      "components": [
+        "LazyWrapper",
+        "ProductoDetalle"
+      ],
+      "permission": "",
+      "expression": "<LazyWrapper><ProductoDetalle /></LazyWrapper>",
+      "status": "Migrada"
+    },
+    {
+      "route": "/catalogo",
+      "index": false,
+      "components": [
+        "RedirectToCatalog"
+      ],
+      "permission": "",
+      "expression": "<RedirectToCatalog />",
+      "status": "Migrada"
+    },
+    {
+      "route": "/envios-provincias",
+      "index": false,
+      "components": [
+        "LazyWrapper",
+        "Servicios"
+      ],
+      "permission": "",
+      "expression": "<LazyWrapper><Servicios /></LazyWrapper>",
+      "status": "Migrada"
+    },
+    {
+      "route": "/nosotros",
+      "index": false,
+      "components": [
+        "LazyWrapper",
+        "Nosotros"
+      ],
+      "permission": "",
+      "expression": "<LazyWrapper><Nosotros /></LazyWrapper>",
+      "status": "Migrada"
+    },
+    {
+      "route": "/contacto",
+      "index": false,
+      "components": [
+        "LazyWrapper",
+        "Contact"
+      ],
+      "permission": "",
+      "expression": "<LazyWrapper><Contact /></LazyWrapper>",
+      "status": "Migrada"
+    },
+    {
+      "route": "/",
+      "index": false,
+      "components": [
+        "Navigate"
+      ],
+      "permission": "",
+      "expression": "<Navigate to=\"/login\" replace />",
+      "status": "Migrada"
+    },
+    {
+      "route": "/login",
+      "index": false,
+      "components": [
+        "LazyWrapper",
+        "AdminLogin"
+      ],
+      "permission": "",
+      "expression": "<LazyWrapper><AdminLogin /></LazyWrapper>",
+      "status": "Migrada"
+    },
+    {
+      "route": "/admin/login",
+      "index": false,
+      "components": [
+        "LazyWrapper",
+        "AdminLogin"
+      ],
+      "permission": "",
+      "expression": "<LazyWrapper><AdminLogin /></LazyWrapper>",
+      "status": "Migrada"
+    },
+    {
+      "route": "/admin/forgot-password",
+      "index": false,
+      "components": [
+        "LazyWrapper",
+        "ForgotPassword"
+      ],
+      "permission": "",
+      "expression": "<LazyWrapper><ForgotPassword /></LazyWrapper>",
+      "status": "Migrada"
+    },
+    {
+      "route": "/admin/reset-password",
+      "index": false,
+      "components": [
+        "LazyWrapper",
+        "ResetPassword"
+      ],
+      "permission": "",
+      "expression": "<LazyWrapper><ResetPassword /></LazyWrapper>",
+      "status": "Migrada"
+    },
+    {
+      "route": "/admin",
+      "index": true,
+      "components": [
+        "AdminLazyWrapper",
+        "DashboardRedirect"
+      ],
+      "permission": "",
+      "expression": "<AdminLazyWrapper><DashboardRedirect /></AdminLazyWrapper>",
+      "status": "Migrada"
+    },
+    {
+      "route": "/admin/acceso-denegado",
+      "index": false,
+      "components": [
+        "LazyWrapper",
+        "AccessDenied"
+      ],
+      "permission": "",
+      "expression": "<LazyWrapper><AccessDenied /></LazyWrapper>",
+      "status": "Migrada"
+    },
+    {
+      "route": "/admin/productos",
+      "index": false,
+      "components": [
+        "ProtectedRoute",
+        "AdminLazyWrapper",
+        "ProductosList"
+      ],
+      "permission": "PRODUCTOS_VIEW",
+      "expression": "<ProtectedRoute permission={PERMISSIONS.PRODUCTOS_VIEW}> <AdminLazyWrapper><ProductosList /></AdminLazyWrapper> </ProtectedRoute>",
+      "status": "Migrada"
+    },
+    {
+      "route": "/admin/productos/destacados",
+      "index": false,
+      "components": [
+        "ProtectedRoute",
+        "AdminLazyWrapper",
+        "ProductosDestacados"
+      ],
+      "permission": "PRODUCTOS_VIEW",
+      "expression": "<ProtectedRoute permission={PERMISSIONS.PRODUCTOS_VIEW}> <AdminLazyWrapper><ProductosDestacados /></AdminLazyWrapper> </ProtectedRoute>",
+      "status": "Migrada"
+    },
+    {
+      "route": "/admin/productos/crear",
+      "index": false,
+      "components": [
+        "ProtectedRoute",
+        "LazyWrapper",
+        "ProductosCreate"
+      ],
+      "permission": "PRODUCTOS_CREATE",
+      "expression": "<ProtectedRoute permission={PERMISSIONS.PRODUCTOS_CREATE}> <LazyWrapper><ProductosCreate /></LazyWrapper> </ProtectedRoute>",
+      "status": "Migrada"
+    },
+    {
+      "route": "/admin/productos/editar/:id",
+      "index": false,
+      "components": [
+        "ProtectedRoute",
+        "LazyWrapper",
+        "ProductosEdit"
+      ],
+      "permission": "PRODUCTOS_EDIT",
+      "expression": "<ProtectedRoute permission={PERMISSIONS.PRODUCTOS_EDIT}> <LazyWrapper><ProductosEdit /></LazyWrapper> </ProtectedRoute>",
+      "status": "Migrada"
+    },
+    {
+      "route": "/admin/categorias",
+      "index": false,
+      "components": [
+        "ProtectedRoute",
+        "AdminLazyWrapper",
+        "CategoriasList"
+      ],
+      "permission": "CATEGORIAS_VIEW",
+      "expression": "<ProtectedRoute permission={PERMISSIONS.CATEGORIAS_VIEW}> <AdminLazyWrapper><CategoriasList /></AdminLazyWrapper> </ProtectedRoute>",
+      "status": "Migrada"
+    },
+    {
+      "route": "/admin/categorias/crear",
+      "index": false,
+      "components": [
+        "ProtectedRoute",
+        "LazyWrapper",
+        "CategoriasCreate"
+      ],
+      "permission": "CATEGORIAS_CREATE",
+      "expression": "<ProtectedRoute permission={PERMISSIONS.CATEGORIAS_CREATE}> <LazyWrapper><CategoriasCreate /></LazyWrapper> </ProtectedRoute>",
+      "status": "Migrada"
+    },
+    {
+      "route": "/admin/categorias/editar/:id",
+      "index": false,
+      "components": [
+        "ProtectedRoute",
+        "LazyWrapper",
+        "CategoriasEdit"
+      ],
+      "permission": "CATEGORIAS_EDIT",
+      "expression": "<ProtectedRoute permission={PERMISSIONS.CATEGORIAS_EDIT}> <LazyWrapper><CategoriasEdit /></LazyWrapper> </ProtectedRoute>",
+      "status": "Migrada"
+    },
+    {
+      "route": "/admin/nombre-marca",
+      "index": false,
+      "components": [
+        "ProtectedRoute",
+        "AdminLazyWrapper",
+        "NombreMarcaList"
+      ],
+      "permission": "MARCAS_VIEW",
+      "expression": "<ProtectedRoute permission={PERMISSIONS.MARCAS_VIEW}> <AdminLazyWrapper><NombreMarcaList /></AdminLazyWrapper> </ProtectedRoute>",
+      "status": "Migrada"
+    },
+    {
+      "route": "/admin/nombre-marca/crear",
+      "index": false,
+      "components": [
+        "ProtectedRoute",
+        "LazyWrapper",
+        "NombreMarcaCreate"
+      ],
+      "permission": "MARCAS_CREATE",
+      "expression": "<ProtectedRoute permission={PERMISSIONS.MARCAS_CREATE}> <LazyWrapper><NombreMarcaCreate /></LazyWrapper> </ProtectedRoute>",
+      "status": "Migrada"
+    },
+    {
+      "route": "/admin/nombre-marca/editar/:id",
+      "index": false,
+      "components": [
+        "ProtectedRoute",
+        "LazyWrapper",
+        "NombreMarcaEdit"
+      ],
+      "permission": "MARCAS_EDIT",
+      "expression": "<ProtectedRoute permission={PERMISSIONS.MARCAS_EDIT}> <LazyWrapper><NombreMarcaEdit /></LazyWrapper> </ProtectedRoute>",
+      "status": "Migrada"
+    },
+    {
+      "route": "/admin/usuarios",
+      "index": false,
+      "components": [
+        "ProtectedRoute",
+        "AdminLazyWrapper",
+        "UsuariosList"
+      ],
+      "permission": "USUARIOS_VIEW",
+      "expression": "<ProtectedRoute permission={PERMISSIONS.USUARIOS_VIEW}> <AdminLazyWrapper><UsuariosList /></AdminLazyWrapper> </ProtectedRoute>",
+      "status": "Migrada"
+    },
+    {
+      "route": "/admin/usuarios/crear",
+      "index": false,
+      "components": [
+        "ProtectedRoute",
+        "LazyWrapper",
+        "UsuariosCreate"
+      ],
+      "permission": "USUARIOS_CREATE",
+      "expression": "<ProtectedRoute permission={PERMISSIONS.USUARIOS_CREATE}> <LazyWrapper><UsuariosCreate /></LazyWrapper> </ProtectedRoute>",
+      "status": "Migrada"
+    },
+    {
+      "route": "/admin/usuarios/editar/:id",
+      "index": false,
+      "components": [
+        "ProtectedRoute",
+        "LazyWrapper",
+        "UsuariosEdit"
+      ],
+      "permission": "USUARIOS_EDIT",
+      "expression": "<ProtectedRoute permission={PERMISSIONS.USUARIOS_EDIT}> <LazyWrapper><UsuariosEdit /></LazyWrapper> </ProtectedRoute>",
+      "status": "Migrada"
+    },
+    {
+      "route": "/admin/personalizacion",
+      "index": false,
+      "components": [
+        "AdminLazyWrapper",
+        "Personalizacion"
+      ],
+      "permission": "",
+      "expression": "<AdminLazyWrapper><Personalizacion /></AdminLazyWrapper>",
+      "status": "Migrada"
+    },
+    {
+      "route": "/vendedor",
+      "index": true,
+      "components": [
+        "Navigate"
+      ],
+      "permission": "",
+      "expression": "<Navigate to=\"/vendedor/productos\" replace />",
+      "status": "Migrada"
+    },
+    {
+      "route": "/vendedor/acceso-denegado",
+      "index": false,
+      "components": [
+        "LazyWrapper",
+        "VendedorAccessDenied"
+      ],
+      "permission": "",
+      "expression": "<LazyWrapper><VendedorAccessDenied /></LazyWrapper>",
+      "status": "Migrada"
+    },
+    {
+      "route": "/vendedor/productos",
+      "index": false,
+      "components": [
+        "ProtectedRoute",
+        "LazyWrapper",
+        "ProductosList"
+      ],
+      "permission": "PRODUCTOS_VIEW",
+      "expression": "<ProtectedRoute permission={PERMISSIONS.PRODUCTOS_VIEW}> <LazyWrapper><ProductosList /></LazyWrapper> </ProtectedRoute>",
+      "status": "Migrada"
+    },
+    {
+      "route": "/vendedor/productos/destacados",
+      "index": false,
+      "components": [
+        "ProtectedRoute",
+        "LazyWrapper",
+        "ProductosDestacados"
+      ],
+      "permission": "PRODUCTOS_VIEW",
+      "expression": "<ProtectedRoute permission={PERMISSIONS.PRODUCTOS_VIEW}> <LazyWrapper><ProductosDestacados /></LazyWrapper> </ProtectedRoute>",
+      "status": "Migrada"
+    },
+    {
+      "route": "/*",
+      "index": false,
+      "components": [
+        "Navigate"
+      ],
+      "permission": "",
+      "expression": "<Navigate to={isAdminHost ? \"/login\" : \"/\"} />",
+      "status": "Migrada"
+    }
+  ],
+  "added": [
+    {
+      "route": "/admin/resumen",
+      "index": false,
+      "components": [
+        "AdminLazyWrapper",
+        "Dashboard"
+      ],
+      "permission": "",
+      "expression": "<AdminLazyWrapper><Dashboard /></AdminLazyWrapper>"
+    }
+  ]
+}

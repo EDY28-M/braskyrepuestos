@@ -1,0 +1,155 @@
+{
+  "tool": "Built-in image_gen",
+  "note": "AI-generated generic reference imagery; no compatibility or inventory inferred. Original prompts and output mapping.",
+  "assets": [
+    {
+      "key": "oil-filter",
+      "prompt": "one unbranded black spin-on engine oil filter, silver circular threaded base facing slightly toward camera, three-quarter view",
+      "path": "/root/.codex/generated_images/01a17149-7043-7420-971a-d364b42c16b0/exec-6411d3d2-422d-4082-ad30-1922208d8a90.png",
+      "output": "frontend/public/images/catalog-reference/oil-filter.webp"
+    },
+    {
+      "key": "brake-pads",
+      "prompt": "a matched set of four automotive disc brake pads, graphite friction material and clean dark steel backing plates, arranged neatly",
+      "path": "/root/.codex/generated_images/01a17149-7043-7420-971a-d364b42c16b0/exec-b2166730-b6d5-46b3-b5e5-8510d803a115.png",
+      "output": "frontend/public/images/catalog-reference/brake-pads.webp"
+    },
+    {
+      "key": "shock-absorber",
+      "prompt": "one automotive front suspension shock absorber strut, graphite body and polished steel piston rod, diagonal composition, completely visible",
+      "path": "/root/.codex/generated_images/01a17149-7043-7420-971a-d364b42c16b0/exec-2eff0ec8-5dc9-4f5d-b3a4-8bbc72e5cdcd.png",
+      "output": "frontend/public/images/catalog-reference/shock-absorber.webp"
+    },
+    {
+      "key": "head-gasket",
+      "prompt": "one flat multilayer stainless steel four-cylinder engine cylinder head gasket, four large round bores and smaller oil and coolant passages, three-quarter flat lay",
+      "path": "/root/.codex/generated_images/01a17149-7043-7420-971a-d364b42c16b0/exec-d179f329-246d-4d40-816a-560a7aa319a8.png",
+      "output": "frontend/public/images/catalog-reference/head-gasket.webp"
+    },
+    {
+      "key": "alternator",
+      "prompt": "one automotive alternator, cast aluminum vented housing revealing copper windings, black ribbed pulley, three-quarter view",
+      "path": "/root/.codex/generated_images/01a17149-7043-7420-971a-d364b42c16b0/exec-1cb2d0eb-ecc7-420f-8d0c-cbc93672d8ea.png",
+      "output": "frontend/public/images/catalog-reference/alternator.webp"
+    },
+    {
+      "key": "brake-disc",
+      "prompt": "one automotive vented brake rotor disc, machined silver metal, central hub and five bolt holes, standing at a slight angle",
+      "path": "/root/.codex/generated_images/01a17149-7043-7420-971a-d364b42c16b0/exec-b05cc966-5698-494a-b7f1-8a547c20e117.png",
+      "output": "frontend/public/images/catalog-reference/brake-disc.webp"
+    },
+    {
+      "key": "tie-rod",
+      "prompt": "one automotive outer tie rod end, black forged steel body, threaded steel shaft, rubber boot and tapered stud, diagonal three-quarter view",
+      "path": "/root/.codex/generated_images/01a17149-7043-7420-971a-d364b42c16b0/exec-e8aa557d-2e03-4e73-b74a-25712c321567.png",
+      "output": "frontend/public/images/catalog-reference/tie-rod.webp"
+    },
+    {
+      "key": "starter-motor",
+      "prompt": "one automotive starter motor, silver cylindrical body, dark cast mounting bracket and smaller attached solenoid, copper terminals",
+      "path": "/root/.codex/generated_images/01a17149-7043-7420-971a-d364b42c16b0/exec-ddc3a891-89a0-437e-a1b5-f5499e8cddfd.png",
+      "output": "frontend/public/images/catalog-reference/starter-motor.webp"
+    },
+    {
+      "key": "fuel-filter",
+      "prompt": "one silver cylindrical automotive diesel fuel filter, crimped steel shell, threaded top and black sealing gasket, no branding",
+      "path": "/root/.codex/generated_images/01a17149-7043-7420-971a-d364b42c16b0/exec-a4ba7a0f-d617-48c3-8914-51e00c0b8032.png",
+      "output": "frontend/public/images/catalog-reference/fuel-filter.webp"
+    },
+    {
+      "key": "brake-cylinder",
+      "prompt": "one automotive hydraulic brake wheel cylinder, short dark cast iron body, black rubber dust boots on both ends, small bleed screw",
+      "path": "/root/.codex/generated_images/01a17149-7043-7420-971a-d364b42c16b0/exec-15bc253b-152f-4a66-b39d-effc059877e1.png",
+      "output": "frontend/public/images/catalog-reference/brake-cylinder.webp"
+    },
+    {
+      "key": "suspension-bushing",
+      "prompt": "one automotive suspension silent block bushing, black rubber cylinder with silver outer sleeve and central steel tube",
+      "path": "/root/.codex/generated_images/01a17149-7043-7420-971a-d364b42c16b0/exec-2a2198d2-c01f-4d62-bb51-9bc86b443fac.png",
+      "output": "frontend/public/images/catalog-reference/suspension-bushing.webp"
+    },
+    {
+      "key": "temperature-sensor",
+      "prompt": "one small automotive coolant temperature sensor, brass threaded body and hex base, two-pin black plastic connector, diagonal composition",
+      "path": "/root/.codex/generated_images/01a17149-7043-7420-971a-d364b42c16b0/exec-02a7ee10-e734-4698-b22c-97c48c8e3335.png",
+      "output": "frontend/public/images/catalog-reference/temperature-sensor.webp"
+    },
+    {
+      "key": "piston-rings",
+      "prompt": "one set of three automotive piston rings, two fine steel compression rings and one oil control ring, partially overlapping and lying flat",
+      "path": "/root/.codex/generated_images/01a17149-7043-7420-971a-d364b42c16b0/exec-26ab260f-88a2-4170-9dc1-1aa25702d8e8.png",
+      "output": "frontend/public/images/catalog-reference/piston-rings.webp"
+    },
+    {
+      "key": "water-pump",
+      "prompt": "one automotive engine coolant water pump, cast aluminum housing with visible steel impeller, gasket flange and mounting holes",
+      "path": "/root/.codex/generated_images/01a17149-7043-7420-971a-d364b42c16b0/exec-8a2a7d89-183d-4812-bc3f-e124e0af8766.png",
+      "output": "frontend/public/images/catalog-reference/water-pump.webp"
+    },
+    {
+      "key": "timing-belt",
+      "prompt": "one automotive toothed timing belt, continuous black rubber loop with visible inward facing square teeth, standing in an elegant oval",
+      "path": "/root/.codex/generated_images/01a17149-7043-7420-971a-d364b42c16b0/exec-8da7bbdb-2640-4cf0-9c00-5019bcac68b7.png",
+      "output": "frontend/public/images/catalog-reference/timing-belt.webp"
+    },
+    {
+      "key": "oxygen-sensor",
+      "prompt": "one automotive oxygen lambda sensor, stainless threaded body, vented probe, hex nut, short black cable and electrical connector",
+      "path": "/root/.codex/generated_images/01a17149-7043-7420-971a-d364b42c16b0/exec-5b02f341-38b2-4f61-ba99-1b4ffad4ccd5.png",
+      "output": "frontend/public/images/catalog-reference/oxygen-sensor.webp"
+    },
+    {
+      "key": "power-steering-pump",
+      "prompt": "one automotive hydraulic power steering pump, cast aluminum body, black steel pulley, visible fluid inlet and outlet",
+      "path": "/root/.codex/generated_images/01a17149-7043-7420-971a-d364b42c16b0/exec-333c5d88-f2d4-4b57-b663-5593978b48b2.png",
+      "output": "frontend/public/images/catalog-reference/power-steering-pump.webp"
+    },
+    {
+      "key": "hero-parts",
+      "prompt": "Wide premium automotive parts studio campaign photograph, panoramic 3:1. Seamless white and very pale neutral silver studio, subtle floor reflection. On the right two thirds, a carefully art-directed varied group of real physically credible automotive parts: vented brake rotor, four brake pads, a black oil filter, pleated air filter, silver alternator showing copper windings and a tall shock absorber. Objects composed in layers at different heights, all parts entirely within frame with comfortable edges. Left third is calm empty white negative space for HTML title. Soft directional commercial daylight, sharp brushed metal, crisp edges, neutral black and silver, restrained deep red small details. No text, no letters, no logos, no packaging, no blue background. Sophisticated high-end automotive advertising photography.",
+      "path": "/root/.codex/generated_images/01a17149-7043-7420-971a-d364b42c16b0/exec-82150d5a-280c-46d0-9705-dbd4e90b2fab.png",
+      "output": "frontend/public/images/editorial/hero-parts.webp",
+      "mobile": "frontend/public/images/editorial/hero-parts-mobile.webp"
+    },
+    {
+      "key": "hero-transmission",
+      "prompt": "Wide premium automotive studio still-life photograph, panoramic 3:1. Seamless pure white and pale silver surface with subtle contact shadows. Right two thirds: large detailed metallic automotive clutch pressure plate, dark friction clutch disc, release bearing and toothed timing belt, physically credible proportions, beautifully arranged, black steel and brushed aluminum. Left third empty white negative space for HTML heading. Commercial product photography, realistic fine machining texture, bright softbox light, no branding, no text, no packaging, no tools, no blue backdrop.",
+      "path": "/root/.codex/generated_images/01a17149-7043-7420-971a-d364b42c16b0/exec-b1397cbf-5292-4d3f-a300-5d6f57e50f8f.png",
+      "output": "frontend/public/images/editorial/hero-transmission.webp",
+      "mobile": "frontend/public/images/editorial/hero-transmission-mobile.webp"
+    },
+    {
+      "key": "shipping-editorial",
+      "prompt": "Wide editorial professional logistics still-life photograph, 3:2 landscape. A pair of gloved hands carefully packing a clean generic silver automotive component in a plain unprinted kraft carton, white foam and several neat closed unbranded boxes on a pale gray clean packing workbench. Close framing focuses on packaging and part rather than premises, soft natural daylight, authentic materials, professional restrained silver and neutral palette, crisp photographic detail. No face, no company signage, no text, no brand logo, no blue background, no truck or map. Illustrative logistics editorial image.",
+      "path": "/root/.codex/generated_images/01a17149-7043-7420-971a-d364b42c16b0/exec-db995ee8-b15f-4aae-b737-344d821d6699.png",
+      "output": "frontend/public/images/editorial/shipping-editorial.webp",
+      "mobile": "frontend/public/images/editorial/shipping-editorial-mobile.webp"
+    },
+    {
+      "key": "hero-parts-mobile",
+      "prompt": "premium studio still life of automotive parts: a vented silver brake rotor, black oil filter, alternator with copper windings, four graphite brake pads and a tall black shock absorber",
+      "path": "/root/.codex/generated_images/01a17149-7043-7420-971a-d364b42c16b0/exec-3f667ec6-5d1d-4ce0-915e-cb4e8bd06afe.png",
+      "output": "frontend/public/images/editorial/hero-parts-mobile.webp"
+    },
+    {
+      "key": "hero-transmission-mobile",
+      "prompt": "premium studio still life of automotive clutch pressure plate, black friction disc, release bearing and a toothed timing belt",
+      "path": "/root/.codex/generated_images/01a17149-7043-7420-971a-d364b42c16b0/exec-0515ba95-d42f-4fd7-b232-9ab95ea330a3.png",
+      "output": "frontend/public/images/editorial/hero-transmission-mobile.webp"
+    },
+    {
+      "key": "shipping-editorial-mobile",
+      "prompt": "a close-up of neutral gloved hands carefully packing a clean silver automotive part into an unbranded plain kraft box with white protective foam on a pale gray tabletop; no face and no premises signage",
+      "path": "/root/.codex/generated_images/01a17149-7043-7420-971a-d364b42c16b0/exec-9c6e8079-b571-4a26-b317-d5aabaf682e3.png",
+      "output": "frontend/public/images/editorial/shipping-editorial-mobile.webp"
+    },
+    {
+      "key": "envios-peru",
+      "prompt": "Use case: ads-marketing. Asset type: premium landscape shipping illustration for BRAKSY automotive spare parts website, 3:2 aspect ratio. Create a polished, photorealistic 3D editorial composition on a seamless pure white background. Center-left: a geographically recognizable upright silhouette map of PERU, accurately elongated along the Pacific coast, rendered in matte white and pale silver with a thin deep-blue outline and subtle internal region boundaries. A red location hub on the central western coast near Lima, with a small number of elegant thin curved RED shipping arrows fanning to the north, highlands, jungle and south, ending at small navy blue markers. Keep the map as the dominant central visual, crisp and refined. Lower-right: a modern compact red delivery box truck, unbranded, three-quarter front view, with believable tires, clean proportions and a few neatly packed unprinted kraft parcels nearby. Upper-right: a small elegant white cargo airplane with navy tail, clearly secondary, a restrained composition with two or three floating/semi-stacked cardboard shipping cartons beneath it. Sophisticated commercial product photography lighting, soft realistic contact shadows, high material fidelity, lots of white breathing space, cohesive premium brand art direction, restrained navy blue #0B3D91, vivid red #D71920, silver #C9CDD1 and white, natural kraft only for parcels. NO yellow, NO blue background, NO gradients in the background, NO text, NO typography, NO carrier logos, NO company names, NO fake seals, NO watermarks, NO flags. Do not imitate the cluttered reference poster: make a clean high-end website illustration with a clear Peru map and beautiful red truck. Keep every element fully within the frame with clean margins. This is a conceptual illustration of shipping coordination, not a literal route guarantee.",
+      "path": "/root/.codex/generated_images/01a17149-7043-7420-971a-d364b42c16b0/exec-56b023f4-d570-4c9e-ae15-a3262035337a.png",
+      "output": "frontend/public/images/editorial/envios-peru.webp"
+    }
+  ],
+  "catalogPrompt": "Photorealistic studio product photograph of the specified generic automotive part, pure white seamless background RGB 255,255,255, realistic soft contact shadow, true metal and rubber textures, complete object centered with 12 percent margins, square composition, no text, branding, packaging, tools, watermark or blue backdrop.",
+  "mobilePrompt": "Photorealistic mobile website hero, portrait 5:7, pure white negative space in top 35 percent, specified part group or packaging scene in lower 60 percent, fully visible within edges, commercial lighting, no text, logos, blue backgrounds or watermark."
+}

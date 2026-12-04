@@ -1,0 +1,77 @@
+{
+  "errors": [],
+  "checks": [
+    {
+      "filter": "Todos",
+      "width": 1440,
+      "rows": 7,
+      "maxDifference": 0.0078125
+    },
+    {
+      "filter": "Todos",
+      "width": 768,
+      "rows": 7,
+      "maxDifference": 0.0078125
+    },
+    {
+      "filter": "Todos",
+      "width": 390,
+      "rows": 7,
+      "maxDifference": 0.0078125
+    },
+    {
+      "filter": "Todos",
+      "width": 320,
+      "rows": 7,
+      "maxDifference": 0.0078125
+    },
+    {
+      "filter": "Publicar",
+      "width": 1440,
+      "rows": 7,
+      "maxDifference": 0.0078125
+    },
+    {
+      "filter": "Publicar",
+      "width": 768,
+      "rows": 7,
+      "maxDifference": 0.0078125
+    },
+    {
+      "filter": "Publicar",
+      "width": 390,
+      "rows": 7,
+      "maxDifference": 0.0078125
+    },
+    {
+      "filter": "Publicar",
+      "width": 320,
+      "rows": 7,
+      "maxDifference": 0.0078125
+    },
+    {
+      "filter": "Borradores",
+      "width": 1440,
+      "rows": 7,
+      "maxDifference": 0.0078125
+    },
+    {
+      "filter": "Borradores",
+      "width": 768,
+      "rows": 5,
+      "maxDifference": 0.0078125
+    },
+    {
+      "filter": "Borradores",
+      "width": 390,
+      "rows": 5,
+      "maxDifference": 0.0078125
+    },
+    {
+      "filter": "Borradores",
+      "width": 320,
+      "rows": 5,
+      "maxDifference": 0.0078125
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+[
+  {
+    "width": 1440,
+    "before": {
+      "x": -32,
+      "y": 0
+    },
+    "during": [
+      {
+        "delay": "0s",
+        "duration": "2.8s, 3.2s",
+        "ease": "cubic-bezier(0.5, 1, 0.89, 1), cubic-bezier(0.5, 1, 0.89, 1)",
+        "opacity": 0.372257,
+        "x": -21.4236,
+        "y": 0,
+        "imageTransform": "none"
+      },
+      {
+        "delay": "0.16s",
+        "duration": "2.8s, 3.2s",
+        "ease": "cubic-bezier(0.5, 1, 0.89, 1), cubic-bezier(0.5, 1, 0.89, 1)",
+        "opacity": 0.278879,
+        "x": -24.1101,
+        "y": 0,
+        "imageTransform": "none"
+      },
+      {
+        "delay": "0.32s",
+        "duration": "2.8s, 3.2s",
+        "ease": "cubic-bezier(0.5, 1, 0.89, 1), cubic-bezier(0.5, 1, 0.89, 1)",
+        "opacity": 0.178944,
+        "x": -26.9579,
+        "y": 0,
+        "imageTransform": "none"
+      },
+      {
+        "delay": "0.48s",
+        "duration": "2.8s, 3.2s",
+        "ease": "cubic-bezier(0.5, 1, 0.89, 1), cubic-bezier(0.5, 1, 0.89, 1)",
+        "opacity": 0.0723698,
+        "x": -29.9687,
+        "y": 0,
+        "imageTransform": "none"
+      }
+    ],
+    "lastReachable": true,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "before": {
+      "x": -32,
+      "y": 0
+    },
+    "during": [
+      {
+        "delay": "0s",
+        "duration": "2.8s, 3.2s",
+        "ease": "cubic-bezier(0.5, 1, 0.89, 1), cubic-bezier(0.5, 1, 0.89, 1)",
+        "opacity": 0.400095,
+        "x": -20.6171,
+        "y": 0,
+        "imageTransform": "none"
+      },
+      {
+        "delay": "0.16s",
+        "duration": "2.8s, 3.2s",
+        "ease": "cubic-bezier(0.5, 1, 0.89, 1), cubic-bezier(0.5, 1, 0.89, 1)",
+        "opacity": 0.308753,
+        "x": -23.2535,
+        "y": 0,
+        "imageTransform": "none"
+      }
+    ],
+    "lastReachable": true,
+    "errors": []
+  },
+  {
+    "brands": [
+      {
+        "delay": "0s",
+        "duration": "2.8s, 3.2s",
+        "ease": "cubic-bezier(0.5, 1, 0.89, 1), cubic-bezier(0.5, 1, 0.89, 1)",
+        "opacity": 0.281444,
+        "x": -13.0524,
+        "y": 0,
+        "imageTransform": "none"
+      },
+      {
+        "delay": "0.16s",
+        "duration": "2.8s, 3.2s",
+        "ease": "cubic-bezier(0.5, 1, 0.89, 1), cubic-bezier(0.5, 1, 0.89, 1)",
+        "opacity": 0.21519,
+        "x": -14.7106,
+        "y": 0,
+        "imageTransform": "none"
+      },
+      {
+        "delay": "0.32s",
+        "duration": "2.8s, 3.2s",
+        "ease": "cubic-bezier(0.5, 1, 0.89, 1), cubic-bezier(0.5, 1, 0.89, 1)",
+        "opacity": 0.144225,
+        "x": -16.4694,
+        "y": 0,
+        "imageTransform": "none"
+      },
+      {
+        "delay": "0.48s",
+        "duration": "2.8s, 3.2s",
+        "ease": "cubic-bezier(0.5, 1, 0.89, 1), cubic-bezier(0.5, 1, 0.89, 1)",
+        "opacity": 0.0684928,
+        "x": -18.3299,
+        "y": 0,
+        "imageTransform": "none"
+      },
+      {
+        "delay": "0.64s",
+        "duration": "2.8s, 3.2s",
+        "ease": "cubic-bezier(0.5, 1, 0.89, 1), cubic-bezier(0.5, 1, 0.89, 1)",
+        "opacity": 0,
+        "x": -20,
+        "y": 0,
+        "imageTransform": "none"
+      },
+      {
+        "delay": "0.8s",
+        "duration": "2.8s, 3.2s",
+        "ease": "cubic-bezier(0.5, 1, 0.89, 1), cubic-bezier(0.5, 1, 0.89, 1)",
+        "opacity": 0,
+        "x": -20,
+        "y": 0,
+        "imageTransform": "none"
+      },
+      {
+        "delay": "0.96s",
+        "duration": "2.8s, 3.2s",
+        "ease": "cubic-bezier(0.5, 1, 0.89, 1), cubic-bezier(0.5, 1, 0.89, 1)",
+        "opacity": 0,
+        "x": -20,
+        "y": 0,
+        "imageTransform": "none"
+      },
+      {
+        "delay": "1.12s",
+        "duration": "2.8s, 3.2s",
+        "ease": "cubic-bezier(0.5, 1, 0.89, 1), cubic-bezier(0.5, 1, 0.89, 1)",
+        "opacity": 0,
+        "x": -20,
+        "y": 0,
+        "imageTransform": "none"
+      }
+    ],
+    "allEightFinished": true
+  },
+  {
+    "reducedMotion": true
+  }
+]

@@ -1,0 +1,1 @@
+import{j as r}from"./query-vendor-sNs2dych.js";import{u as o,i as s}from"./index-Djt2gjzY.js";import{N as t}from"./react-vendor-BU4sT6Ay.js";const d=()=>{const{user:e}=o();return s(e?.role)?r.jsx(t,{to:"/admin/productos",replace:!0}):r.jsx(t,{to:"/vendedor/productos",replace:!0})};export{d as default};

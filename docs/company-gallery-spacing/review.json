@@ -1,0 +1,16 @@
+{
+  "checks": [
+    "Published spacing confirmed desktop/mobile without overflow or JS errors"
+  ],
+  "errors": [],
+  "desktop": {
+    "gap": "40px",
+    "margin": "64px",
+    "measured": 64
+  },
+  "mobile": {
+    "gap": "32px",
+    "margin": "40px",
+    "measured": 40
+  }
+}

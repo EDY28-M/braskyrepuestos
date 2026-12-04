@@ -1,0 +1,9 @@
+{
+  "checks": [
+    "Production metadata saves correctly with all existing images preserved",
+    "Production upload storage is writable; immutable image caching and ETag304 work",
+    "Sidebar entry under Gestión, all four editor sections and mobile320/390 verified",
+    "Public images and logo remain unchanged; no JavaScript errors"
+  ],
+  "errors": []
+}

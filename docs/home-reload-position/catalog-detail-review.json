@@ -1,0 +1,12 @@
+[
+  {
+    "path": "/repuestos",
+    "before": 900,
+    "after": 900
+  },
+  {
+    "path": "/repuestos/sistema-electrico/toyota/sensor-de-oxigeno-21",
+    "before": 900,
+    "after": 900
+  }
+]

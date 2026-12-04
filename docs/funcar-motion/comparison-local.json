@@ -1,0 +1,142 @@
+[
+  {
+    "width": 1440,
+    "productReferenceMatch": true,
+    "logoReferenceMatch": true,
+    "productsAnimated": 12,
+    "logosAnimated": 8,
+    "parameters": [
+      {
+        "frames": {
+          "opacity": [
+            0,
+            1
+          ],
+          "transform": [
+            "translateY(60px)",
+            "translateY(0)"
+          ]
+        },
+        "duration": 600,
+        "delay": 0,
+        "easing": "ease"
+      },
+      {
+        "frames": {
+          "opacity": [
+            0,
+            1
+          ],
+          "transform": [
+            "translateY(60px)",
+            "translateY(0)"
+          ]
+        },
+        "duration": 600,
+        "delay": 97,
+        "easing": "ease"
+      },
+      {
+        "frames": {
+          "opacity": [
+            0,
+            1
+          ],
+          "transform": [
+            "translateY(60px)",
+            "translateY(0)"
+          ]
+        },
+        "duration": 600,
+        "delay": 188,
+        "easing": "ease"
+      },
+      {
+        "frames": {
+          "opacity": [
+            0,
+            1
+          ],
+          "transform": [
+            "translateY(60px)",
+            "translateY(0)"
+          ]
+        },
+        "duration": 600,
+        "delay": 273,
+        "easing": "ease"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "productReferenceMatch": true,
+    "logoReferenceMatch": true,
+    "productsAnimated": 12,
+    "logosAnimated": 8,
+    "parameters": [
+      {
+        "frames": {
+          "opacity": [
+            0,
+            1
+          ],
+          "transform": [
+            "translateY(35px)",
+            "translateY(0)"
+          ]
+        },
+        "duration": 600,
+        "delay": 0,
+        "easing": "ease"
+      },
+      {
+        "frames": {
+          "opacity": [
+            0,
+            1
+          ],
+          "transform": [
+            "translateY(35px)",
+            "translateY(0)"
+          ]
+        },
+        "duration": 600,
+        "delay": 97,
+        "easing": "ease"
+      },
+      {
+        "frames": {
+          "opacity": [
+            0,
+            1
+          ],
+          "transform": [
+            "translateY(35px)",
+            "translateY(0)"
+          ]
+        },
+        "duration": 600,
+        "delay": 188,
+        "easing": "ease"
+      },
+      {
+        "frames": {
+          "opacity": [
+            0,
+            1
+          ],
+          "transform": [
+            "translateY(35px)",
+            "translateY(0)"
+          ]
+        },
+        "duration": 600,
+        "delay": 273,
+        "easing": "ease"
+      }
+    ],
+    "errors": []
+  }
+]

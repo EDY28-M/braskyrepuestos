@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /vendedor/
+Disallow: /login
+Sitemap: https://braksyrepuestos.com/sitemap.xml

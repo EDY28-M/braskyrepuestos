@@ -1,0 +1,35 @@
+{
+  "checks": [
+    {
+      "role": "Administrador",
+      "pages": [
+        "1–7",
+        "8–14"
+      ],
+      "largePageCount": 18,
+      "detailColumns": 5,
+      "photoGap": 12,
+      "mobile": [
+        390,
+        320
+      ],
+      "searchStartsAt": 1
+    },
+    {
+      "role": "Vendedor",
+      "pages": [
+        "1–7",
+        "8–14"
+      ],
+      "largePageCount": 18,
+      "detailColumns": 4,
+      "photoGap": 12,
+      "mobile": [
+        390,
+        320
+      ],
+      "searchStartsAt": 1
+    }
+  ],
+  "errors": []
+}

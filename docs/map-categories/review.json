@@ -1,0 +1,64 @@
+[
+  {
+    "url": "http://173.249.205.5:8081/",
+    "width": 1440,
+    "cards": [
+      {
+        "width": 320,
+        "height": 320,
+        "imageHeight": 208
+      },
+      {
+        "width": 320,
+        "height": 320,
+        "imageHeight": 208
+      },
+      {
+        "width": 320,
+        "height": 320,
+        "imageHeight": 208
+      }
+    ],
+    "iframe": "https://www.google.com/maps?q=Ate%2C%20Lima%2C%20Per%C3%BA&z=13&output=embed",
+    "title": "Mapa referencial de Ate, Lima",
+    "mapResponses": [
+      {
+        "url": "https://www.google.com/maps?q=Ate%2C%20Lima%2C%20Per%C3%BA&z=13&output=embed",
+        "status": 301
+      }
+    ],
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "url": "http://173.249.205.5:8081/",
+    "width": 390,
+    "cards": [
+      {
+        "width": 300,
+        "height": 300,
+        "imageHeight": 195
+      },
+      {
+        "width": 300,
+        "height": 300,
+        "imageHeight": 195
+      },
+      {
+        "width": 300,
+        "height": 300,
+        "imageHeight": 195
+      }
+    ],
+    "iframe": "https://www.google.com/maps?q=Ate%2C%20Lima%2C%20Per%C3%BA&z=13&output=embed",
+    "title": "Mapa referencial de Ate, Lima",
+    "mapResponses": [
+      {
+        "url": "https://www.google.com/maps?q=Ate%2C%20Lima%2C%20Per%C3%BA&z=13&output=embed",
+        "status": 301
+      }
+    ],
+    "overflow": false,
+    "errors": []
+  }
+]

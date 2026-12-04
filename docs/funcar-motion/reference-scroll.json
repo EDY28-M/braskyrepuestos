@@ -1,0 +1,29 @@
+[
+  {
+    "tag": "HTML",
+    "className": "js",
+    "frames": [],
+    "options": 0,
+    "time": 1377.800000011921
+  },
+  {
+    "tag": "DIV",
+    "className": "",
+    "frames": [],
+    "time": 1378.0999999940395
+  },
+  {
+    "tag": "HTML",
+    "className": "js",
+    "frames": {
+      "opacity": [
+        "0",
+        "0"
+      ]
+    },
+    "options": {
+      "duration": 1
+    },
+    "time": 1378.4000000059605
+  }
+]

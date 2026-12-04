@@ -1,0 +1,13 @@
+
+Running 6 tests using 1 worker
+
+(node:194331) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node-22 --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/e2e/public-reload-paint.spec.js:7:5 › Caché y primer frame a 1440px › warm reload shows cached content at the saved point and cold reload never flashes the top (14.9s)
+  ✓  2 tests/e2e/public-reload-paint.spec.js:7:5 › Caché y primer frame a 390px › warm reload shows cached content at the saved point and cold reload never flashes the top (11.0s)
+  ✓  3 tests/e2e/public-scroll-position.spec.js:8:7 › Posición al recargar a 1440px › conserva el scroll de / con productos que cargan después (14.6s)
+  ✓  4 tests/e2e/public-scroll-position.spec.js:8:7 › Posición al recargar a 1440px › conserva el scroll de /#categorias con productos que cargan después (14.5s)
+  ✓  5 tests/e2e/public-scroll-position.spec.js:8:7 › Posición al recargar a 390px › conserva el scroll de / con productos que cargan después (12.7s)
+  ✓  6 tests/e2e/public-scroll-position.spec.js:8:7 › Posición al recargar a 390px › conserva el scroll de /#categorias con productos que cargan después (12.4s)
+
+  6 passed (1.4m)

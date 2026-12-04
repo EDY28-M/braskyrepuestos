@@ -1,0 +1,11 @@
+[Unit]
+Description=Check BRAKSY domain DNS until HTTPS is activated
+
+[Timer]
+OnBootSec=30s
+OnUnitInactiveSec=2min
+RandomizedDelaySec=15s
+Unit=brasky-domain-activate.service
+
+[Install]
+WantedBy=timers.target

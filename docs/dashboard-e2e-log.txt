@@ -1,0 +1,57 @@
+[WebServer] (node:8848) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] Browserslist: browsers data (caniuse-lite) is 9 months old. Please run:
+[WebServer]   npx update-browserslist-db@latest
+[WebServer]   Why you should do it regularly: https://github.com/browserslist/update-db#readme
+
+Running 2 tests using 1 worker
+
+(node:8967) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node-22 --trace-warnings ...` to show where the warning was created)
+  ✘  1 tests/e2e/brasky.spec.js:29:1 › product filters, AND search, page size, pagination, publishing and featured (25.1s)
+(node:9133) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node-22 --trace-warnings ...` to show where the warning was created)
+  ✓  2 tests/e2e/brasky.spec.js:81:1 › desktop, tablet, mobile drawer, reduced motion and WCAG checks (40.0s)
+
+
+  1) tests/e2e/brasky.spec.js:29:1 › product filters, AND search, page size, pagination, publishing and featured 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'Productos', exact: true })
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('heading', { name: 'Productos', exact: true }) with timeout 10000ms
+      - waiting for getByRole('heading', { name: 'Productos', exact: true })
+
+
+       6 | const admin=accounts.find(a=>a.role==='Administrador'),seller=accounts.find(a=>a.role==='Vendedor');
+       7 | test.beforeEach(async({page})=>{await page.route('**/*',route=>{const url=new URL(route.request().url());return (['127.0.0.1','localhost'].includes(url.hostname)||url.hostname.endsWith('.localhost'))||url.protocol==='data:'?route.continue():route.abort();});});
+    >  8 | async function login(page,account=admin,{rememberMe=true}={}){await page.goto('/admin/login');await page.getByRole('textbox',{name:'Usuario',exact:true}).fill(account.username);await page.locator('#password').fill(account.password);await page.getByRole('checkbox',{name:'Mantener mi sesión'}).setChecked(rememberMe);await page.getByRole('button',{name:'Iniciar sesión',exact:true}).click();await page.waitForURL(account.role==='Vendedor'?'**/vendedor/productos':'**/admin/productos');await expect(page.getByRole('heading',{name:'Productos',exact:true})).toBeVisible();}
+         |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           ^
+       9 | async function apiToken(request,account=admin){const r=await request.post('/api/auth/login',{data:{username:account.username,password:account.password}});expect(r.ok()).toBeTruthy();return(await r.json()).token;}
+      10 | async function a11y(page){const r=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze();expect(r.violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)}))).toEqual([]);}
+      11 |
+        at login (/root/proyectos/Brasky/frontend/tests/e2e/brasky.spec.js:8:555)
+        at /root/proyectos/Brasky/frontend/tests/e2e/brasky.spec.js:30:2
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/brasky-product-filters-AND-19834-ion-publishing-and-featured/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/brasky-product-filters-AND-19834-ion-publishing-and-featured/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/brasky-product-filters-AND-19834-ion-publishing-and-featured/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/brasky-product-filters-AND-19834-ion-publishing-and-featured/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    tests/e2e/brasky.spec.js:29:1 › product filters, AND search, page size, pagination, publishing and featured 
+  1 passed (1.6m)

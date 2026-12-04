@@ -1,0 +1,120 @@
+[
+  {
+    "width": 1440,
+    "effects": [
+      {
+        "frames": {
+          "opacity": [
+            0,
+            1
+          ],
+          "transform": [
+            "translateY(60px)",
+            "translateY(0)"
+          ]
+        },
+        "options": {
+          "duration": 600,
+          "delay": 0,
+          "easing": "ease",
+          "fill": "backwards"
+        }
+      },
+      {
+        "frames": {
+          "opacity": [
+            0,
+            1
+          ],
+          "transform": [
+            "translateY(60px)",
+            "translateY(0)"
+          ]
+        },
+        "options": {
+          "duration": 600,
+          "delay": 97,
+          "easing": "ease",
+          "fill": "backwards"
+        }
+      },
+      {
+        "frames": {
+          "opacity": [
+            0,
+            1
+          ],
+          "transform": [
+            "translateY(60px)",
+            "translateY(0)"
+          ]
+        },
+        "options": {
+          "duration": 600,
+          "delay": 188,
+          "easing": "ease",
+          "fill": "backwards"
+        }
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "effects": [
+      {
+        "frames": {
+          "opacity": [
+            0,
+            1
+          ],
+          "transform": [
+            "translateY(35px)",
+            "translateY(0)"
+          ]
+        },
+        "options": {
+          "duration": 600,
+          "delay": 0,
+          "easing": "ease",
+          "fill": "backwards"
+        }
+      },
+      {
+        "frames": {
+          "opacity": [
+            0,
+            1
+          ],
+          "transform": [
+            "translateY(35px)",
+            "translateY(0)"
+          ]
+        },
+        "options": {
+          "duration": 600,
+          "delay": 97,
+          "easing": "ease",
+          "fill": "backwards"
+        }
+      },
+      {
+        "frames": {
+          "opacity": [
+            0,
+            1
+          ],
+          "transform": [
+            "translateY(35px)",
+            "translateY(0)"
+          ]
+        },
+        "options": {
+          "duration": 600,
+          "delay": 188,
+          "easing": "ease",
+          "fill": "backwards"
+        }
+      }
+    ]
+  }
+]

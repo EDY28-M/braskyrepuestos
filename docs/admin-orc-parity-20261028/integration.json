@@ -1,0 +1,11 @@
+{
+  "isolated": true,
+  "checks": [
+    "Real browser XLSX import: correct reordered mapping, optional Destacado, new brands/categories, exactly one skipped row, existing photos preserved, 20 prior records retained",
+    "Private product search uses AND tokens across description/specifications/codes and shows matching technical rows without accents",
+    "XLS and JSON import work; absent publication fields preserve flags; duplicate codes and commercial-code collisions produce row results",
+    "Failed synchronization rolls back updates and deletion; invalid columns/extensions and seller imports are rejected",
+    "Explicit JSON and Excel catalog synchronization remove missing products and orphan brands/categories while preserving the retained product photos"
+  ],
+  "errors": []
+}

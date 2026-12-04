@@ -1,0 +1,671 @@
+{
+  "config": {
+    "argv": [
+      "/usr/bin/node-22",
+      "/root/proyectos/Brasky/frontend/node_modules/.bin/playwright",
+      "test"
+    ],
+    "configFile": "/root/proyectos/Brasky/frontend/playwright.config.js",
+    "rootDir": "/root/proyectos/Brasky/frontend/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/root/proyectos/Brasky/frontend/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/root/proyectos/Brasky/frontend/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/root/proyectos/Brasky/frontend/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/root/proyectos/Brasky/frontend/tests/e2e",
+        "snapshotDir": "/root/proyectos/Brasky/frontend/tests/e2e",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 45000,
+        "use": {
+          "baseURL": "http://127.0.0.1:5188",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "headless": true
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "../docs/e2e-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.1",
+    "workers": 1,
+    "webServer": {
+      "command": "npm run demo -- --port 5188",
+      "url": "http://127.0.0.1:5188/admin/login",
+      "reuseExistingServer": false,
+      "timeout": 30000
+    }
+  },
+  "suites": [
+    {
+      "title": "brasky.spec.js",
+      "file": "brasky.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "login errors, demo fill, role redirect, reload and logout",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8481,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-23T15:01:04.569Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9b244165a32acd78a86c-b6a63717dffaa66b2884",
+          "file": "brasky.spec.js",
+          "line": 12,
+          "column": 1
+        },
+        {
+          "title": "all original admin and public routes render including slugs and redirects",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 69520,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-23T15:01:13.288Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9b244165a32acd78a86c-875ea041cab798be3350",
+          "file": "brasky.spec.js",
+          "line": 19,
+          "column": 1
+        },
+        {
+          "title": "product filters, AND search, page size, pagination, publishing and featured",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8391,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-23T15:02:22.856Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9b244165a32acd78a86c-5f82bb6ea7045ebe7c93",
+          "file": "brasky.spec.js",
+          "line": 29,
+          "column": 1
+        },
+        {
+          "title": "category CRUD validates and keeps delete confirmation focus",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9686,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-23T15:02:31.285Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9b244165a32acd78a86c-62fea97cf770a939ba1f",
+          "file": "brasky.spec.js",
+          "line": 38,
+          "column": 1
+        },
+        {
+          "title": "brand CRUD preserves name, state and deletion",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9064,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-23T15:02:41.002Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9b244165a32acd78a86c-a7f80e793d0db8f35f5e",
+          "file": "brasky.spec.js",
+          "line": 45,
+          "column": 1
+        },
+        {
+          "title": "user CRUD, mismatched password validation and edit role payload",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10984,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-23T15:02:50.108Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9b244165a32acd78a86c-bed31fa99f605bad570c",
+          "file": "brasky.spec.js",
+          "line": 50,
+          "column": 1
+        },
+        {
+          "title": "create, edit and delete product with codes, image URLs and technical fields",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10638,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-23T15:03:01.129Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9b244165a32acd78a86c-6aa3d382eda6190e566c",
+          "file": "brasky.spec.js",
+          "line": 56,
+          "column": 1
+        },
+        {
+          "title": "Excel export downloads all actual rows and import maps an actual workbook",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8740,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-23T15:03:11.811Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9b244165a32acd78a86c-3e0634948cfa80473a32",
+          "file": "brasky.spec.js",
+          "line": 62,
+          "column": 1
+        },
+        {
+          "title": "seller has no edit controls and admin routes deny access",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7375,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-23T15:03:20.585Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9b244165a32acd78a86c-91f86415cb8ae27f154d",
+          "file": "brasky.spec.js",
+          "line": 68,
+          "column": 1
+        },
+        {
+          "title": "recovery and reset run against local mail without sending email",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6010,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-23T15:03:27.995Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9b244165a32acd78a86c-8a1a5414b5d09c035bc6",
+          "file": "brasky.spec.js",
+          "line": 72,
+          "column": 1
+        },
+        {
+          "title": "personalization saves logo, category media and shape through existing endpoints",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7412,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-23T15:03:34.033Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9b244165a32acd78a86c-f3a0a26c81f29ad6f3bf",
+          "file": "brasky.spec.js",
+          "line": 77,
+          "column": 1
+        },
+        {
+          "title": "desktop, tablet, mobile drawer, reduced motion and WCAG checks",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 18293,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-23T15:03:41.488Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9b244165a32acd78a86c-82a31e2a1f5165f7d1d2",
+          "file": "brasky.spec.js",
+          "line": 81,
+          "column": 1
+        },
+        {
+          "title": "server-side session revocation clears auth and protected query state",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 12749,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-23T15:03:59.813Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9b244165a32acd78a86c-7075a144eb5d1dc1e30e",
+          "file": "brasky.spec.js",
+          "line": 88,
+          "column": 1
+        },
+        {
+          "title": "available products support search, category and accessible detail modal",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 11607,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 10\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"id\": \"color-contrast\",\u001b[39m\n\u001b[31m+     \"nodes\": Array [\u001b[39m\n\u001b[31m+       Array [\u001b[39m\n\u001b[31m+         \".bg-\\\\[\\\\#25D366\\\\]\",\u001b[39m\n\u001b[31m+       ],\u001b[39m\n\u001b[31m+     ],\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 10\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"id\": \"color-contrast\",\u001b[39m\n\u001b[31m+     \"nodes\": Array [\u001b[39m\n\u001b[31m+       Array [\u001b[39m\n\u001b[31m+         \".bg-\\\\[\\\\#25D366\\\\]\",\u001b[39m\n\u001b[31m+       ],\u001b[39m\n\u001b[31m+     ],\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at a11y (/root/proyectos/Brasky/frontend/tests/e2e/brasky.spec.js:10:188)\n    at /root/proyectos/Brasky/frontend/tests/e2e/brasky.spec.js:98:483",
+                    "location": {
+                      "file": "/root/proyectos/Brasky/frontend/tests/e2e/brasky.spec.js",
+                      "column": 188,
+                      "line": 10
+                    },
+                    "snippet": "   8 | async function login(page,account=admin){await page.goto('/admin/login');await page.getByRole('textbox',{name:'Usuario',exact:true}).fill(account.username);await page.locator('#password').fill(account.password);await page.getByRole('button',{name:'Iniciar sesión',exact:true}).click();await page.waitForURL(account.role==='Vendedor'?'**/vendedor/productos':'**/admin/productos');await expect(page.getByRole('heading',{name:'Productos',exact:true})).toBeVisible();}\n   9 | async function apiToken(request,account=admin){const r=await request.post('/api/auth/login',{data:{username:account.username,password:account.password}});expect(r.ok()).toBeTruthy();return(await r.json()).token;}\n> 10 | async function a11y(page){const r=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze();expect(r.violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)}))).toEqual([]);}\n     |                                                                                                                                                                                            ^\n  11 |\n  12 | test('login errors, demo fill, role redirect, reload and logout',async({page})=>{\n  13 |  await page.goto('/admin/login');await page.locator('#usuario').fill('incorrecto');await page.locator('#password').fill('incorrecto');await page.getByRole('button',{name:'Iniciar sesión',exact:true}).click();await expect(page.getByRole('alert')).toContainText('no son correctos');"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/root/proyectos/Brasky/frontend/tests/e2e/brasky.spec.js",
+                        "column": 188,
+                        "line": 10
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 10\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"id\": \"color-contrast\",\u001b[39m\n\u001b[31m+     \"nodes\": Array [\u001b[39m\n\u001b[31m+       Array [\u001b[39m\n\u001b[31m+         \".bg-\\\\[\\\\#25D366\\\\]\",\u001b[39m\n\u001b[31m+       ],\u001b[39m\n\u001b[31m+     ],\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n   8 | async function login(page,account=admin){await page.goto('/admin/login');await page.getByRole('textbox',{name:'Usuario',exact:true}).fill(account.username);await page.locator('#password').fill(account.password);await page.getByRole('button',{name:'Iniciar sesión',exact:true}).click();await page.waitForURL(account.role==='Vendedor'?'**/vendedor/productos':'**/admin/productos');await expect(page.getByRole('heading',{name:'Productos',exact:true})).toBeVisible();}\n   9 | async function apiToken(request,account=admin){const r=await request.post('/api/auth/login',{data:{username:account.username,password:account.password}});expect(r.ok()).toBeTruthy();return(await r.json()).token;}\n> 10 | async function a11y(page){const r=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze();expect(r.violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)}))).toEqual([]);}\n     |                                                                                                                                                                                            ^\n  11 |\n  12 | test('login errors, demo fill, role redirect, reload and logout',async({page})=>{\n  13 |  await page.goto('/admin/login');await page.locator('#usuario').fill('incorrecto');await page.locator('#password').fill('incorrecto');await page.getByRole('button',{name:'Iniciar sesión',exact:true}).click();await expect(page.getByRole('alert')).toContainText('no son correctos');\n    at a11y (/root/proyectos/Brasky/frontend/tests/e2e/brasky.spec.js:10:188)\n    at /root/proyectos/Brasky/frontend/tests/e2e/brasky.spec.js:98:483"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-23T15:04:12.608Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/root/proyectos/Brasky/frontend/test-results/brasky-available-products--3365a-and-accessible-detail-modal/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/root/proyectos/Brasky/frontend/test-results/brasky-available-products--3365a-and-accessible-detail-modal/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/root/proyectos/Brasky/frontend/test-results/brasky-available-products--3365a-and-accessible-detail-modal/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/root/proyectos/Brasky/frontend/tests/e2e/brasky.spec.js",
+                    "column": 188,
+                    "line": 10
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "9b244165a32acd78a86c-e395ba7ff5698a30d241",
+          "file": "brasky.spec.js",
+          "line": 94,
+          "column": 1
+        },
+        {
+          "title": "admin hostname retains root and login aliases",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4589,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-23T15:04:28.065Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9b244165a32acd78a86c-45ad8a3d067c0049f37b",
+          "file": "brasky.spec.js",
+          "line": 101,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-10-23T15:00:58.105Z",
+    "duration": 215203.841,
+    "expected": 14,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

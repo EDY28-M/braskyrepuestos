@@ -1,0 +1,54 @@
+{
+  "errors": [],
+  "routes": [
+    {
+      "path": "productos",
+      "label": "Listado de productos"
+    },
+    {
+      "path": "resumen",
+      "label": "Vista general"
+    },
+    {
+      "path": "productos/crear",
+      "label": "Crear registro"
+    },
+    {
+      "path": "categorias",
+      "label": "Categorías"
+    }
+  ],
+  "layouts": [
+    {
+      "width": 1440,
+      "header": 56,
+      "overflow": false,
+      "mainOverflow": false
+    },
+    {
+      "width": 1024,
+      "header": 56,
+      "overflow": false,
+      "mainOverflow": false
+    },
+    {
+      "width": 768,
+      "header": 56,
+      "overflow": false,
+      "mainOverflow": false
+    },
+    {
+      "width": 390,
+      "header": 52,
+      "overflow": false,
+      "mainOverflow": false
+    },
+    {
+      "width": 320,
+      "header": 52,
+      "overflow": false,
+      "mainOverflow": false
+    }
+  ],
+  "violations": []
+}

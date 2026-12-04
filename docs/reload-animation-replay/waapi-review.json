@@ -1,0 +1,120 @@
+[
+  {
+    "nativeWAAPI": [
+      {
+        "opacity": 0.38165,
+        "x": -21.1518,
+        "y": 0,
+        "animations": [
+          {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 2800,
+            "easing": "cubic-bezier(0.5, 1, 0.89, 1)",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 3200,
+            "easing": "cubic-bezier(0.5, 1, 0.89, 1)",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          }
+        ]
+      },
+      {
+        "opacity": 0.288954,
+        "x": -23.8215,
+        "y": 0,
+        "animations": [
+          {
+            "delay": 160,
+            "direction": "normal",
+            "duration": 2800,
+            "easing": "cubic-bezier(0.5, 1, 0.89, 1)",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          {
+            "delay": 160,
+            "direction": "normal",
+            "duration": 3200,
+            "easing": "cubic-bezier(0.5, 1, 0.89, 1)",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          }
+        ]
+      },
+      {
+        "opacity": 0.189708,
+        "x": -26.6523,
+        "y": 0,
+        "animations": [
+          {
+            "delay": 320,
+            "direction": "normal",
+            "duration": 2800,
+            "easing": "cubic-bezier(0.5, 1, 0.89, 1)",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          {
+            "delay": 320,
+            "direction": "normal",
+            "duration": 3200,
+            "easing": "cubic-bezier(0.5, 1, 0.89, 1)",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          }
+        ]
+      },
+      {
+        "opacity": 0.0838329,
+        "x": -29.646,
+        "y": 0,
+        "animations": [
+          {
+            "delay": 480,
+            "direction": "normal",
+            "duration": 2800,
+            "easing": "cubic-bezier(0.5, 1, 0.89, 1)",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          {
+            "delay": 480,
+            "direction": "normal",
+            "duration": 3200,
+            "easing": "cubic-bezier(0.5, 1, 0.89, 1)",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          }
+        ]
+      }
+    ],
+    "staticAfterFinish": true,
+    "lastProductReachable": true
+  },
+  {
+    "reducedMotionCancelsRunning": true,
+    "errors": []
+  }
+]

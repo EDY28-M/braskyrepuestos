@@ -1,0 +1,22 @@
+[Unit]
+Description=Brasky demo API (produccion, datos de ejemplo en memoria)
+Documentation=file:/root/proyectos/Brasky/frontend/README.md
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/root/proyectos/Brasky/frontend
+ExecStart=/opt/node24/bin/node server/prod-api-server.mjs
+Environment=NODE_ENV=production
+Environment=BRASKY_DEMO_API_HOST=127.0.0.1
+Environment=BRASKY_DEMO_API_PORT=8090
+Environment=BRASKY_DEMO_DATA_DIR=/var/lib/brasky-demo
+Restart=always
+RestartSec=3
+User=root
+NoNewPrivileges=true
+PrivateTmp=true
+SyslogIdentifier=brasky-demo-api
+
+[Install]
+WantedBy=multi-user.target

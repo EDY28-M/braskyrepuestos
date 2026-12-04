@@ -1,0 +1,685 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-10-24T06:29:19.834489Z",
+  "title": "Design System: BRAKSY · AdminCN",
+  "extensions": {
+    "colorMeta": {
+      "background": {
+        "role": "neutral",
+        "displayName": "Background",
+        "tonalRamp": [
+          "oklch(0.15 0 0)",
+          "oklch(0.264 0 0)",
+          "oklch(0.379 0 0)",
+          "oklch(0.493 0 0)",
+          "oklch(0.607 0 0)",
+          "oklch(0.721 0 0)",
+          "oklch(0.836 0 0)",
+          "oklch(0.95 0 0)"
+        ]
+      },
+      "foreground": {
+        "role": "neutral",
+        "displayName": "Foreground",
+        "tonalRamp": [
+          "oklch(0.15 0 0)",
+          "oklch(0.264 0 0)",
+          "oklch(0.379 0 0)",
+          "oklch(0.493 0 0)",
+          "oklch(0.607 0 0)",
+          "oklch(0.721 0 0)",
+          "oklch(0.836 0 0)",
+          "oklch(0.95 0 0)"
+        ]
+      },
+      "card": {
+        "role": "neutral",
+        "displayName": "Card",
+        "tonalRamp": [
+          "oklch(0.15 0 0)",
+          "oklch(0.264 0 0)",
+          "oklch(0.379 0 0)",
+          "oklch(0.493 0 0)",
+          "oklch(0.607 0 0)",
+          "oklch(0.721 0 0)",
+          "oklch(0.836 0 0)",
+          "oklch(0.95 0 0)"
+        ]
+      },
+      "primary": {
+        "role": "primary",
+        "displayName": "Primary",
+        "tonalRamp": [
+          "oklch(0.15 0 0)",
+          "oklch(0.264 0 0)",
+          "oklch(0.379 0 0)",
+          "oklch(0.493 0 0)",
+          "oklch(0.607 0 0)",
+          "oklch(0.721 0 0)",
+          "oklch(0.836 0 0)",
+          "oklch(0.95 0 0)"
+        ]
+      },
+      "primary-foreground": {
+        "role": "neutral",
+        "displayName": "Primary foreground",
+        "tonalRamp": [
+          "oklch(0.15 0 0)",
+          "oklch(0.264 0 0)",
+          "oklch(0.379 0 0)",
+          "oklch(0.493 0 0)",
+          "oklch(0.607 0 0)",
+          "oklch(0.721 0 0)",
+          "oklch(0.836 0 0)",
+          "oklch(0.95 0 0)"
+        ]
+      },
+      "secondary": {
+        "role": "neutral",
+        "displayName": "Secondary",
+        "tonalRamp": [
+          "oklch(0.15 0 0)",
+          "oklch(0.264 0 0)",
+          "oklch(0.379 0 0)",
+          "oklch(0.493 0 0)",
+          "oklch(0.607 0 0)",
+          "oklch(0.721 0 0)",
+          "oklch(0.836 0 0)",
+          "oklch(0.95 0 0)"
+        ]
+      },
+      "muted-foreground": {
+        "role": "neutral",
+        "displayName": "Muted foreground",
+        "tonalRamp": [
+          "oklch(0.15 0 0)",
+          "oklch(0.264 0 0)",
+          "oklch(0.379 0 0)",
+          "oklch(0.493 0 0)",
+          "oklch(0.607 0 0)",
+          "oklch(0.721 0 0)",
+          "oklch(0.836 0 0)",
+          "oklch(0.95 0 0)"
+        ]
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "Border",
+        "tonalRamp": [
+          "oklch(0.15 0 0)",
+          "oklch(0.264 0 0)",
+          "oklch(0.379 0 0)",
+          "oklch(0.493 0 0)",
+          "oklch(0.607 0 0)",
+          "oklch(0.721 0 0)",
+          "oklch(0.836 0 0)",
+          "oklch(0.95 0 0)"
+        ]
+      },
+      "input": {
+        "role": "neutral",
+        "displayName": "Input",
+        "tonalRamp": [
+          "oklch(0.15 0 0)",
+          "oklch(0.264 0 0)",
+          "oklch(0.379 0 0)",
+          "oklch(0.493 0 0)",
+          "oklch(0.607 0 0)",
+          "oklch(0.721 0 0)",
+          "oklch(0.836 0 0)",
+          "oklch(0.95 0 0)"
+        ]
+      },
+      "ring": {
+        "role": "neutral",
+        "displayName": "Ring",
+        "tonalRamp": [
+          "oklch(0.15 0 0)",
+          "oklch(0.264 0 0)",
+          "oklch(0.379 0 0)",
+          "oklch(0.493 0 0)",
+          "oklch(0.607 0 0)",
+          "oklch(0.721 0 0)",
+          "oklch(0.836 0 0)",
+          "oklch(0.95 0 0)"
+        ]
+      },
+      "sidebar": {
+        "role": "neutral",
+        "displayName": "Sidebar",
+        "tonalRamp": [
+          "oklch(0.15 0 0)",
+          "oklch(0.264 0 0)",
+          "oklch(0.379 0 0)",
+          "oklch(0.493 0 0)",
+          "oklch(0.607 0 0)",
+          "oklch(0.721 0 0)",
+          "oklch(0.836 0 0)",
+          "oklch(0.95 0 0)"
+        ]
+      },
+      "destructive": {
+        "role": "secondary",
+        "displayName": "Destructive",
+        "tonalRamp": [
+          "oklch(0.15 0.22 27.325)",
+          "oklch(0.264 0.22 27.325)",
+          "oklch(0.379 0.22 27.325)",
+          "oklch(0.493 0.22 27.325)",
+          "oklch(0.607 0.22 27.325)",
+          "oklch(0.721 0.22 27.325)",
+          "oklch(0.836 0.22 27.325)",
+          "oklch(0.95 0.22 27.325)"
+        ]
+      },
+      "chart-1": {
+        "role": "secondary",
+        "displayName": "Chart 1",
+        "tonalRamp": [
+          "oklch(0.15 0.222 41.116)",
+          "oklch(0.264 0.222 41.116)",
+          "oklch(0.379 0.222 41.116)",
+          "oklch(0.493 0.222 41.116)",
+          "oklch(0.607 0.222 41.116)",
+          "oklch(0.721 0.222 41.116)",
+          "oklch(0.836 0.222 41.116)",
+          "oklch(0.95 0.222 41.116)"
+        ]
+      },
+      "chart-2": {
+        "role": "secondary",
+        "displayName": "Chart 2",
+        "tonalRamp": [
+          "oklch(0.15 0.118 184.704)",
+          "oklch(0.264 0.118 184.704)",
+          "oklch(0.379 0.118 184.704)",
+          "oklch(0.493 0.118 184.704)",
+          "oklch(0.607 0.118 184.704)",
+          "oklch(0.721 0.118 184.704)",
+          "oklch(0.836 0.118 184.704)",
+          "oklch(0.95 0.118 184.704)"
+        ]
+      },
+      "chart-5": {
+        "role": "secondary",
+        "displayName": "Chart 5",
+        "tonalRamp": [
+          "oklch(0.15 0.188 70.08)",
+          "oklch(0.264 0.188 70.08)",
+          "oklch(0.379 0.188 70.08)",
+          "oklch(0.493 0.188 70.08)",
+          "oklch(0.607 0.188 70.08)",
+          "oklch(0.721 0.188 70.08)",
+          "oklch(0.836 0.188 70.08)",
+          "oklch(0.95 0.188 70.08)"
+        ]
+      },
+      "dark-background": {
+        "role": "neutral",
+        "displayName": "Dark background",
+        "tonalRamp": [
+          "oklch(0.15 0 0)",
+          "oklch(0.264 0 0)",
+          "oklch(0.379 0 0)",
+          "oklch(0.493 0 0)",
+          "oklch(0.607 0 0)",
+          "oklch(0.721 0 0)",
+          "oklch(0.836 0 0)",
+          "oklch(0.95 0 0)"
+        ]
+      },
+      "dark-foreground": {
+        "role": "neutral",
+        "displayName": "Dark foreground",
+        "tonalRamp": [
+          "oklch(0.15 0 0)",
+          "oklch(0.264 0 0)",
+          "oklch(0.379 0 0)",
+          "oklch(0.493 0 0)",
+          "oklch(0.607 0 0)",
+          "oklch(0.721 0 0)",
+          "oklch(0.836 0 0)",
+          "oklch(0.95 0 0)"
+        ]
+      },
+      "dark-card": {
+        "role": "neutral",
+        "displayName": "Dark card",
+        "tonalRamp": [
+          "oklch(0.15 0 0)",
+          "oklch(0.264 0 0)",
+          "oklch(0.379 0 0)",
+          "oklch(0.493 0 0)",
+          "oklch(0.607 0 0)",
+          "oklch(0.721 0 0)",
+          "oklch(0.836 0 0)",
+          "oklch(0.95 0 0)"
+        ]
+      },
+      "dark-primary": {
+        "role": "primary",
+        "displayName": "Dark primary",
+        "tonalRamp": [
+          "oklch(0.15 0 0)",
+          "oklch(0.264 0 0)",
+          "oklch(0.379 0 0)",
+          "oklch(0.493 0 0)",
+          "oklch(0.607 0 0)",
+          "oklch(0.721 0 0)",
+          "oklch(0.836 0 0)",
+          "oklch(0.95 0 0)"
+        ]
+      },
+      "dark-primary-foreground": {
+        "role": "neutral",
+        "displayName": "Dark primary foreground",
+        "tonalRamp": [
+          "oklch(0.15 0 0)",
+          "oklch(0.264 0 0)",
+          "oklch(0.379 0 0)",
+          "oklch(0.493 0 0)",
+          "oklch(0.607 0 0)",
+          "oklch(0.721 0 0)",
+          "oklch(0.836 0 0)",
+          "oklch(0.95 0 0)"
+        ]
+      },
+      "dark-secondary": {
+        "role": "neutral",
+        "displayName": "Dark secondary",
+        "tonalRamp": [
+          "oklch(0.15 0 0)",
+          "oklch(0.264 0 0)",
+          "oklch(0.379 0 0)",
+          "oklch(0.493 0 0)",
+          "oklch(0.607 0 0)",
+          "oklch(0.721 0 0)",
+          "oklch(0.836 0 0)",
+          "oklch(0.95 0 0)"
+        ]
+      },
+      "dark-muted-foreground": {
+        "role": "neutral",
+        "displayName": "Dark muted foreground",
+        "tonalRamp": [
+          "oklch(0.15 0 0)",
+          "oklch(0.264 0 0)",
+          "oklch(0.379 0 0)",
+          "oklch(0.493 0 0)",
+          "oklch(0.607 0 0)",
+          "oklch(0.721 0 0)",
+          "oklch(0.836 0 0)",
+          "oklch(0.95 0 0)"
+        ]
+      },
+      "dark-border": {
+        "role": "neutral",
+        "displayName": "Dark border",
+        "tonalRamp": [
+          "oklch(0.15 0 0)",
+          "oklch(0.264 0 0)",
+          "oklch(0.379 0 0)",
+          "oklch(0.493 0 0)",
+          "oklch(0.607 0 0)",
+          "oklch(0.721 0 0)",
+          "oklch(0.836 0 0)",
+          "oklch(0.95 0 0)"
+        ]
+      },
+      "dark-input": {
+        "role": "neutral",
+        "displayName": "Dark input",
+        "tonalRamp": [
+          "oklch(0.15 0 0)",
+          "oklch(0.264 0 0)",
+          "oklch(0.379 0 0)",
+          "oklch(0.493 0 0)",
+          "oklch(0.607 0 0)",
+          "oklch(0.721 0 0)",
+          "oklch(0.836 0 0)",
+          "oklch(0.95 0 0)"
+        ]
+      },
+      "dark-ring": {
+        "role": "neutral",
+        "displayName": "Dark ring",
+        "tonalRamp": [
+          "oklch(0.15 0 0)",
+          "oklch(0.264 0 0)",
+          "oklch(0.379 0 0)",
+          "oklch(0.493 0 0)",
+          "oklch(0.607 0 0)",
+          "oklch(0.721 0 0)",
+          "oklch(0.836 0 0)",
+          "oklch(0.95 0 0)"
+        ]
+      },
+      "dark-sidebar": {
+        "role": "neutral",
+        "displayName": "Dark sidebar",
+        "tonalRamp": [
+          "oklch(0.15 0 0)",
+          "oklch(0.264 0 0)",
+          "oklch(0.379 0 0)",
+          "oklch(0.493 0 0)",
+          "oklch(0.607 0 0)",
+          "oklch(0.721 0 0)",
+          "oklch(0.836 0 0)",
+          "oklch(0.95 0 0)"
+        ]
+      },
+      "dark-destructive": {
+        "role": "secondary",
+        "displayName": "Dark destructive",
+        "tonalRamp": [
+          "oklch(0.15 0.191 22.216)",
+          "oklch(0.264 0.191 22.216)",
+          "oklch(0.379 0.191 22.216)",
+          "oklch(0.493 0.191 22.216)",
+          "oklch(0.607 0.191 22.216)",
+          "oklch(0.721 0.191 22.216)",
+          "oklch(0.836 0.191 22.216)",
+          "oklch(0.95 0.191 22.216)"
+        ]
+      },
+      "dark-chart-1": {
+        "role": "secondary",
+        "displayName": "Dark chart 1",
+        "tonalRamp": [
+          "oklch(0.15 0.243 264.376)",
+          "oklch(0.264 0.243 264.376)",
+          "oklch(0.379 0.243 264.376)",
+          "oklch(0.493 0.243 264.376)",
+          "oklch(0.607 0.243 264.376)",
+          "oklch(0.721 0.243 264.376)",
+          "oklch(0.836 0.243 264.376)",
+          "oklch(0.95 0.243 264.376)"
+        ]
+      },
+      "dark-chart-2": {
+        "role": "secondary",
+        "displayName": "Dark chart 2",
+        "tonalRamp": [
+          "oklch(0.15 0.17 162.48)",
+          "oklch(0.264 0.17 162.48)",
+          "oklch(0.379 0.17 162.48)",
+          "oklch(0.493 0.17 162.48)",
+          "oklch(0.607 0.17 162.48)",
+          "oklch(0.721 0.17 162.48)",
+          "oklch(0.836 0.17 162.48)",
+          "oklch(0.95 0.17 162.48)"
+        ]
+      },
+      "dark-chart-5": {
+        "role": "secondary",
+        "displayName": "Dark chart 5",
+        "tonalRamp": [
+          "oklch(0.15 0.246 16.439)",
+          "oklch(0.264 0.246 16.439)",
+          "oklch(0.379 0.246 16.439)",
+          "oklch(0.493 0.246 16.439)",
+          "oklch(0.607 0.246 16.439)",
+          "oklch(0.721 0.246 16.439)",
+          "oklch(0.836 0.246 16.439)",
+          "oklch(0.95 0.246 16.439)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Cifras de resumen."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Título de página y acceso."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Título de tarjeta."
+      },
+      "chart-title": {
+        "displayName": "Chart title",
+        "purpose": "Título de gráfica."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Texto de interfaz."
+      },
+      "body-mobile": {
+        "displayName": "Body mobile",
+        "purpose": "Campos móviles y descripciones del acceso."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Controles y etiquetas."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Ayudas y porcentajes."
+      }
+    },
+    "shadows": [
+      {
+        "name": "shadow-xs",
+        "value": "0 1px 2px 0 rgb(0 0 0 / 0.05)",
+        "purpose": "Tarjetas y controles portados."
+      },
+      {
+        "name": "card-ring",
+        "value": "0 0 0 1px color-mix(in oklab, var(--foreground) 10%, transparent)",
+        "purpose": "Ring estructural de Card, combinado con shadow-xs."
+      },
+      {
+        "name": "floating-panel",
+        "value": "0 4px 14px rgb(0 0 0 / .08)",
+        "purpose": "Resultados de búsqueda y alertas."
+      },
+      {
+        "name": "sheet",
+        "value": "0 10px 15px -3px rgb(0 0 0 / .1), 0 4px 6px -4px rgb(0 0 0 / .1)",
+        "purpose": "Drawer."
+      },
+      {
+        "name": "focus-ring",
+        "value": "0 0 0 3px color-mix(in oklab, var(--ring) 50%, transparent)",
+        "purpose": "Foco de controles; no es elevación."
+      }
+    ],
+    "motion": [
+      {
+        "name": "control-transition",
+        "value": "150ms cubic-bezier(0.4, 0, 0.2, 1)",
+        "purpose": "Estado por defecto de utilidades de transición."
+      },
+      {
+        "name": "dialog",
+        "value": "100ms",
+        "purpose": "Fade/zoom del diálogo portado."
+      },
+      {
+        "name": "sidebar-sheet",
+        "value": "200ms ease-in-out",
+        "purpose": "Entrada/salida del drawer."
+      },
+      {
+        "name": "sidebar-width",
+        "value": "200ms linear",
+        "purpose": "Colapso de navegación."
+      },
+      {
+        "name": "theme-icon",
+        "value": "300ms",
+        "purpose": "Sol/luna del selector de tema."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "none",
+        "purpose": "Sin animaciones ni transiciones con prefers-reduced-motion: reduce."
+      },
+      {
+        "name": "charts",
+        "value": "none",
+        "purpose": "Las tres gráficas desactivan animación de series."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Botón Principal",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Variante primary del botón AdminCN.",
+      "html": "<button class=\"ds-button-primary\" type=\"button\">Guardar cambios</button>",
+      "css": ".ds-button-primary{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:36px;padding:0 12px;border:1px solid transparent;border-radius:var(--radius-md,8px);font:500 14px/20px 'Geist Sans',ui-sans-serif,system-ui,sans-serif;text-decoration:none;white-space:nowrap;cursor:pointer;transition:background-color 150ms cubic-bezier(.4,0,.2,1),box-shadow 150ms cubic-bezier(.4,0,.2,1),transform 150ms cubic-bezier(.4,0,.2,1);background:var(--primary,oklch(.205 0 0));color:var(--primary-foreground,oklch(.985 0 0));}.ds-button-primary:hover{background:color-mix(in oklab,var(--primary,oklch(.205 0 0)) 80%,transparent);}.ds-button-primary:focus-visible{border-color:var(--ring,oklch(.708 0 0));outline:none;box-shadow:0 0 0 3px color-mix(in oklab,var(--ring,oklch(.708 0 0)) 50%,transparent);}.ds-button-primary:active{transform:translateY(1px)}.ds-button-primary:disabled{opacity:.5;pointer-events:none}@media(prefers-reduced-motion:reduce){.ds-button-primary{transition:none}}"
+    },
+    {
+      "name": "Botón Delineado",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Variante outline del botón AdminCN.",
+      "html": "<button class=\"ds-button-outline\" type=\"button\">Cancelar</button>",
+      "css": ".ds-button-outline{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:36px;padding:0 12px;border:1px solid transparent;border-radius:var(--radius-md,8px);font:500 14px/20px 'Geist Sans',ui-sans-serif,system-ui,sans-serif;text-decoration:none;white-space:nowrap;cursor:pointer;transition:background-color 150ms cubic-bezier(.4,0,.2,1),box-shadow 150ms cubic-bezier(.4,0,.2,1),transform 150ms cubic-bezier(.4,0,.2,1);background:var(--background,oklch(1 0 0));color:var(--foreground,oklch(.145 0 0));border-color:var(--border,oklch(.922 0 0));box-shadow:0 1px 2px rgb(0 0 0 / .05);}.ds-button-outline:hover{background:var(--muted,oklch(.97 0 0));}.ds-button-outline:focus-visible{border-color:var(--ring,oklch(.708 0 0));outline:none;box-shadow:0 0 0 3px color-mix(in oklab,var(--ring,oklch(.708 0 0)) 50%,transparent);}.ds-button-outline:active{transform:translateY(1px)}.ds-button-outline:disabled{opacity:.5;pointer-events:none}@media(prefers-reduced-motion:reduce){.ds-button-outline{transition:none}}"
+    },
+    {
+      "name": "Botón Secundario",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Variante secondary del botón AdminCN.",
+      "html": "<button class=\"ds-button-secondary\" type=\"button\">Ver productos</button>",
+      "css": ".ds-button-secondary{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:36px;padding:0 12px;border:1px solid transparent;border-radius:var(--radius-md,8px);font:500 14px/20px 'Geist Sans',ui-sans-serif,system-ui,sans-serif;text-decoration:none;white-space:nowrap;cursor:pointer;transition:background-color 150ms cubic-bezier(.4,0,.2,1),box-shadow 150ms cubic-bezier(.4,0,.2,1),transform 150ms cubic-bezier(.4,0,.2,1);background:var(--secondary,oklch(.97 0 0));color:var(--secondary-foreground,oklch(.205 0 0));}.ds-button-secondary:hover{background:color-mix(in oklch,var(--secondary,oklch(.97 0 0)),var(--foreground,oklch(.145 0 0)) 5%);}.ds-button-secondary:focus-visible{border-color:var(--ring,oklch(.708 0 0));outline:none;box-shadow:0 0 0 3px color-mix(in oklab,var(--ring,oklch(.708 0 0)) 50%,transparent);}.ds-button-secondary:active{transform:translateY(1px)}.ds-button-secondary:disabled{opacity:.5;pointer-events:none}@media(prefers-reduced-motion:reduce){.ds-button-secondary{transition:none}}"
+    },
+    {
+      "name": "Botón Ghost",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Variante ghost del botón AdminCN.",
+      "html": "<button class=\"ds-button-ghost\" type=\"button\">Ver detalle</button>",
+      "css": ".ds-button-ghost{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:36px;padding:0 12px;border:1px solid transparent;border-radius:var(--radius-md,8px);font:500 14px/20px 'Geist Sans',ui-sans-serif,system-ui,sans-serif;text-decoration:none;white-space:nowrap;cursor:pointer;transition:background-color 150ms cubic-bezier(.4,0,.2,1),box-shadow 150ms cubic-bezier(.4,0,.2,1),transform 150ms cubic-bezier(.4,0,.2,1);background:transparent;color:var(--foreground,oklch(.145 0 0));}.ds-button-ghost:hover{background:var(--muted,oklch(.97 0 0));}.ds-button-ghost:focus-visible{border-color:var(--ring,oklch(.708 0 0));outline:none;box-shadow:0 0 0 3px color-mix(in oklab,var(--ring,oklch(.708 0 0)) 50%,transparent);}.ds-button-ghost:active{transform:translateY(1px)}.ds-button-ghost:disabled{opacity:.5;pointer-events:none}@media(prefers-reduced-motion:reduce){.ds-button-ghost{transition:none}}"
+    },
+    {
+      "name": "Botón Destructivo",
+      "kind": "button",
+      "refersTo": "button-destructive",
+      "description": "Variante destructive del botón AdminCN.",
+      "html": "<button class=\"ds-button-destructive\" type=\"button\">Eliminar registro</button>",
+      "css": ".ds-button-destructive{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:36px;padding:0 12px;border:1px solid transparent;border-radius:var(--radius-md,8px);font:500 14px/20px 'Geist Sans',ui-sans-serif,system-ui,sans-serif;text-decoration:none;white-space:nowrap;cursor:pointer;transition:background-color 150ms cubic-bezier(.4,0,.2,1),box-shadow 150ms cubic-bezier(.4,0,.2,1),transform 150ms cubic-bezier(.4,0,.2,1);background:color-mix(in oklab,var(--destructive,oklch(.54 .22 27.325)) 10%,transparent);color:var(--destructive,oklch(.54 .22 27.325));}.ds-button-destructive:hover{background:color-mix(in oklab,var(--destructive,oklch(.54 .22 27.325)) 20%,transparent);}.ds-button-destructive:focus-visible{border-color:var(--ring,oklch(.708 0 0));outline:none;box-shadow:0 0 0 3px color-mix(in oklab,var(--ring,oklch(.708 0 0)) 50%,transparent);}.ds-button-destructive:active{transform:translateY(1px)}.ds-button-destructive:disabled{opacity:.5;pointer-events:none}@media(prefers-reduced-motion:reduce){.ds-button-destructive{transition:none}}"
+    },
+    {
+      "name": "Botón Enlace",
+      "kind": "button",
+      "refersTo": "button-link",
+      "description": "Variante link del botón AdminCN.",
+      "html": "<a class=\"ds-button-link\" href=\"#listado\">Volver al listado</a>",
+      "css": ".ds-button-link{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:36px;padding:0 12px;border:1px solid transparent;border-radius:var(--radius-md,8px);font:500 14px/20px 'Geist Sans',ui-sans-serif,system-ui,sans-serif;text-decoration:none;white-space:nowrap;cursor:pointer;transition:background-color 150ms cubic-bezier(.4,0,.2,1),box-shadow 150ms cubic-bezier(.4,0,.2,1),transform 150ms cubic-bezier(.4,0,.2,1);background:transparent;color:var(--primary,oklch(.205 0 0));text-underline-offset:4px;}.ds-button-link:hover{text-decoration:underline;}.ds-button-link:focus-visible{border-color:var(--ring,oklch(.708 0 0));outline:none;box-shadow:0 0 0 3px color-mix(in oklab,var(--ring,oklch(.708 0 0)) 50%,transparent);}.ds-button-link:active{transform:translateY(1px)}.ds-button-link:disabled{opacity:.5;pointer-events:none}@media(prefers-reduced-motion:reduce){.ds-button-link{transition:none}}"
+    },
+    {
+      "name": "Campo de texto",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Campo con label visible, placeholder, foco e invalidación.",
+      "html": "<label class=\"ds-field\" for=\"ds-name\">Nombre del producto<input class=\"ds-input\" id=\"ds-name\" placeholder=\"Nombre del repuesto\" /></label>",
+      "css": ".ds-field{display:flex;flex-direction:column;gap:8px;color:var(--foreground,oklch(.145 0 0));font:500 14px/20px 'Geist Sans',system-ui,sans-serif}.ds-input{height:36px;min-width:0;padding:4px 10px;border:1px solid var(--input,oklch(.922 0 0));border-radius:var(--radius-md,8px);background:transparent;color:var(--foreground,oklch(.145 0 0));font:400 14px/20px 'Geist Sans',system-ui,sans-serif;box-shadow:0 1px 2px rgb(0 0 0 / .05);transition:box-shadow 150ms}.ds-input::placeholder{color:var(--muted-foreground,oklch(.51 0 0))}.ds-input:hover{border-color:var(--ring,oklch(.708 0 0))}.ds-input:focus-visible{border-color:var(--ring,oklch(.708 0 0));outline:none;box-shadow:0 0 0 3px color-mix(in oklab,var(--ring,oklch(.708 0 0)) 50%,transparent);}.ds-input[aria-invalid=true]{border-color:var(--destructive,oklch(.54 .22 27.325))}.ds-input:disabled{opacity:.5;cursor:not-allowed}@media(max-width:767px){.ds-input{font-size:16px}}@media(prefers-reduced-motion:reduce){.ds-input{transition:none}}"
+    },
+    {
+      "name": "Navegación lateral",
+      "kind": "nav",
+      "refersTo": "navigation-item",
+      "description": "Selección neutral, Lucide inline y enlaces compactos.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Catálogo\"><a class=\"ds-nav-item\" href=\"#productos\" aria-current=\"page\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m7.5 4.27 9 5.15M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z\"/><path d=\"m3.3 7 8.7 5 8.7-5M12 22V12\"/></svg>Productos</a><a class=\"ds-nav-item\" href=\"#categorias\">Categorías</a></nav>",
+      "css": ".ds-nav{display:flex;flex-direction:column;gap:4px;max-width:240px;padding:8px;background:var(--sidebar,oklch(.985 0 0));font:400 14px/20px 'Geist Sans',system-ui,sans-serif}.ds-nav-item{display:flex;align-items:center;gap:8px;min-height:32px;padding:0 8px;border-radius:var(--radius-md,8px);color:var(--sidebar-foreground,oklch(.145 0 0));text-decoration:none}.ds-nav-item[aria-current=page]{background:color-mix(in oklab,var(--primary,oklch(.205 0 0)) 10%,transparent);font-weight:500}.ds-nav-item:hover,.ds-nav-item:active{background:var(--sidebar-accent,oklch(.97 0 0))}.ds-nav-item:focus-visible{outline:2px solid var(--sidebar-ring,oklch(.708 0 0));outline-offset:2px}"
+    },
+    {
+      "name": "Badge secundaria",
+      "kind": "chip",
+      "refersTo": "badge-secondary",
+      "description": "Badge del componente UI para estado o porcentaje.",
+      "html": "<a class=\"ds-badge\" href=\"#productos\">Publicados</a>",
+      "css": ".ds-badge{display:inline-flex;align-items:center;justify-content:center;height:20px;padding:0 8px;border:1px solid transparent;border-radius:var(--radius-4xl,26px);background:var(--secondary,oklch(.97 0 0));color:var(--secondary-foreground,oklch(.205 0 0));font:500 12px/16px 'Geist Sans',system-ui,sans-serif;text-decoration:none;transition:background-color 150ms}.ds-badge:hover{background:color-mix(in oklab,var(--secondary,oklch(.97 0 0)) 80%,transparent)}.ds-badge:focus-visible{border-color:var(--ring,oklch(.708 0 0));outline:none;box-shadow:0 0 0 3px color-mix(in oklab,var(--ring,oklch(.708 0 0)) 50%,transparent);}.ds-badge:active{opacity:.8}@media(prefers-reduced-motion:reduce){.ds-badge{transition:none}}"
+    },
+    {
+      "name": "Tarjeta",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Superficie Card con título, descripción y enlace; el contenedor no simula una acción.",
+      "html": "<section class=\"ds-card\"><h2 class=\"ds-card-title\">Productos por categoría</h2><p class=\"ds-card-description\">Distribución de los repuestos del catálogo</p><a class=\"ds-card-link\" href=\"#categorias\">Ver datos por categoría</a></section>",
+      "css": ".ds-card{display:flex;flex-direction:column;gap:4px;padding:24px;border-radius:var(--radius-xl,14px);background:var(--card,oklch(1 0 0));color:var(--card-foreground,oklch(.145 0 0));box-shadow:0 0 0 1px color-mix(in oklab,var(--foreground,oklch(.145 0 0)) 10%,transparent),0 1px 2px rgb(0 0 0 / .05);font:400 14px/20px 'Geist Sans',system-ui,sans-serif}.ds-card-title{margin:0;font-size:16px;line-height:24px;font-weight:500}.ds-card-description{margin:0;color:var(--muted-foreground,oklch(.51 0 0))}.ds-card-link{margin-top:20px;width:fit-content;color:var(--muted-foreground,oklch(.51 0 0));text-underline-offset:4px}.ds-card-link:hover{color:var(--foreground,oklch(.145 0 0))}.ds-card-link:focus-visible{outline:2px solid var(--ring,oklch(.708 0 0));outline-offset:3px}.ds-card-link:active{opacity:.8}"
+    },
+    {
+      "name": "Inventario compacto",
+      "kind": "table",
+      "refersTo": "inventory-row",
+      "description": "Fila de Productos elegida por el usuario: foto54, nombre y códigos, marca/categoría y estado. Descripción y ficha se despliegan desde el nombre.",
+      "html": "<div class=\"inventory-preview\"><span class=\"inventory-preview-photo\" aria-hidden=\"true\"></span><div><strong>Filtro de aceite</strong><small>BK-00001 · RP-1001</small></div><div>Hyundai<small>Motor</small></div><span>Publicado</span></div>",
+      "css": ".inventory-preview{display:grid;grid-template-columns:54px 2fr 1fr auto;align-items:center;gap:13px;min-height:77px;padding:11px 0;border-bottom:1px solid var(--border,oklch(.922 0 0));color:var(--foreground,oklch(.145 0 0));font:400 12px/1.45 \"Geist Sans\",sans-serif}.inventory-preview-photo{width:54px;height:54px;border-radius:6px;background:var(--secondary,oklch(.97 0 0))}.inventory-preview strong{font-size:13px;font-weight:600}.inventory-preview small{display:block;margin-top:4px;font-size:11px;color:var(--muted-foreground,oklch(.51 0 0))}@media(max-width:500px){.inventory-preview{grid-template-columns:44px 1fr}.inventory-preview-photo{width:44px;height:44px}}"
+    },
+    {
+      "name": "Fichas horizontales",
+      "kind": "list",
+      "refersTo": "available-horizontal-product",
+      "description": "Productos disponibles: dos columnas de fichas con foto100px, nombre13px y referencias11px; una columna móvil. Foto y nombre abren el modal completo con galería hasta4 fotos.",
+      "html": "<article class=\"available-preview\"><span class=\"available-preview-photo\" aria-hidden=\"true\"></span><div><strong>Filtro de aceite</strong><p>Hyundai · Motor</p><small>BK-00001<br>RP-1001</small><span class=\"available-preview-link\">Ver detalles ↗</span></div></article>",
+      "css": ".available-preview{display:flex;align-items:center;gap:16px;padding:22px 0;border-bottom:1px solid var(--border);color:var(--foreground);font:400 11px/1.45 \"Geist Sans\",sans-serif}.available-preview-photo{width:100px;height:100px;flex:none;border-radius:6px;background:var(--muted)}.available-preview strong{font-size:13px;font-weight:600}.available-preview p,.available-preview small{color:var(--muted-foreground)}.available-preview-link{display:block;margin-top:9px;text-decoration:underline;text-underline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "AdminCN para BRAKSY",
+    "overview": "AdminCN de `/root/proyectos/ahu` es la autoridad visual confirmada para el panel, las vistas de vendedor y el acceso de BRAKSY. La interfaz usa Geist local, superficies neutrales, bordes finos y controles compactos. Esta dirección sustituye las anteriores de Manrope, azul marino y acceso fotográfico.\n\nLa densidad sirve a la gestión cotidiana del catálogo: jerarquía por tamaño y peso, acciones previsibles y estados explícitos. El logo original conserva la identidad de la empresa. El sitio público conserva su diseño, fuentes y tokens; este documento describe el sistema privado.",
+    "keyCharacteristics": [
+      "Referencia AdminCN compartida por navegación, formularios, gráficas y acceso.",
+      "Superficies acromáticas con tema claro, oscuro y preferencia del sistema.",
+      "Geist Sans para la interfaz y numerales tabulares para cantidades.",
+      "Color semántico y datos verificables del catálogo."
+    ],
+    "rules": [
+      {
+        "name": "The Reference Rule",
+        "body": "Usar los componentes y tokens AdminCN portados; las direcciones visuales anteriores quedan sustituidas en el sistema privado.",
+        "section": "colors"
+      },
+      {
+        "name": "The Data Rule",
+        "body": "Las gráficas muestran productos, publicación y registros fechados; ninguna cifra de ventas, ingresos o crecimiento se inventa.",
+        "section": "colors"
+      },
+      {
+        "name": "The Boundary Rule",
+        "body": "El tema privado se aplica bajo html[data-admincn], incluidos los portales, y se retira al volver al sitio público.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do reutilizar los componentes UI portados y los tokens semánticos en claro y oscuro.",
+      "Do mantener el nombre de entidad y su identificador en líneas separadas.",
+      "Do conservar foco, carga, errores persistentes, estados vacíos y restricciones por rol.",
+      "Do servir Geist y los recursos visuales desde el proyecto; diferir las gráficas hasta necesitarlas.",
+      "Do mantener las tablas dentro de sus propios contenedores de desplazamiento."
+    ],
+    "donts": [
+      "Don't recuperar Manrope, la acción azul marino o el acceso fotográfico para el sistema privado.",
+      "Don't extender los tokens ni las fuentes privadas al catálogo público.",
+      "Don't convertir la paleta de gráficas en fondos decorativos de toda la interfaz.",
+      "Don't fabricar ventas, ingresos, tendencias, usuarios ni datos del catálogo.",
+      "Don't duplicar la compilación Tailwind ni sustituir las rutas, permisos o contratos funcionales al crear pantallas."
+    ],
+    "productsLayout": "Inventario compacto elegido por el usuario: sin tarjeta exterior ni encabezados repetidos, filas77px, imagen54px, códigos y clasificación agrupados, estado y acciones. Resto del sistema AdminCN conservado."
+  }
+}

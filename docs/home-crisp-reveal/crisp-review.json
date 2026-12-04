@@ -1,0 +1,84 @@
+[
+  {
+    "width": 1440,
+    "during": {
+      "opacity": "1",
+      "transform": "none",
+      "clip": "inset(0px 44.6213% 0px 0px)",
+      "left": 40,
+      "animations": [
+        {
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1200,
+            "easing": "cubic-bezier(0.33, 1, 0.68, 1)",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "keyframes": [
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "clipPath": "inset(0px 100% 0px 0px)",
+              "computedOffset": 0
+            },
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "clipPath": "inset(0px 0% 0px 0px)",
+              "computedOffset": 1
+            }
+          ]
+        }
+      ]
+    },
+    "staticAfterFinish": true,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "during": {
+      "opacity": "1",
+      "transform": "none",
+      "clip": "inset(0px 47.0863% 0px 0px)",
+      "left": 24,
+      "animations": [
+        {
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1200,
+            "easing": "cubic-bezier(0.33, 1, 0.68, 1)",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "keyframes": [
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "clipPath": "inset(0px 100% 0px 0px)",
+              "computedOffset": 0
+            },
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "clipPath": "inset(0px 0% 0px 0px)",
+              "computedOffset": 1
+            }
+          ]
+        }
+      ]
+    },
+    "staticAfterFinish": true,
+    "errors": []
+  }
+]

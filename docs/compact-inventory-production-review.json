@@ -1,0 +1,14 @@
+{
+  "base": "http://173.249.205.5:8081",
+  "checks": [
+    "Access remains available",
+    "Real API responds200",
+    "Compact product inventory rendered against real API",
+    "Production description and technical detail disclosure",
+    "Production mobile390/320 without document overflow",
+    "Public catalogue still loads independently"
+  ],
+  "errors": [],
+  "authenticationStatus": 200,
+  "rowHeight": 77
+}

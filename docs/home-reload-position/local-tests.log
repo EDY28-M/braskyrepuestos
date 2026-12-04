@@ -1,0 +1,11 @@
+
+Running 4 tests using 1 worker
+
+(node:192088) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node-22 --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/e2e/public-scroll-position.spec.js:8:7 › Posición al recargar a 1440px › conserva el scroll de / con productos que cargan después (16.0s)
+  ✓  2 tests/e2e/public-scroll-position.spec.js:8:7 › Posición al recargar a 1440px › conserva el scroll de /#categorias con productos que cargan después (13.9s)
+  ✓  3 tests/e2e/public-scroll-position.spec.js:8:7 › Posición al recargar a 390px › conserva el scroll de / con productos que cargan después (13.9s)
+  ✓  4 tests/e2e/public-scroll-position.spec.js:8:7 › Posición al recargar a 390px › conserva el scroll de /#categorias con productos que cargan después (12.5s)
+
+  4 passed (58.2s)

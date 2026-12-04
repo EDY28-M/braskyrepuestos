@@ -1,0 +1,201 @@
+[
+  {
+    "width": 1440,
+    "overflow": false,
+    "service": {
+      "x": 40,
+      "y": 466.1015625,
+      "width": 440,
+      "height": 22,
+      "right": 480,
+      "bottom": 488.1015625
+    },
+    "cta": {
+      "x": 40,
+      "y": 510.1015625,
+      "width": 143,
+      "height": 46,
+      "right": 183,
+      "bottom": 556.1015625
+    },
+    "image": {
+      "x": 0,
+      "y": 115,
+      "width": 1440,
+      "height": 604.796875,
+      "right": 1440,
+      "bottom": 719.796875
+    },
+    "serviceText": "Atención presencial en Ate, Lima · Envíos a todo el Perú",
+    "phone": "+51 960 268 264",
+    "href": "tel:+51960268264",
+    "flag": "Perú",
+    "errors": []
+  },
+  {
+    "width": 1000,
+    "overflow": false,
+    "service": {
+      "x": 24,
+      "y": 395.7421875,
+      "width": 346,
+      "height": 56,
+      "right": 370,
+      "bottom": 451.7421875
+    },
+    "cta": {
+      "x": 32,
+      "y": 473.7421875,
+      "width": 143,
+      "height": 46,
+      "right": 175,
+      "bottom": 519.7421875
+    },
+    "image": {
+      "x": 0,
+      "y": 108,
+      "width": 1000,
+      "height": 540,
+      "right": 1000,
+      "bottom": 648
+    },
+    "serviceText": "Atención presencial en Ate, Lima · Envíos a todo el Perú",
+    "phone": "+51 960 268 264",
+    "href": "tel:+51960268264",
+    "flag": "Perú",
+    "errors": []
+  },
+  {
+    "width": 768,
+    "overflow": false,
+    "service": {
+      "x": 24,
+      "y": 397.7421875,
+      "width": 260.15625,
+      "height": 56,
+      "right": 284.15625,
+      "bottom": 453.7421875
+    },
+    "cta": {
+      "x": 32,
+      "y": 475.7421875,
+      "width": 143,
+      "height": 46,
+      "right": 175,
+      "bottom": 521.7421875
+    },
+    "image": {
+      "x": 0,
+      "y": 110,
+      "width": 768,
+      "height": 540,
+      "right": 768,
+      "bottom": 650
+    },
+    "serviceText": "Atención presencial en Ate, Lima · Envíos a todo el Perú",
+    "phone": "+51 960 268 264",
+    "href": "tel:+51960268264",
+    "flag": "Perú",
+    "errors": []
+  },
+  {
+    "width": 740,
+    "overflow": false,
+    "service": {
+      "x": 24,
+      "y": 303,
+      "width": 390,
+      "height": 22,
+      "right": 414,
+      "bottom": 325
+    },
+    "cta": {
+      "x": 24,
+      "y": 341,
+      "width": 140,
+      "height": 42,
+      "right": 164,
+      "bottom": 383
+    },
+    "image": {
+      "x": 0,
+      "y": 428,
+      "width": 740,
+      "height": 345,
+      "right": 740,
+      "bottom": 773
+    },
+    "serviceText": "Atención presencial en Ate, Lima · Envíos a todo el Perú",
+    "phone": "+51 960 268 264",
+    "href": "tel:+51960268264",
+    "flag": "Perú",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "overflow": false,
+    "service": {
+      "x": 24,
+      "y": 297,
+      "width": 342,
+      "height": 44,
+      "right": 366,
+      "bottom": 341
+    },
+    "cta": {
+      "x": 24,
+      "y": 357,
+      "width": 140,
+      "height": 42,
+      "right": 164,
+      "bottom": 399
+    },
+    "image": {
+      "x": 0,
+      "y": 428,
+      "width": 390,
+      "height": 345,
+      "right": 390,
+      "bottom": 773
+    },
+    "serviceText": "Atención presencial en Ate, Lima · Envíos a todo el Perú",
+    "phone": "+51 960 268 264",
+    "href": "tel:+51960268264",
+    "flag": "Perú",
+    "contactNavigation": "http://127.0.0.1:5178/#contacto",
+    "errors": []
+  },
+  {
+    "width": 320,
+    "overflow": false,
+    "service": {
+      "x": 24,
+      "y": 304,
+      "width": 272,
+      "height": 44,
+      "right": 296,
+      "bottom": 348
+    },
+    "cta": {
+      "x": 24,
+      "y": 364,
+      "width": 140,
+      "height": 42,
+      "right": 164,
+      "bottom": 406
+    },
+    "image": {
+      "x": 0,
+      "y": 435,
+      "width": 320,
+      "height": 345,
+      "right": 320,
+      "bottom": 780
+    },
+    "serviceText": "Atención presencial en Ate, Lima · Envíos a todo el Perú",
+    "phone": "+51 960 268 264",
+    "href": "tel:+51960268264",
+    "flag": "Perú",
+    "errors": []
+  }
+]

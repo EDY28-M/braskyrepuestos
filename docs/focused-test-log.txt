@@ -1,0 +1,218 @@
+
+> brasky-frontend@1.0.0 test
+> playwright test --grep category CRUD|login errors|revocation
+
+[WebServer] (node:1239014) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] 9:55:22 AM [vite] (client) Pre-transform error: Failed to resolve import "@fontsource-variable/inter/latin.css" from "src/main.jsx". Does the file exist?
+[WebServer]   Plugin: vite:import-analysis
+[WebServer]   File: /root/proyectos/Brasky/frontend/src/main.jsx:3:7
+[WebServer]   2  |  import { StrictMode } from "react";
+[WebServer]   3  |  import { createRoot } from "react-dom/client";
+[WebServer]   4  |  import "@fontsource-variable/inter/latin.css";
+[WebServer]      |          ^
+[WebServer]   5  |  import "./index.css";
+[WebServer]   6  |  import "./styles/brasky.css";
+[WebServer] Browserslist: browsers data (caniuse-lite) is 9 months old. Please run:
+[WebServer]   npx update-browserslist-db@latest
+[WebServer]   Why you should do it regularly: https://github.com/browserslist/update-db#readme
+
+Running 3 tests using 1 worker
+
+(node:1239039) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node-22 --trace-warnings ...` to show where the warning was created)
+[WebServer] 9:55:27 AM [vite] (client) Pre-transform error: Failed to resolve import "@fontsource-variable/inter/latin.css" from "src/main.jsx". Does the file exist?
+[WebServer]   Plugin: vite:import-analysis
+[WebServer]   File: /root/proyectos/Brasky/frontend/src/main.jsx:3:7
+[WebServer]   2  |  import { StrictMode } from "react";
+[WebServer]   3  |  import { createRoot } from "react-dom/client";
+[WebServer]   4  |  import "@fontsource-variable/inter/latin.css";
+[WebServer]      |          ^
+[WebServer]   5  |  import "./index.css";
+[WebServer]   6  |  import "./styles/brasky.css";
+[WebServer] 9:55:27 AM [vite] Internal server error: Failed to resolve import "@fontsource-variable/inter/latin.css" from "src/main.jsx". Does the file exist?
+[WebServer]   Plugin: vite:import-analysis
+[WebServer]   File: /root/proyectos/Brasky/frontend/src/main.jsx:3:7
+[WebServer]   2  |  import { StrictMode } from "react";
+[WebServer]   3  |  import { createRoot } from "react-dom/client";
+[WebServer]   4  |  import "@fontsource-variable/inter/latin.css";
+[WebServer]      |          ^
+[WebServer]   5  |  import "./index.css";
+[WebServer]   6  |  import "./styles/brasky.css";
+[WebServer]       at TransformPluginContext._formatLog (file:///root/proyectos/Brasky/frontend/node_modules/vite/dist/node/chunks/config.js:28999:43)
+[WebServer]       at TransformPluginContext.error (file:///root/proyectos/Brasky/frontend/node_modules/vite/dist/node/chunks/config.js:28996:14)
+[WebServer]       at normalizeUrl (file:///root/proyectos/Brasky/frontend/node_modules/vite/dist/node/chunks/config.js:27119:18)
+[WebServer]       at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+[WebServer]       at async file:///root/proyectos/Brasky/frontend/node_modules/vite/dist/node/chunks/config.js:27177:32
+[WebServer]       at async Promise.all (index 3)
+[WebServer]       at async TransformPluginContext.transform (file:///root/proyectos/Brasky/frontend/node_modules/vite/dist/node/chunks/config.js:27145:4)
+[WebServer]       at async EnvironmentPluginContainer.transform (file:///root/proyectos/Brasky/frontend/node_modules/vite/dist/node/chunks/config.js:28797:14)
+[WebServer]       at async loadAndTransform (file:///root/proyectos/Brasky/frontend/node_modules/vite/dist/node/chunks/config.js:22670:26)
+[WebServer]       at async viteTransformMiddleware (file:///root/proyectos/Brasky/frontend/node_modules/vite/dist/node/chunks/config.js:24542:20)
+  ✘  1 tests/e2e/brasky.spec.js:12:1 › login errors, demo fill, role redirect, reload and logout (45.4s)
+(node:1239216) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node-22 --trace-warnings ...` to show where the warning was created)
+[WebServer] 9:56:15 AM [vite] (client) Pre-transform error: Failed to resolve import "@fontsource-variable/inter/latin.css" from "src/main.jsx". Does the file exist?
+[WebServer]   Plugin: vite:import-analysis
+[WebServer]   File: /root/proyectos/Brasky/frontend/src/main.jsx:3:7
+[WebServer]   2  |  import { StrictMode } from "react";
+[WebServer]   3  |  import { createRoot } from "react-dom/client";
+[WebServer]   4  |  import "@fontsource-variable/inter/latin.css";
+[WebServer]      |          ^
+[WebServer]   5  |  import "./index.css";
+[WebServer]   6  |  import "./styles/brasky.css";
+[WebServer] 9:56:15 AM [vite] Internal server error: Failed to resolve import "@fontsource-variable/inter/latin.css" from "src/main.jsx". Does the file exist?
+[WebServer]   Plugin: vite:import-analysis
+[WebServer]   File: /root/proyectos/Brasky/frontend/src/main.jsx:3:7
+[WebServer]   2  |  import { StrictMode } from "react";
+[WebServer]   3  |  import { createRoot } from "react-dom/client";
+[WebServer]   4  |  import "@fontsource-variable/inter/latin.css";
+[WebServer]      |          ^
+[WebServer]   5  |  import "./index.css";
+[WebServer]   6  |  import "./styles/brasky.css";
+[WebServer]       at TransformPluginContext._formatLog (file:///root/proyectos/Brasky/frontend/node_modules/vite/dist/node/chunks/config.js:28999:43)
+[WebServer]       at TransformPluginContext.error (file:///root/proyectos/Brasky/frontend/node_modules/vite/dist/node/chunks/config.js:28996:14)
+[WebServer]       at normalizeUrl (file:///root/proyectos/Brasky/frontend/node_modules/vite/dist/node/chunks/config.js:27119:18)
+[WebServer]       at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+[WebServer]       at async file:///root/proyectos/Brasky/frontend/node_modules/vite/dist/node/chunks/config.js:27177:32
+[WebServer]       at async Promise.all (index 3)
+[WebServer]       at async TransformPluginContext.transform (file:///root/proyectos/Brasky/frontend/node_modules/vite/dist/node/chunks/config.js:27145:4)
+[WebServer]       at async EnvironmentPluginContainer.transform (file:///root/proyectos/Brasky/frontend/node_modules/vite/dist/node/chunks/config.js:28797:14)
+[WebServer]       at async loadAndTransform (file:///root/proyectos/Brasky/frontend/node_modules/vite/dist/node/chunks/config.js:22670:26)
+[WebServer]       at async viteTransformMiddleware (file:///root/proyectos/Brasky/frontend/node_modules/vite/dist/node/chunks/config.js:24542:20)
+  ✘  2 tests/e2e/brasky.spec.js:38:1 › category CRUD validates and keeps delete confirmation focus (45.3s)
+(node:1239438) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node-22 --trace-warnings ...` to show where the warning was created)
+[WebServer] 9:57:02 AM [vite] (client) Pre-transform error: Failed to resolve import "@fontsource-variable/inter/latin.css" from "src/main.jsx". Does the file exist?
+[WebServer]   Plugin: vite:import-analysis
+[WebServer]   File: /root/proyectos/Brasky/frontend/src/main.jsx:3:7
+[WebServer]   2  |  import { StrictMode } from "react";
+[WebServer]   3  |  import { createRoot } from "react-dom/client";
+[WebServer]   4  |  import "@fontsource-variable/inter/latin.css";
+[WebServer]      |          ^
+[WebServer]   5  |  import "./index.css";
+[WebServer]   6  |  import "./styles/brasky.css";
+[WebServer] 9:57:03 AM [vite] Internal server error: Failed to resolve import "@fontsource-variable/inter/latin.css" from "src/main.jsx". Does the file exist?
+[WebServer]   Plugin: vite:import-analysis
+[WebServer]   File: /root/proyectos/Brasky/frontend/src/main.jsx:3:7
+[WebServer]   2  |  import { StrictMode } from "react";
+[WebServer]   3  |  import { createRoot } from "react-dom/client";
+[WebServer]   4  |  import "@fontsource-variable/inter/latin.css";
+[WebServer]      |          ^
+[WebServer]   5  |  import "./index.css";
+[WebServer]   6  |  import "./styles/brasky.css";
+[WebServer]       at TransformPluginContext._formatLog (file:///root/proyectos/Brasky/frontend/node_modules/vite/dist/node/chunks/config.js:28999:43)
+[WebServer]       at TransformPluginContext.error (file:///root/proyectos/Brasky/frontend/node_modules/vite/dist/node/chunks/config.js:28996:14)
+[WebServer]       at normalizeUrl (file:///root/proyectos/Brasky/frontend/node_modules/vite/dist/node/chunks/config.js:27119:18)
+[WebServer]       at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+[WebServer]       at async file:///root/proyectos/Brasky/frontend/node_modules/vite/dist/node/chunks/config.js:27177:32
+[WebServer]       at async Promise.all (index 3)
+[WebServer]       at async TransformPluginContext.transform (file:///root/proyectos/Brasky/frontend/node_modules/vite/dist/node/chunks/config.js:27145:4)
+[WebServer]       at async EnvironmentPluginContainer.transform (file:///root/proyectos/Brasky/frontend/node_modules/vite/dist/node/chunks/config.js:28797:14)
+[WebServer]       at async loadAndTransform (file:///root/proyectos/Brasky/frontend/node_modules/vite/dist/node/chunks/config.js:22670:26)
+[WebServer]       at async viteTransformMiddleware (file:///root/proyectos/Brasky/frontend/node_modules/vite/dist/node/chunks/config.js:24542:20)
+  ✘  3 tests/e2e/brasky.spec.js:88:1 › server-side session revocation clears auth and protected query state (45.3s)
+
+
+  1) tests/e2e/brasky.spec.js:12:1 › login errors, demo fill, role redirect, reload and logout ─────
+
+    Test timeout of 45000ms exceeded.
+
+    Error: locator.fill: Test timeout of 45000ms exceeded.
+    Call log:
+      - waiting for locator('#usuario')
+
+
+      11 |
+      12 | test('login errors, demo fill, role redirect, reload and logout',async({page})=>{
+    > 13 |  await page.goto('/admin/login');await page.locator('#usuario').fill('incorrecto');await page.locator('#password').fill('incorrecto');await page.getByRole('button',{name:'Iniciar sesión',exact:true}).click();await expect(page.getByRole('alert')).toContainText('no son correctos');
+         |                                                                 ^
+      14 |  await page.getByRole('button',{name:'Administrador',exact:true}).click();await expect(page.locator('#usuario')).toHaveValue(admin.username);await page.getByRole('button',{name:'Iniciar sesión',exact:true}).click();await page.waitForURL('**/admin/productos');
+      15 |  await page.reload();await expect(page.getByRole('heading',{name:'Productos',exact:true})).toBeVisible();await page.getByRole('button',{name:'Abrir perfil de usuario'}).click();await expect(page.getByRole('region',{name:'Información de la sesión'})).toContainText(admin.email);await page.getByRole('region',{name:'Información de la sesión'}).getByRole('button',{name:'Cerrar sesión',exact:true}).click();await page.waitForURL('**/admin/login');
+      16 |  await page.goto('/admin/usuarios');await page.waitForURL('**/admin/login');
+        at /root/proyectos/Brasky/frontend/tests/e2e/brasky.spec.js:13:65
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/brasky-login-errors-demo-f-c7920--redirect-reload-and-logout/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/brasky-login-errors-demo-f-c7920--redirect-reload-and-logout/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/brasky-login-errors-demo-f-c7920--redirect-reload-and-logout/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/brasky-login-errors-demo-f-c7920--redirect-reload-and-logout/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) tests/e2e/brasky.spec.js:38:1 › category CRUD validates and keeps delete confirmation focus ───
+
+    Test timeout of 45000ms exceeded.
+
+    Error: locator.fill: Test timeout of 45000ms exceeded.
+    Call log:
+      - waiting for getByRole('textbox', { name: 'Usuario', exact: true })
+
+
+       6 | const admin=accounts.find(a=>a.role==='Administrador'),seller=accounts.find(a=>a.role==='Vendedor');
+       7 | test.beforeEach(async({page})=>{await page.route('**/*',route=>{const url=new URL(route.request().url());return ['127.0.0.1','localhost'].includes(url.hostname)||url.protocol==='data:'?route.continue():route.abort();});});
+    >  8 | async function login(page,account=admin){await page.goto('/admin/login');await page.getByRole('textbox',{name:'Usuario',exact:true}).fill(account.username);await page.locator('#password').fill(account.password);await page.getByRole('button',{name:'Iniciar sesión',exact:true}).click();await page.waitForURL(account.role==='Vendedor'?'**/vendedor/productos':'**/admin/productos');await expect(page.getByRole('heading',{name:'Productos',exact:true})).toBeVisible();}
+         |                                                                                                                                      ^
+       9 | async function apiToken(request,account=admin){const r=await request.post('/api/auth/login',{data:{username:account.username,password:account.password}});expect(r.ok()).toBeTruthy();return(await r.json()).token;}
+      10 | async function a11y(page){const r=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze();expect(r.violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)}))).toEqual([]);}
+      11 |
+        at login (/root/proyectos/Brasky/frontend/tests/e2e/brasky.spec.js:8:134)
+        at /root/proyectos/Brasky/frontend/tests/e2e/brasky.spec.js:39:2
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/brasky-category-CRUD-valid-d66a8-s-delete-confirmation-focus/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/brasky-category-CRUD-valid-d66a8-s-delete-confirmation-focus/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/brasky-category-CRUD-valid-d66a8-s-delete-confirmation-focus/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/brasky-category-CRUD-valid-d66a8-s-delete-confirmation-focus/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) tests/e2e/brasky.spec.js:88:1 › server-side session revocation clears auth and protected query state 
+
+    Test timeout of 45000ms exceeded.
+
+    Error: locator.fill: Test timeout of 45000ms exceeded.
+    Call log:
+      - waiting for getByRole('textbox', { name: 'Usuario', exact: true })
+
+
+       6 | const admin=accounts.find(a=>a.role==='Administrador'),seller=accounts.find(a=>a.role==='Vendedor');
+       7 | test.beforeEach(async({page})=>{await page.route('**/*',route=>{const url=new URL(route.request().url());return ['127.0.0.1','localhost'].includes(url.hostname)||url.protocol==='data:'?route.continue():route.abort();});});
+    >  8 | async function login(page,account=admin){await page.goto('/admin/login');await page.getByRole('textbox',{name:'Usuario',exact:true}).fill(account.username);await page.locator('#password').fill(account.password);await page.getByRole('button',{name:'Iniciar sesión',exact:true}).click();await page.waitForURL(account.role==='Vendedor'?'**/vendedor/productos':'**/admin/productos');await expect(page.getByRole('heading',{name:'Productos',exact:true})).toBeVisible();}
+         |                                                                                                                                      ^
+       9 | async function apiToken(request,account=admin){const r=await request.post('/api/auth/login',{data:{username:account.username,password:account.password}});expect(r.ok()).toBeTruthy();return(await r.json()).token;}
+      10 | async function a11y(page){const r=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze();expect(r.violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)}))).toEqual([]);}
+      11 |
+        at login (/root/proyectos/Brasky/frontend/tests/e2e/brasky.spec.js:8:134)
+        at /root/proyectos/Brasky/frontend/tests/e2e/brasky.spec.js:89:2
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/brasky-server-side-session-527c3-h-and-protected-query-state/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/brasky-server-side-session-527c3-h-and-protected-query-state/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/brasky-server-side-session-527c3-h-and-protected-query-state/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/brasky-server-side-session-527c3-h-and-protected-query-state/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3 failed
+    tests/e2e/brasky.spec.js:12:1 › login errors, demo fill, role redirect, reload and logout ──────
+    tests/e2e/brasky.spec.js:38:1 › category CRUD validates and keeps delete confirmation focus ────
+    tests/e2e/brasky.spec.js:88:1 › server-side session revocation clears auth and protected query state 

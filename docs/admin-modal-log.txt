@@ -1,0 +1,1 @@
+[{"rapidClear":{"url":"http://127.0.0.1:5179/admin/productos?page=1&filter=borradores","input":"","rows":5}},{"name":"detail","violations":[]},{"name":"import","violations":[]}]

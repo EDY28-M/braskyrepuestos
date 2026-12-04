@@ -1,0 +1,32 @@
+[Unit]
+Description=Brasky API (.NET 10 + MySQL)
+Documentation=file:/root/proyectos/Brasky/backend/README.md
+After=network.target mysql.service
+Wants=mysql.service
+
+[Service]
+Type=simple
+User=brasky
+Group=brasky
+WorkingDirectory=/opt/brasky-api
+ExecStart=/usr/bin/dotnet /opt/brasky-api/Brasky.Api.dll
+EnvironmentFile=/etc/brasky/api.env
+Environment=HOME=/var/lib/brasky
+Restart=always
+RestartSec=3
+SyslogIdentifier=brasky-api
+
+# Endurecimiento del servicio
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/brasky
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+LockPersonality=true
+
+[Install]
+WantedBy=multi-user.target

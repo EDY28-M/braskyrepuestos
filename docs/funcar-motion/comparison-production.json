@@ -1,0 +1,18 @@
+[
+  {
+    "width": 1440,
+    "productReferenceMatch": true,
+    "logoReferenceMatch": true,
+    "productsAnimated": 12,
+    "logosAnimated": 8,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "productReferenceMatch": true,
+    "logoReferenceMatch": true,
+    "productsAnimated": 12,
+    "logosAnimated": 8,
+    "errors": []
+  }
+]

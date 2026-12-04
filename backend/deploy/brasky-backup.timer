@@ -1,0 +1,10 @@
+[Unit]
+Description=Daily BRAKSY backup at 03:15 America/Lima
+
+[Timer]
+OnCalendar=*-*-* 03:15:00 America/Lima
+RandomizedDelaySec=10m
+Persistent=true
+
+[Install]
+WantedBy=timers.target

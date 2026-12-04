@@ -1,0 +1,56 @@
+{
+  "base": "http://173.249.205.5:8081",
+  "errors": [],
+  "checks": [
+    "Administrador: module keyboard navigation",
+    "Administrador: code search and actual filtered product",
+    "Administrador: unpunctuated code through all-results action",
+    "Administrador: full search and no-results state",
+    "Administrador: real profile and Escape focus",
+    "Administrador: display settings apply and survive reload",
+    "Administrador: catalog alerts navigate to pending products",
+    "Administrador: logout",
+    "Vendedor: module keyboard navigation",
+    "Vendedor: code search and actual filtered product",
+    "Vendedor: unpunctuated code through all-results action",
+    "Vendedor: full search and no-results state",
+    "Vendedor: no unauthorized modules",
+    "Vendedor: real profile and Escape focus",
+    "Vendedor: logout"
+  ],
+  "layouts": [
+    {
+      "width": 768,
+      "left": 71,
+      "right": 461
+    },
+    {
+      "width": 390,
+      "left": 16,
+      "right": 374
+    },
+    {
+      "width": 320,
+      "left": 16,
+      "right": 304
+    }
+  ],
+  "accessibility": [
+    {
+      "name": "Search results desktop",
+      "violations": []
+    },
+    {
+      "name": "Profile menu",
+      "violations": []
+    },
+    {
+      "name": "Display settings",
+      "violations": []
+    },
+    {
+      "name": "Search results mobile",
+      "violations": []
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "checks": [
+    "Three variants: uniform sidebar/main/header backgrounds and gap20/24px",
+    "Search, categories, empty state, refresh and product modal work",
+    "Widths1028/768/390/320 fit; mobile menu opens and closes",
+    "Carousel and choice controls work"
+  ],
+  "variants": [
+    {
+      "name": "Continuo",
+      "backgrounds": [
+        "rgb(255, 255, 255)",
+        "rgb(255, 255, 255)",
+        "rgb(255, 255, 255)",
+        "rgb(255, 255, 255)",
+        "rgb(255, 255, 255)"
+      ],
+      "gap": 20,
+      "height": 750
+    },
+    {
+      "name": "Centrado",
+      "backgrounds": [
+        "rgb(255, 255, 255)",
+        "rgb(255, 255, 255)",
+        "rgb(255, 255, 255)",
+        "rgb(255, 255, 255)",
+        "rgb(255, 255, 255)"
+      ],
+      "gap": 24,
+      "height": 750
+    },
+    {
+      "name": "Menú compacto",
+      "backgrounds": [
+        "rgb(255, 255, 255)",
+        "rgb(255, 255, 255)",
+        "rgb(255, 255, 255)",
+        "rgb(255, 255, 255)",
+        "rgb(255, 255, 255)"
+      ],
+      "gap": 20,
+      "height": 750
+    }
+  ],
+  "errors": []
+}

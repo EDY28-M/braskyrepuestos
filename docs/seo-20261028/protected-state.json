@@ -1,0 +1,19 @@
+{
+  "checked_at": "2026-10-28T23:50:22.038838+00:00",
+  "protected_files": 331,
+  "changed": [],
+  "product_rows_unchanged": true,
+  "sitemaps": [
+    {
+      "url": "https://braksyrepuestos.com/sitemap-categories.xml",
+      "urls": 23,
+      "valid_xml": true
+    },
+    {
+      "url": "https://braksyrepuestos.com/sitemap-products.xml",
+      "urls": 14,
+      "valid_xml": true
+    }
+  ],
+  "total_indexable_urls": 37
+}

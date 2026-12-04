@@ -1,0 +1,92 @@
+
+> brasky-frontend@1.0.0 build
+> vite build
+
+vite v7.3.1 building client environment for production...
+transforming...
+Browserslist: browsers data (caniuse-lite) is 9 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+✓ 2129 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                       0.89 kB │ gzip:   0.48 kB
+dist/assets/inter-latin-wght-normal-Dx4kXJAl.woff2   48.26 kB
+dist/assets/Nosotros-BxKBHSRu.css                     5.31 kB │ gzip:   1.44 kB
+dist/assets/AuthFrame-ComGIQNV.css                    6.88 kB │ gzip:   1.99 kB
+dist/assets/inicio-BFR9fzJ6.css                      11.62 kB │ gzip:   2.98 kB
+dist/assets/VendedorLayout-B6m2gSax.css              43.35 kB │ gzip:   9.23 kB
+dist/assets/index-DR0JZITN.css                       68.82 kB │ gzip:  13.06 kB
+dist/assets/contactService-BNW--LTn.js                0.12 kB │ gzip:   0.13 kB
+dist/assets/chevron-down-CGz7glQ0.js                  0.13 kB │ gzip:   0.14 kB
+dist/assets/chevron-right-DybKFRQK.js                 0.13 kB │ gzip:   0.14 kB
+dist/assets/loader-circle-DNONCQ-g.js                 0.15 kB │ gzip:   0.16 kB
+dist/assets/plus-Drg-EgCt.js                          0.15 kB │ gzip:   0.15 kB
+dist/assets/arrow-up-right-D5SIuiil.js                0.17 kB │ gzip:   0.16 kB
+dist/assets/search-CFu8Jiua.js                        0.18 kB │ gzip:   0.17 kB
+dist/assets/upload-BxIcDRox.js                        0.23 kB │ gzip:   0.19 kB
+dist/assets/DashboardRedirect-iD0-bjBM.js             0.30 kB │ gzip:   0.22 kB
+dist/assets/usePublicBrands-B9mIt2lD.js               0.34 kB │ gzip:   0.27 kB
+dist/assets/shield-x-DGGaPOt8.js                      0.36 kB │ gzip:   0.26 kB
+dist/assets/package-e_pMxYTZ.js                       0.37 kB │ gzip:   0.26 kB
+dist/assets/image-off-Ywx6KgA_.js                     0.47 kB │ gzip:   0.30 kB
+dist/assets/imageUtils-CDLecq6M.js                    0.55 kB │ gzip:   0.31 kB
+dist/assets/eye-DuQjSUdI.js                           0.64 kB │ gzip:   0.35 kB
+dist/assets/VendedorAccessDenied-DRePgKEg.js          0.83 kB │ gzip:   0.51 kB
+dist/assets/fichaTecnica-DW-Kxo2J.js                  0.87 kB │ gzip:   0.45 kB
+dist/assets/AccessDenied-Cmc-GH8q.js                  0.94 kB │ gzip:   0.55 kB
+dist/assets/users-C9CC7DGq.js                         0.94 kB │ gzip:   0.51 kB
+dist/assets/ErrorAlert-9C8Zse85.js                    1.01 kB │ gzip:   0.53 kB
+dist/assets/ConfirmModal-BVxBjrxL.js                  1.05 kB │ gzip:   0.57 kB
+dist/assets/NombreMarcaCreate-C74416GW.js             1.51 kB │ gzip:   0.85 kB
+dist/assets/ForgotPassword-TaEPf78O.js                1.55 kB │ gzip:   0.82 kB
+dist/assets/CategoriasCreate-BofG272K.js              1.57 kB │ gzip:   0.89 kB
+dist/assets/AuthFrame-DMNuUtl1.js                     1.61 kB │ gzip:   0.73 kB
+dist/assets/useDocumentMeta-B3gJb23F.js               1.79 kB │ gzip:   0.66 kB
+dist/assets/NombreMarcaEdit-BPAY1zy-.js               1.98 kB │ gzip:   1.08 kB
+dist/assets/CategoriasEdit-CMDTB5r3.js                1.99 kB │ gzip:   1.05 kB
+dist/assets/EntityForm-CbW66Kxt.js                    2.02 kB │ gzip:   0.86 kB
+dist/assets/useUsers-B1A6fxKe.js                      2.21 kB │ gzip:   0.81 kB
+dist/assets/UsuariosEdit-DEK30vMR.js                  2.23 kB │ gzip:   1.12 kB
+dist/assets/ResetPassword-trx3FD8d.js                 2.30 kB │ gzip:   1.12 kB
+dist/assets/mediaUrl-94pkp82T.js                      2.33 kB │ gzip:   0.96 kB
+dist/assets/UsuariosCreate-ZVR9MJRx.js                2.36 kB │ gzip:   1.13 kB
+dist/assets/UsuariosList-DwmB9MyP.js                  2.41 kB │ gzip:   1.22 kB
+dist/assets/productService-DxP9XkzB.js                2.54 kB │ gzip:   0.80 kB
+dist/assets/RecentProductsPanel-_3pXHvpE.js           2.64 kB │ gzip:   1.25 kB
+dist/assets/CategoriasList-CJK3aa_7.js                2.79 kB │ gzip:   1.34 kB
+dist/assets/NombreMarcaList-DYrXqHQc.js               2.81 kB │ gzip:   1.35 kB
+dist/assets/useBrands-BdYCetcS.js                     3.13 kB │ gzip:   0.90 kB
+dist/assets/ProductosCreate-CQYcSta6.js               3.34 kB │ gzip:   1.45 kB
+dist/assets/MobileMenu-DCFgi1vc.js                    3.44 kB │ gzip:   1.14 kB
+dist/assets/Login-ruvuSQkJ.js                         3.50 kB │ gzip:   1.58 kB
+dist/assets/About-CCN6vB8S.js                         3.69 kB │ gzip:   1.33 kB
+dist/assets/ProductosDestacados-BhutI50S.js           4.03 kB │ gzip:   1.80 kB
+dist/assets/PublicLayout-DibVJdjL.js                  4.54 kB │ gzip:   1.08 kB
+dist/assets/ProductosEdit-DCQyaw4v.js                 4.61 kB │ gzip:   1.82 kB
+dist/assets/useCategories-DJdarlry.js                 4.74 kB │ gzip:   1.47 kB
+dist/assets/ProductCard-BRrYPk_Y.js                   4.76 kB │ gzip:   1.98 kB
+dist/assets/Controls-qp55hSiD.js                      4.85 kB │ gzip:   1.89 kB
+dist/assets/Dashboard-qo_Ytq3s.js                     5.36 kB │ gzip:   2.25 kB
+dist/assets/useProducts-Dgv7RiFn.js                   6.27 kB │ gzip:   1.63 kB
+dist/assets/Personalizacion-BV5fnYHy.js               6.51 kB │ gzip:   2.55 kB
+dist/assets/Contact-kXIdzryH.js                       6.71 kB │ gzip:   1.74 kB
+dist/assets/ProductForm-BJpwaDMk.js                   8.34 kB │ gzip:   2.94 kB
+dist/assets/VendedorLayout-T-NXFrlx.js               11.73 kB │ gzip:   4.10 kB
+dist/assets/Home-Crie78dA.js                         12.02 kB │ gzip:   2.87 kB
+dist/assets/ProductDetailModal-BoFTkOF6.js           14.44 kB │ gzip:   4.70 kB
+dist/assets/CategoryLinesShowcase-CUIXHhRP.js        14.87 kB │ gzip:   4.16 kB
+dist/assets/ProductoDetalle-Cs8SPy2M.js              24.18 kB │ gzip:   6.80 kB
+dist/assets/Productos-DN6-plRF.js                    24.32 kB │ gzip:   6.63 kB
+dist/assets/Servicios-NTsDitFq.js                    25.54 kB │ gzip:   5.69 kB
+dist/assets/Inicio-ToVhYjff.js                       27.27 kB │ gzip:   7.97 kB
+dist/assets/dialog-Dl-ixfGa.js                       29.57 kB │ gzip:   9.54 kB
+dist/assets/Nosotros-CeyKZC_R.js                     29.94 kB │ gzip:   7.32 kB
+dist/assets/index-B4QCfQ9f.js                        38.27 kB │ gzip:  13.02 kB
+dist/assets/react-vendor-mstufjBY.js                 39.98 kB │ gzip:  14.31 kB
+dist/assets/Productos-CxK6DQOS.js                    47.00 kB │ gzip:  15.39 kB
+dist/assets/query-vendor-DJl7NIop.js                 47.70 kB │ gzip:  14.71 kB
+dist/assets/tooltip-BbzngIlL.js                      64.53 kB │ gzip:  22.72 kB
+dist/assets/index-HU0BWw0Y.js                       248.91 kB │ gzip:  82.47 kB
+dist/assets/xlsx-vendor-BojT3SgY.js                 424.38 kB │ gzip: 141.60 kB
+✓ built in 19.59s

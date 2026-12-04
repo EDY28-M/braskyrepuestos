@@ -1,0 +1,37 @@
+{
+  "url": "https://braksyrepuestos.com/",
+  "checks": [
+    "Cinco observaciones colocadas en las secciones mostradas en Word; sustituidos los tres bloques informativos antiguos.",
+    "WhatsApp conserva el enlace; etiqueta visible en hover y foco, permanece al pasar sobre ella y Escape la cierra.",
+    "Sin desbordamientos a 1440, 1280, 768, 390 y 320 px. Etiqueta dentro de móvil y compatible con movimiento reducido. Sin infracciones de accesibilidad en los bloques revisados."
+  ],
+  "viewports": [
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "clipped": []
+    },
+    {
+      "width": 1280,
+      "scrollWidth": 1280,
+      "clipped": []
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "clipped": []
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "clipped": []
+    },
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "clipped": []
+    }
+  ],
+  "errors": [],
+  "a11y": []
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "width": 1440,
+    "afterButton": true,
+    "gap": 16,
+    "payments": [
+      {
+        "alt": "Yape",
+        "loaded": true
+      },
+      {
+        "alt": "Plin",
+        "loaded": true
+      },
+      {
+        "alt": "BCP",
+        "loaded": true
+      }
+    ],
+    "bottomPaymentCount": 0,
+    "overflow": false,
+    "height": 469
+  },
+  {
+    "width": 390,
+    "afterButton": true,
+    "gap": 16,
+    "payments": [
+      {
+        "alt": "Yape",
+        "loaded": true
+      },
+      {
+        "alt": "Plin",
+        "loaded": true
+      },
+      {
+        "alt": "BCP",
+        "loaded": true
+      }
+    ],
+    "bottomPaymentCount": 0,
+    "overflow": false,
+    "height": 1101
+  }
+]

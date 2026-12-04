@@ -1,0 +1,78 @@
+[
+  {
+    "width": 1440,
+    "before": {
+      "title": {
+        "top": 85.5,
+        "bottom": 167.5
+      },
+      "lead": {
+        "top": 167.5,
+        "bottom": 219.5
+      },
+      "photo": {
+        "top": 219.5,
+        "bottom": 489.5
+      },
+      "titleToText": 0,
+      "textToImage": 0,
+      "overflow": false
+    },
+    "after": {
+      "title": {
+        "top": 32,
+        "bottom": 114
+      },
+      "lead": {
+        "top": 128,
+        "bottom": 180
+      },
+      "photo": {
+        "top": 200,
+        "bottom": 470
+      },
+      "titleToText": 14,
+      "textToImage": 20,
+      "overflow": false
+    },
+    "errors": []
+  },
+  {
+    "width": 390,
+    "before": {
+      "title": {
+        "top": 40,
+        "bottom": 86
+      },
+      "lead": {
+        "top": 86,
+        "bottom": 146
+      },
+      "photo": {
+        "top": 146,
+        "bottom": 366
+      },
+      "titleToText": 0,
+      "textToImage": 0,
+      "overflow": false
+    },
+    "after": {
+      "title": {
+        "top": 28,
+        "bottom": 74
+      },
+      "lead": {
+        "top": 84,
+        "bottom": 144
+      },
+      "photo": {
+        "top": 164,
+        "bottom": 384
+      },
+      "titleToText": 10,
+      "textToImage": 20,
+      "overflow": false
+    },
+    "errors": []
+  }
+]

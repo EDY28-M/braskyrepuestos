@@ -1,0 +1,16 @@
+
+  VITE v7.3.1  ready in 1619 ms
+
+  ➜  Local:   http://127.0.0.1:5183/
+12:46:18 PM [vite] http proxy error: /api/auth/ping
+Error: connect ECONNREFUSED 127.0.0.1:5083
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1638:16)
+12:46:18 PM [vite] http proxy error: /api/auth/ping
+Error: connect ECONNREFUSED 127.0.0.1:5083
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1638:16)
+12:46:18 PM [vite] http proxy error: /api/auth/ping
+Error: connect ECONNREFUSED 127.0.0.1:5083
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1638:16)
+12:46:19 PM [vite] http proxy error: /api/auth/ping
+Error: connect ECONNREFUSED 127.0.0.1:5083
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1638:16)

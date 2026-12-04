@@ -1,0 +1,1248 @@
+{
+  "_AuthShell-C29MOzOl.css": {
+    "file": "assets/AuthShell-C29MOzOl.css",
+    "src": "_AuthShell-C29MOzOl.css"
+  },
+  "_AuthShell-DeIcWvMu.js": {
+    "file": "assets/AuthShell-DeIcWvMu.js",
+    "name": "AuthShell",
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_shield-check-DAtYOm9F.js",
+      "_react-vendor-CD3f2fkH.js"
+    ],
+    "css": [
+      "assets/AuthShell-C29MOzOl.css",
+      "assets/admincn-BWriL5BU.css"
+    ],
+    "assets": [
+      "assets/geist-sans-latin-400-normal-gapTbOY8.woff2",
+      "assets/geist-sans-latin-400-normal-BOaIZNA2.woff",
+      "assets/geist-sans-latin-500-normal-uokXdC-Q.woff2",
+      "assets/geist-sans-latin-500-normal-CN2lyvyL.woff",
+      "assets/geist-sans-latin-600-normal-DFOURf8L.woff2",
+      "assets/geist-sans-latin-600-normal-CA1yjETN.woff",
+      "assets/geist-sans-latin-700-normal-BmN9tIp5.woff2",
+      "assets/geist-sans-latin-700-normal-CjScfYeH.woff",
+      "assets/geist-mono-latin-400-normal-DTRLJnHl.woff2",
+      "assets/geist-mono-latin-400-normal-B2yvC1Cq.woff",
+      "assets/geist-mono-latin-500-normal-YINYabwD.woff2",
+      "assets/geist-mono-latin-500-normal-D-GG86Jb.woff"
+    ]
+  },
+  "_CategoryLinesShowcase-4gQbq-dA.js": {
+    "file": "assets/CategoryLinesShowcase-4gQbq-dA.js",
+    "name": "CategoryLinesShowcase",
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_dialog-legacy-C7i1ZJIy.js",
+      "index.html",
+      "_react-vendor-CD3f2fkH.js",
+      "_button-DLc8K1f_.js",
+      "_Controls-Bse4mxmS.js",
+      "_adminSearch-Bnhrc9kO.js",
+      "_imageUtils-C3x92M47.js",
+      "_fichaTecnica-DW-Kxo2J.js",
+      "_publicApi-DiIJNNzl.js",
+      "_mediaUrl-BagrYCY5.js"
+    ]
+  },
+  "_Controls-Bse4mxmS.js": {
+    "file": "assets/Controls-Bse4mxmS.js",
+    "name": "Controls",
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_button-DLc8K1f_.js",
+      "_card-BAwCIXxE.js",
+      "_chevron-left-D7lTzhqj.js",
+      "index.html",
+      "_loader-circle-CkE01ppq.js",
+      "_react-vendor-CD3f2fkH.js"
+    ]
+  },
+  "_EntityForm-C7lXWM7d.js": {
+    "file": "assets/EntityForm-C7lXWM7d.js",
+    "name": "EntityForm",
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_Primitives-BGuuvHvm.js",
+      "_Controls-Bse4mxmS.js",
+      "_ErrorAlert-BObq9BlZ.js",
+      "index.html"
+    ]
+  },
+  "_ErrorAlert-BObq9BlZ.js": {
+    "file": "assets/ErrorAlert-BObq9BlZ.js",
+    "name": "ErrorAlert",
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "index.html"
+    ]
+  },
+  "_FeatureIcons-CF9WPmYc.js": {
+    "file": "assets/FeatureIcons-CF9WPmYc.js",
+    "name": "FeatureIcons",
+    "imports": [
+      "_imageUtils-C3x92M47.js",
+      "_query-vendor-DCwph86Q.js",
+      "_publicSeo-wU_oK7Wo.js"
+    ]
+  },
+  "_PageLoader-Bsyaua3N.js": {
+    "file": "assets/PageLoader-Bsyaua3N.js",
+    "name": "PageLoader",
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "index.html"
+    ]
+  },
+  "_Primitives-BGuuvHvm.js": {
+    "file": "assets/Primitives-BGuuvHvm.js",
+    "name": "Primitives",
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_card-BAwCIXxE.js",
+      "_button-DLc8K1f_.js",
+      "_badge-CyOyAJW9.js",
+      "_Controls-Bse4mxmS.js",
+      "index.html",
+      "_useRender-C2Xl6b4m.js",
+      "_user-round-Bdm0tPLa.js",
+      "_shield-check-DAtYOm9F.js",
+      "_react-vendor-CD3f2fkH.js"
+    ]
+  },
+  "_ProductForm-CqmrVw3F.js": {
+    "file": "assets/ProductForm-CqmrVw3F.js",
+    "name": "ProductForm",
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_Primitives-BGuuvHvm.js",
+      "_Controls-Bse4mxmS.js",
+      "_siteSettingsService-C2JGShj7.js",
+      "_upload-CpSXEpvL.js",
+      "_plus-DfUHTdjS.js",
+      "index.html",
+      "_ErrorAlert-BObq9BlZ.js"
+    ]
+  },
+  "_VendedorLayout-Bg3RKMvq.js": {
+    "file": "assets/VendedorLayout-Bg3RKMvq.js",
+    "name": "VendedorLayout",
+    "isDynamicEntry": true,
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_react-vendor-CD3f2fkH.js",
+      "_button-DLc8K1f_.js",
+      "_Controls-Bse4mxmS.js",
+      "_owner-BXSXmD9F.js",
+      "_with-selector-DwcbnuxW.js",
+      "_adminSearch-Bnhrc9kO.js",
+      "index.html",
+      "_check-Dx5BCvLz.js",
+      "_useRender-C2Xl6b4m.js",
+      "_useProducts-CNRjATG9.js",
+      "_card-BAwCIXxE.js",
+      "_catalogSummary-DPNillnC.js"
+    ],
+    "css": [
+      "assets/VendedorLayout-aFB8QSpl.css",
+      "assets/admincn-BWriL5BU.css"
+    ],
+    "assets": [
+      "assets/geist-sans-latin-400-normal-gapTbOY8.woff2",
+      "assets/geist-sans-latin-400-normal-BOaIZNA2.woff",
+      "assets/geist-sans-latin-500-normal-uokXdC-Q.woff2",
+      "assets/geist-sans-latin-500-normal-CN2lyvyL.woff",
+      "assets/geist-sans-latin-600-normal-DFOURf8L.woff2",
+      "assets/geist-sans-latin-600-normal-CA1yjETN.woff",
+      "assets/geist-sans-latin-700-normal-BmN9tIp5.woff2",
+      "assets/geist-sans-latin-700-normal-CjScfYeH.woff",
+      "assets/geist-mono-latin-400-normal-DTRLJnHl.woff2",
+      "assets/geist-mono-latin-400-normal-B2yvC1Cq.woff",
+      "assets/geist-mono-latin-500-normal-YINYabwD.woff2",
+      "assets/geist-mono-latin-500-normal-D-GG86Jb.woff"
+    ]
+  },
+  "_VendedorLayout-aFB8QSpl.css": {
+    "file": "assets/VendedorLayout-aFB8QSpl.css",
+    "src": "_VendedorLayout-aFB8QSpl.css"
+  },
+  "_adminSearch-Bnhrc9kO.js": {
+    "file": "assets/adminSearch-Bnhrc9kO.js",
+    "name": "adminSearch",
+    "imports": [
+      "_button-DLc8K1f_.js",
+      "_query-vendor-DCwph86Q.js",
+      "_react-vendor-CD3f2fkH.js",
+      "index.html",
+      "_fichaTecnica-DW-Kxo2J.js"
+    ]
+  },
+  "_admincn-BWriL5BU.css": {
+    "file": "assets/admincn-BWriL5BU.css",
+    "src": "_admincn-BWriL5BU.css"
+  },
+  "_arrow-up-right-CV13IMKz.js": {
+    "file": "assets/arrow-up-right-CV13IMKz.js",
+    "name": "arrow-up-right",
+    "imports": [
+      "index.html"
+    ]
+  },
+  "_badge-CyOyAJW9.js": {
+    "file": "assets/badge-CyOyAJW9.js",
+    "name": "badge",
+    "imports": [
+      "index.html",
+      "_button-DLc8K1f_.js",
+      "_useRender-C2Xl6b4m.js"
+    ]
+  },
+  "_button-DLc8K1f_.js": {
+    "file": "assets/button-DLc8K1f_.js",
+    "name": "button",
+    "imports": [
+      "_query-vendor-DCwph86Q.js"
+    ]
+  },
+  "_card-BAwCIXxE.js": {
+    "file": "assets/card-BAwCIXxE.js",
+    "name": "card",
+    "imports": [
+      "index.html",
+      "_query-vendor-DCwph86Q.js",
+      "_button-DLc8K1f_.js"
+    ]
+  },
+  "_catalogSummary-DPNillnC.js": {
+    "file": "assets/catalogSummary-DPNillnC.js",
+    "name": "catalogSummary"
+  },
+  "_check-Dx5BCvLz.js": {
+    "file": "assets/check-Dx5BCvLz.js",
+    "name": "check",
+    "imports": [
+      "index.html"
+    ]
+  },
+  "_chevron-left-D7lTzhqj.js": {
+    "file": "assets/chevron-left-D7lTzhqj.js",
+    "name": "chevron-left",
+    "imports": [
+      "index.html"
+    ]
+  },
+  "_dialog-legacy-C7i1ZJIy.js": {
+    "file": "assets/dialog-legacy-C7i1ZJIy.js",
+    "name": "dialog-legacy",
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_react-vendor-CD3f2fkH.js",
+      "_button-DLc8K1f_.js",
+      "index.html"
+    ]
+  },
+  "_eye-BPscYUm3.js": {
+    "file": "assets/eye-BPscYUm3.js",
+    "name": "eye",
+    "imports": [
+      "index.html"
+    ]
+  },
+  "_fichaTecnica-DW-Kxo2J.js": {
+    "file": "assets/fichaTecnica-DW-Kxo2J.js",
+    "name": "fichaTecnica"
+  },
+  "_field-DGLXGrjo.js": {
+    "file": "assets/field-DGLXGrjo.js",
+    "name": "field",
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_AuthShell-DeIcWvMu.js",
+      "_button-DLc8K1f_.js"
+    ]
+  },
+  "_imageUtils-C3x92M47.js": {
+    "file": "assets/imageUtils-C3x92M47.js",
+    "name": "imageUtils"
+  },
+  "_input-BXXrXxCo.js": {
+    "file": "assets/input-BXXrXxCo.js",
+    "name": "input",
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_button-DLc8K1f_.js",
+      "_owner-BXSXmD9F.js"
+    ]
+  },
+  "_loader-circle-CkE01ppq.js": {
+    "file": "assets/loader-circle-CkE01ppq.js",
+    "name": "loader-circle",
+    "imports": [
+      "index.html"
+    ]
+  },
+  "_mediaUrl-BagrYCY5.js": {
+    "file": "assets/mediaUrl-BagrYCY5.js",
+    "name": "mediaUrl"
+  },
+  "_owner-BXSXmD9F.js": {
+    "file": "assets/owner-BXSXmD9F.js",
+    "name": "owner",
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_button-DLc8K1f_.js"
+    ]
+  },
+  "_plus-DfUHTdjS.js": {
+    "file": "assets/plus-DfUHTdjS.js",
+    "name": "plus",
+    "imports": [
+      "index.html"
+    ]
+  },
+  "_productService-CZk865wh.js": {
+    "file": "assets/productService-CZk865wh.js",
+    "name": "productService",
+    "imports": [
+      "index.html"
+    ]
+  },
+  "_publicApi-DiIJNNzl.js": {
+    "file": "assets/publicApi-DiIJNNzl.js",
+    "name": "publicApi",
+    "imports": [
+      "index.html"
+    ]
+  },
+  "_publicSeo-B5Lb-DHg.css": {
+    "file": "assets/publicSeo-B5Lb-DHg.css",
+    "src": "_publicSeo-B5Lb-DHg.css"
+  },
+  "_publicSeo-wU_oK7Wo.js": {
+    "file": "assets/publicSeo-wU_oK7Wo.js",
+    "name": "publicSeo",
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "index.html",
+      "_react-vendor-CD3f2fkH.js",
+      "_publicApi-DiIJNNzl.js",
+      "_mediaUrl-BagrYCY5.js",
+      "_fichaTecnica-DW-Kxo2J.js"
+    ],
+    "css": [
+      "assets/publicSeo-B5Lb-DHg.css"
+    ],
+    "assets": [
+      "assets/exo-vietnamese-wght-normal-BM3YF05o.woff2",
+      "assets/exo-latin-ext-wght-normal-BlrnetpZ.woff2",
+      "assets/exo-latin-wght-normal-egmmEAiR.woff2",
+      "assets/exo-latin-wght-italic-nl_UUfXF.woff2"
+    ]
+  },
+  "_query-vendor-DCwph86Q.js": {
+    "file": "assets/query-vendor-DCwph86Q.js",
+    "name": "query-vendor"
+  },
+  "_react-vendor-CD3f2fkH.js": {
+    "file": "assets/react-vendor-CD3f2fkH.js",
+    "name": "react-vendor",
+    "imports": [
+      "_query-vendor-DCwph86Q.js"
+    ]
+  },
+  "_shield-check-DAtYOm9F.js": {
+    "file": "assets/shield-check-DAtYOm9F.js",
+    "name": "shield-check",
+    "imports": [
+      "index.html"
+    ]
+  },
+  "_shield-x-By9sCEOe.js": {
+    "file": "assets/shield-x-By9sCEOe.js",
+    "name": "shield-x",
+    "imports": [
+      "index.html"
+    ]
+  },
+  "_siteSettingsService-C2JGShj7.js": {
+    "file": "assets/siteSettingsService-C2JGShj7.js",
+    "name": "siteSettingsService",
+    "imports": [
+      "index.html"
+    ]
+  },
+  "_table-D7-HiIom.js": {
+    "file": "assets/table-D7-HiIom.js",
+    "name": "table",
+    "imports": [
+      "index.html",
+      "_query-vendor-DCwph86Q.js",
+      "_button-DLc8K1f_.js"
+    ]
+  },
+  "_upload-CpSXEpvL.js": {
+    "file": "assets/upload-CpSXEpvL.js",
+    "name": "upload",
+    "imports": [
+      "index.html"
+    ]
+  },
+  "_useBrands-B82jYSJv.js": {
+    "file": "assets/useBrands-B82jYSJv.js",
+    "name": "useBrands",
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_productService-CZk865wh.js",
+      "index.html"
+    ]
+  },
+  "_useCategories-qqRahrjB.js": {
+    "file": "assets/useCategories-qqRahrjB.js",
+    "name": "useCategories",
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_productService-CZk865wh.js",
+      "index.html"
+    ]
+  },
+  "_useProducts-CNRjATG9.js": {
+    "file": "assets/useProducts-CNRjATG9.js",
+    "name": "useProducts",
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_productService-CZk865wh.js",
+      "index.html"
+    ]
+  },
+  "_usePublicProducts-C8YwwATT.js": {
+    "file": "assets/usePublicProducts-C8YwwATT.js",
+    "name": "usePublicProducts",
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_FeatureIcons-CF9WPmYc.js",
+      "_mediaUrl-BagrYCY5.js",
+      "index.html",
+      "_publicSeo-wU_oK7Wo.js",
+      "_react-vendor-CD3f2fkH.js",
+      "_publicApi-DiIJNNzl.js"
+    ]
+  },
+  "_useRender-C2Xl6b4m.js": {
+    "file": "assets/useRender-C2Xl6b4m.js",
+    "name": "useRender",
+    "imports": [
+      "index.html",
+      "_button-DLc8K1f_.js"
+    ]
+  },
+  "_useUsers-DVvIhNXv.js": {
+    "file": "assets/useUsers-DVvIhNXv.js",
+    "name": "useUsers",
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "index.html"
+    ]
+  },
+  "_user-round-Bdm0tPLa.js": {
+    "file": "assets/user-round-Bdm0tPLa.js",
+    "name": "user-round",
+    "imports": [
+      "index.html"
+    ]
+  },
+  "_with-selector-DwcbnuxW.js": {
+    "file": "assets/with-selector-DwcbnuxW.js",
+    "name": "with-selector",
+    "imports": [
+      "_query-vendor-DCwph86Q.js"
+    ]
+  },
+  "_xlsx-vendor-BojT3SgY.js": {
+    "file": "assets/xlsx-vendor-BojT3SgY.js",
+    "name": "xlsx-vendor"
+  },
+  "index.html": {
+    "file": "assets/index-CRx2vA31.js",
+    "name": "index",
+    "src": "index.html",
+    "isEntry": true,
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_react-vendor-CD3f2fkH.js"
+    ],
+    "dynamicImports": [
+      "_VendedorLayout-Bg3RKMvq.js",
+      "_VendedorLayout-Bg3RKMvq.js",
+      "src/pages/Public/Inicio/Inicio.jsx",
+      "src/pages/Public/Productos/Productos.jsx",
+      "src/pages/Public/ProductoDetalle/ProductoDetalle.jsx",
+      "src/pages/Public/NotFound.jsx",
+      "src/pages/Admin/Login/Login.jsx",
+      "src/pages/Admin/ForgotPassword/ForgotPassword.jsx",
+      "src/pages/Admin/ResetPassword/ResetPassword.jsx",
+      "src/pages/Admin/AccessDenied/AccessDenied.jsx",
+      "src/pages/Admin/Dashboard/Dashboard.jsx",
+      "src/pages/Admin/Dashboard/DashboardRedirect.jsx",
+      "src/pages/Admin/Personalizacion/Personalizacion.jsx",
+      "src/pages/Vendedor/VendedorAccessDenied.jsx",
+      "src/pages/Admin/Productos/Productos.jsx",
+      "src/pages/Admin/Productos/ProductosCreate.jsx",
+      "src/pages/Admin/Productos/ProductosEdit.jsx",
+      "src/pages/Admin/ProductosDestacados/ProductosDestacados.jsx",
+      "src/pages/Admin/Categorias/CategoriasList.jsx",
+      "src/pages/Admin/Categorias/CategoriasCreate.jsx",
+      "src/pages/Admin/Categorias/CategoriasEdit.jsx",
+      "src/pages/Admin/NombreMarca/NombreMarcaList.jsx",
+      "src/pages/Admin/NombreMarca/NombreMarcaCreate.jsx",
+      "src/pages/Admin/NombreMarca/NombreMarcaEdit.jsx",
+      "src/pages/Admin/Usuarios/UsuariosList.jsx",
+      "src/pages/Admin/Usuarios/UsuariosCreate.jsx",
+      "src/pages/Admin/Usuarios/UsuariosEdit.jsx"
+    ],
+    "css": [
+      "assets/index-D9KqbkIr.css"
+    ],
+    "assets": [
+      "assets/inter-latin-wght-normal-Dx4kXJAl.woff2"
+    ]
+  },
+  "node_modules/@fontsource-variable/exo/files/exo-latin-ext-wght-normal.woff2": {
+    "file": "assets/exo-latin-ext-wght-normal-BlrnetpZ.woff2",
+    "src": "node_modules/@fontsource-variable/exo/files/exo-latin-ext-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/exo/files/exo-latin-wght-italic.woff2": {
+    "file": "assets/exo-latin-wght-italic-nl_UUfXF.woff2",
+    "src": "node_modules/@fontsource-variable/exo/files/exo-latin-wght-italic.woff2"
+  },
+  "node_modules/@fontsource-variable/exo/files/exo-latin-wght-normal.woff2": {
+    "file": "assets/exo-latin-wght-normal-egmmEAiR.woff2",
+    "src": "node_modules/@fontsource-variable/exo/files/exo-latin-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/exo/files/exo-vietnamese-wght-normal.woff2": {
+    "file": "assets/exo-vietnamese-wght-normal-BM3YF05o.woff2",
+    "src": "node_modules/@fontsource-variable/exo/files/exo-vietnamese-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2": {
+    "file": "assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+    "src": "node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2"
+  },
+  "node_modules/@fontsource/geist-mono/files/geist-mono-latin-400-normal.woff": {
+    "file": "assets/geist-mono-latin-400-normal-B2yvC1Cq.woff",
+    "src": "node_modules/@fontsource/geist-mono/files/geist-mono-latin-400-normal.woff"
+  },
+  "node_modules/@fontsource/geist-mono/files/geist-mono-latin-400-normal.woff2": {
+    "file": "assets/geist-mono-latin-400-normal-DTRLJnHl.woff2",
+    "src": "node_modules/@fontsource/geist-mono/files/geist-mono-latin-400-normal.woff2"
+  },
+  "node_modules/@fontsource/geist-mono/files/geist-mono-latin-500-normal.woff": {
+    "file": "assets/geist-mono-latin-500-normal-D-GG86Jb.woff",
+    "src": "node_modules/@fontsource/geist-mono/files/geist-mono-latin-500-normal.woff"
+  },
+  "node_modules/@fontsource/geist-mono/files/geist-mono-latin-500-normal.woff2": {
+    "file": "assets/geist-mono-latin-500-normal-YINYabwD.woff2",
+    "src": "node_modules/@fontsource/geist-mono/files/geist-mono-latin-500-normal.woff2"
+  },
+  "node_modules/@fontsource/geist-sans/files/geist-sans-latin-400-normal.woff": {
+    "file": "assets/geist-sans-latin-400-normal-BOaIZNA2.woff",
+    "src": "node_modules/@fontsource/geist-sans/files/geist-sans-latin-400-normal.woff"
+  },
+  "node_modules/@fontsource/geist-sans/files/geist-sans-latin-400-normal.woff2": {
+    "file": "assets/geist-sans-latin-400-normal-gapTbOY8.woff2",
+    "src": "node_modules/@fontsource/geist-sans/files/geist-sans-latin-400-normal.woff2"
+  },
+  "node_modules/@fontsource/geist-sans/files/geist-sans-latin-500-normal.woff": {
+    "file": "assets/geist-sans-latin-500-normal-CN2lyvyL.woff",
+    "src": "node_modules/@fontsource/geist-sans/files/geist-sans-latin-500-normal.woff"
+  },
+  "node_modules/@fontsource/geist-sans/files/geist-sans-latin-500-normal.woff2": {
+    "file": "assets/geist-sans-latin-500-normal-uokXdC-Q.woff2",
+    "src": "node_modules/@fontsource/geist-sans/files/geist-sans-latin-500-normal.woff2"
+  },
+  "node_modules/@fontsource/geist-sans/files/geist-sans-latin-600-normal.woff": {
+    "file": "assets/geist-sans-latin-600-normal-CA1yjETN.woff",
+    "src": "node_modules/@fontsource/geist-sans/files/geist-sans-latin-600-normal.woff"
+  },
+  "node_modules/@fontsource/geist-sans/files/geist-sans-latin-600-normal.woff2": {
+    "file": "assets/geist-sans-latin-600-normal-DFOURf8L.woff2",
+    "src": "node_modules/@fontsource/geist-sans/files/geist-sans-latin-600-normal.woff2"
+  },
+  "node_modules/@fontsource/geist-sans/files/geist-sans-latin-700-normal.woff": {
+    "file": "assets/geist-sans-latin-700-normal-CjScfYeH.woff",
+    "src": "node_modules/@fontsource/geist-sans/files/geist-sans-latin-700-normal.woff"
+  },
+  "node_modules/@fontsource/geist-sans/files/geist-sans-latin-700-normal.woff2": {
+    "file": "assets/geist-sans-latin-700-normal-BmN9tIp5.woff2",
+    "src": "node_modules/@fontsource/geist-sans/files/geist-sans-latin-700-normal.woff2"
+  },
+  "src/features/CatalogCharts.jsx": {
+    "file": "assets/CatalogCharts-BAwKW1yb.js",
+    "name": "CatalogCharts",
+    "src": "src/features/CatalogCharts.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_button-DLc8K1f_.js",
+      "_card-BAwCIXxE.js",
+      "_react-vendor-CD3f2fkH.js",
+      "_with-selector-DwcbnuxW.js",
+      "index.html",
+      "_useRender-C2Xl6b4m.js",
+      "_arrow-up-right-CV13IMKz.js"
+    ]
+  },
+  "src/pages/Admin/AccessDenied/AccessDenied.jsx": {
+    "file": "assets/AccessDenied-OxslfPp_.js",
+    "name": "AccessDenied",
+    "src": "src/pages/Admin/AccessDenied/AccessDenied.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_Controls-Bse4mxmS.js",
+      "index.html",
+      "_shield-x-By9sCEOe.js",
+      "_react-vendor-CD3f2fkH.js",
+      "_button-DLc8K1f_.js",
+      "_card-BAwCIXxE.js",
+      "_chevron-left-D7lTzhqj.js",
+      "_loader-circle-CkE01ppq.js"
+    ]
+  },
+  "src/pages/Admin/Categorias/CategoriasCreate.jsx": {
+    "file": "assets/CategoriasCreate-B0LIl5lr.js",
+    "name": "CategoriasCreate",
+    "src": "src/pages/Admin/Categorias/CategoriasCreate.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_EntityForm-C7lXWM7d.js",
+      "_useCategories-qqRahrjB.js",
+      "_react-vendor-CD3f2fkH.js",
+      "_Primitives-BGuuvHvm.js",
+      "_card-BAwCIXxE.js",
+      "index.html",
+      "_button-DLc8K1f_.js",
+      "_badge-CyOyAJW9.js",
+      "_useRender-C2Xl6b4m.js",
+      "_Controls-Bse4mxmS.js",
+      "_chevron-left-D7lTzhqj.js",
+      "_loader-circle-CkE01ppq.js",
+      "_user-round-Bdm0tPLa.js",
+      "_shield-check-DAtYOm9F.js",
+      "_ErrorAlert-BObq9BlZ.js",
+      "_productService-CZk865wh.js"
+    ]
+  },
+  "src/pages/Admin/Categorias/CategoriasEdit.jsx": {
+    "file": "assets/CategoriasEdit-D2C6QET2.js",
+    "name": "CategoriasEdit",
+    "src": "src/pages/Admin/Categorias/CategoriasEdit.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_EntityForm-C7lXWM7d.js",
+      "_useCategories-qqRahrjB.js",
+      "index.html",
+      "_react-vendor-CD3f2fkH.js",
+      "_Primitives-BGuuvHvm.js",
+      "_card-BAwCIXxE.js",
+      "_button-DLc8K1f_.js",
+      "_badge-CyOyAJW9.js",
+      "_useRender-C2Xl6b4m.js",
+      "_Controls-Bse4mxmS.js",
+      "_chevron-left-D7lTzhqj.js",
+      "_loader-circle-CkE01ppq.js",
+      "_user-round-Bdm0tPLa.js",
+      "_shield-check-DAtYOm9F.js",
+      "_ErrorAlert-BObq9BlZ.js",
+      "_productService-CZk865wh.js"
+    ]
+  },
+  "src/pages/Admin/Categorias/CategoriasList.jsx": {
+    "file": "assets/CategoriasList-U2esjY74.js",
+    "name": "CategoriasList",
+    "src": "src/pages/Admin/Categorias/CategoriasList.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_Primitives-BGuuvHvm.js",
+      "_Controls-Bse4mxmS.js",
+      "_CategoryLinesShowcase-4gQbq-dA.js",
+      "_ErrorAlert-BObq9BlZ.js",
+      "index.html",
+      "_dialog-legacy-C7i1ZJIy.js",
+      "_PageLoader-Bsyaua3N.js",
+      "_publicApi-DiIJNNzl.js",
+      "_useCategories-qqRahrjB.js",
+      "_plus-DfUHTdjS.js",
+      "_card-BAwCIXxE.js",
+      "_button-DLc8K1f_.js",
+      "_badge-CyOyAJW9.js",
+      "_useRender-C2Xl6b4m.js",
+      "_user-round-Bdm0tPLa.js",
+      "_shield-check-DAtYOm9F.js",
+      "_react-vendor-CD3f2fkH.js",
+      "_chevron-left-D7lTzhqj.js",
+      "_loader-circle-CkE01ppq.js",
+      "_adminSearch-Bnhrc9kO.js",
+      "_fichaTecnica-DW-Kxo2J.js",
+      "_imageUtils-C3x92M47.js",
+      "_mediaUrl-BagrYCY5.js",
+      "_productService-CZk865wh.js"
+    ]
+  },
+  "src/pages/Admin/Dashboard/Dashboard.jsx": {
+    "file": "assets/Dashboard-DeSWwRQ7.js",
+    "name": "Dashboard",
+    "src": "src/pages/Admin/Dashboard/Dashboard.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_useProducts-CNRjATG9.js",
+      "index.html",
+      "_button-DLc8K1f_.js",
+      "_card-BAwCIXxE.js",
+      "_PageLoader-Bsyaua3N.js",
+      "_badge-CyOyAJW9.js",
+      "_catalogSummary-DPNillnC.js",
+      "_useRender-C2Xl6b4m.js",
+      "_arrow-up-right-CV13IMKz.js",
+      "_react-vendor-CD3f2fkH.js",
+      "_mediaUrl-BagrYCY5.js",
+      "_table-D7-HiIom.js",
+      "_plus-DfUHTdjS.js",
+      "_productService-CZk865wh.js"
+    ],
+    "dynamicImports": [
+      "src/features/CatalogCharts.jsx"
+    ]
+  },
+  "src/pages/Admin/Dashboard/DashboardRedirect.jsx": {
+    "file": "assets/DashboardRedirect-CnoSe2vF.js",
+    "name": "DashboardRedirect",
+    "src": "src/pages/Admin/Dashboard/DashboardRedirect.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "index.html",
+      "_react-vendor-CD3f2fkH.js"
+    ]
+  },
+  "src/pages/Admin/ForgotPassword/ForgotPassword.jsx": {
+    "file": "assets/ForgotPassword-D5HUzHGQ.js",
+    "name": "ForgotPassword",
+    "src": "src/pages/Admin/ForgotPassword/ForgotPassword.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_field-DGLXGrjo.js",
+      "_button-DLc8K1f_.js",
+      "_input-BXXrXxCo.js",
+      "index.html",
+      "_loader-circle-CkE01ppq.js",
+      "_chevron-left-D7lTzhqj.js",
+      "_react-vendor-CD3f2fkH.js",
+      "_AuthShell-DeIcWvMu.js",
+      "_shield-check-DAtYOm9F.js",
+      "_owner-BXSXmD9F.js"
+    ],
+    "css": [
+      "assets/admincn-BWriL5BU.css"
+    ],
+    "assets": [
+      "assets/geist-sans-latin-400-normal-gapTbOY8.woff2",
+      "assets/geist-sans-latin-400-normal-BOaIZNA2.woff",
+      "assets/geist-sans-latin-500-normal-uokXdC-Q.woff2",
+      "assets/geist-sans-latin-500-normal-CN2lyvyL.woff",
+      "assets/geist-sans-latin-600-normal-DFOURf8L.woff2",
+      "assets/geist-sans-latin-600-normal-CA1yjETN.woff",
+      "assets/geist-sans-latin-700-normal-BmN9tIp5.woff2",
+      "assets/geist-sans-latin-700-normal-CjScfYeH.woff",
+      "assets/geist-mono-latin-400-normal-DTRLJnHl.woff2",
+      "assets/geist-mono-latin-400-normal-B2yvC1Cq.woff",
+      "assets/geist-mono-latin-500-normal-YINYabwD.woff2",
+      "assets/geist-mono-latin-500-normal-D-GG86Jb.woff"
+    ]
+  },
+  "src/pages/Admin/Login/Login.jsx": {
+    "file": "assets/Login-DTiNQH2Q.js",
+    "name": "Login",
+    "src": "src/pages/Admin/Login/Login.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_AuthShell-DeIcWvMu.js",
+      "index.html",
+      "_useProducts-CNRjATG9.js",
+      "_productService-CZk865wh.js",
+      "_user-round-Bdm0tPLa.js",
+      "_eye-BPscYUm3.js",
+      "_loader-circle-CkE01ppq.js",
+      "_react-vendor-CD3f2fkH.js",
+      "_shield-check-DAtYOm9F.js"
+    ],
+    "css": [
+      "assets/admincn-BWriL5BU.css"
+    ],
+    "assets": [
+      "assets/geist-sans-latin-400-normal-gapTbOY8.woff2",
+      "assets/geist-sans-latin-400-normal-BOaIZNA2.woff",
+      "assets/geist-sans-latin-500-normal-uokXdC-Q.woff2",
+      "assets/geist-sans-latin-500-normal-CN2lyvyL.woff",
+      "assets/geist-sans-latin-600-normal-DFOURf8L.woff2",
+      "assets/geist-sans-latin-600-normal-CA1yjETN.woff",
+      "assets/geist-sans-latin-700-normal-BmN9tIp5.woff2",
+      "assets/geist-sans-latin-700-normal-CjScfYeH.woff",
+      "assets/geist-mono-latin-400-normal-DTRLJnHl.woff2",
+      "assets/geist-mono-latin-400-normal-B2yvC1Cq.woff",
+      "assets/geist-mono-latin-500-normal-YINYabwD.woff2",
+      "assets/geist-mono-latin-500-normal-D-GG86Jb.woff"
+    ]
+  },
+  "src/pages/Admin/NombreMarca/NombreMarcaCreate.jsx": {
+    "file": "assets/NombreMarcaCreate-DO-5SldQ.js",
+    "name": "NombreMarcaCreate",
+    "src": "src/pages/Admin/NombreMarca/NombreMarcaCreate.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_EntityForm-C7lXWM7d.js",
+      "_useBrands-B82jYSJv.js",
+      "_react-vendor-CD3f2fkH.js",
+      "_Primitives-BGuuvHvm.js",
+      "_card-BAwCIXxE.js",
+      "index.html",
+      "_button-DLc8K1f_.js",
+      "_badge-CyOyAJW9.js",
+      "_useRender-C2Xl6b4m.js",
+      "_Controls-Bse4mxmS.js",
+      "_chevron-left-D7lTzhqj.js",
+      "_loader-circle-CkE01ppq.js",
+      "_user-round-Bdm0tPLa.js",
+      "_shield-check-DAtYOm9F.js",
+      "_ErrorAlert-BObq9BlZ.js",
+      "_productService-CZk865wh.js"
+    ]
+  },
+  "src/pages/Admin/NombreMarca/NombreMarcaEdit.jsx": {
+    "file": "assets/NombreMarcaEdit-B87jtDze.js",
+    "name": "NombreMarcaEdit",
+    "src": "src/pages/Admin/NombreMarca/NombreMarcaEdit.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_EntityForm-C7lXWM7d.js",
+      "_useBrands-B82jYSJv.js",
+      "index.html",
+      "_react-vendor-CD3f2fkH.js",
+      "_Primitives-BGuuvHvm.js",
+      "_card-BAwCIXxE.js",
+      "_button-DLc8K1f_.js",
+      "_badge-CyOyAJW9.js",
+      "_useRender-C2Xl6b4m.js",
+      "_Controls-Bse4mxmS.js",
+      "_chevron-left-D7lTzhqj.js",
+      "_loader-circle-CkE01ppq.js",
+      "_user-round-Bdm0tPLa.js",
+      "_shield-check-DAtYOm9F.js",
+      "_ErrorAlert-BObq9BlZ.js",
+      "_productService-CZk865wh.js"
+    ]
+  },
+  "src/pages/Admin/NombreMarca/NombreMarcaList.jsx": {
+    "file": "assets/NombreMarcaList-DcskF5LN.js",
+    "name": "NombreMarcaList",
+    "src": "src/pages/Admin/NombreMarca/NombreMarcaList.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_Primitives-BGuuvHvm.js",
+      "_Controls-Bse4mxmS.js",
+      "_CategoryLinesShowcase-4gQbq-dA.js",
+      "_ErrorAlert-BObq9BlZ.js",
+      "index.html",
+      "_dialog-legacy-C7i1ZJIy.js",
+      "_PageLoader-Bsyaua3N.js",
+      "_publicApi-DiIJNNzl.js",
+      "_useBrands-B82jYSJv.js",
+      "_plus-DfUHTdjS.js",
+      "_card-BAwCIXxE.js",
+      "_button-DLc8K1f_.js",
+      "_badge-CyOyAJW9.js",
+      "_useRender-C2Xl6b4m.js",
+      "_user-round-Bdm0tPLa.js",
+      "_shield-check-DAtYOm9F.js",
+      "_react-vendor-CD3f2fkH.js",
+      "_chevron-left-D7lTzhqj.js",
+      "_loader-circle-CkE01ppq.js",
+      "_adminSearch-Bnhrc9kO.js",
+      "_fichaTecnica-DW-Kxo2J.js",
+      "_imageUtils-C3x92M47.js",
+      "_mediaUrl-BagrYCY5.js",
+      "_productService-CZk865wh.js"
+    ]
+  },
+  "src/pages/Admin/Personalizacion/Personalizacion.jsx": {
+    "file": "assets/Personalizacion-0UWkrZjU.js",
+    "name": "Personalizacion",
+    "src": "src/pages/Admin/Personalizacion/Personalizacion.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_Controls-Bse4mxmS.js",
+      "_ErrorAlert-BObq9BlZ.js",
+      "index.html",
+      "_siteSettingsService-C2JGShj7.js",
+      "_mediaUrl-BagrYCY5.js",
+      "_plus-DfUHTdjS.js",
+      "_loader-circle-CkE01ppq.js",
+      "_upload-CpSXEpvL.js",
+      "_button-DLc8K1f_.js",
+      "_card-BAwCIXxE.js",
+      "_chevron-left-D7lTzhqj.js",
+      "_react-vendor-CD3f2fkH.js"
+    ],
+    "css": [
+      "assets/Personalizacion-BhghyywC.css"
+    ]
+  },
+  "src/pages/Admin/Productos/Productos.jsx": {
+    "file": "assets/Productos-DF5PBCt1.js",
+    "name": "Productos",
+    "src": "src/pages/Admin/Productos/Productos.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_Controls-Bse4mxmS.js",
+      "_xlsx-vendor-BojT3SgY.js",
+      "_productService-CZk865wh.js",
+      "_CategoryLinesShowcase-4gQbq-dA.js",
+      "_ErrorAlert-BObq9BlZ.js",
+      "index.html",
+      "_dialog-legacy-C7i1ZJIy.js",
+      "_button-DLc8K1f_.js",
+      "_input-BXXrXxCo.js",
+      "_table-D7-HiIom.js",
+      "_adminSearch-Bnhrc9kO.js",
+      "_upload-CpSXEpvL.js",
+      "_card-BAwCIXxE.js",
+      "_chevron-left-D7lTzhqj.js",
+      "_loader-circle-CkE01ppq.js",
+      "_PageLoader-Bsyaua3N.js",
+      "_publicApi-DiIJNNzl.js",
+      "_mediaUrl-BagrYCY5.js",
+      "_useProducts-CNRjATG9.js",
+      "_useCategories-qqRahrjB.js",
+      "_useBrands-B82jYSJv.js",
+      "_Primitives-BGuuvHvm.js",
+      "_useRender-C2Xl6b4m.js",
+      "_react-vendor-CD3f2fkH.js",
+      "_fichaTecnica-DW-Kxo2J.js",
+      "_catalogSummary-DPNillnC.js",
+      "_plus-DfUHTdjS.js",
+      "_imageUtils-C3x92M47.js",
+      "_owner-BXSXmD9F.js",
+      "_badge-CyOyAJW9.js",
+      "_user-round-Bdm0tPLa.js",
+      "_shield-check-DAtYOm9F.js"
+    ],
+    "css": [
+      "assets/Productos-COSjZV3X.css"
+    ]
+  },
+  "src/pages/Admin/Productos/ProductosCreate.jsx": {
+    "file": "assets/ProductosCreate-SH2Ib7H-.js",
+    "name": "ProductosCreate",
+    "src": "src/pages/Admin/Productos/ProductosCreate.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_ProductForm-CqmrVw3F.js",
+      "_productService-CZk865wh.js",
+      "index.html",
+      "_useProducts-CNRjATG9.js",
+      "_react-vendor-CD3f2fkH.js",
+      "_Primitives-BGuuvHvm.js",
+      "_card-BAwCIXxE.js",
+      "_button-DLc8K1f_.js",
+      "_badge-CyOyAJW9.js",
+      "_useRender-C2Xl6b4m.js",
+      "_Controls-Bse4mxmS.js",
+      "_chevron-left-D7lTzhqj.js",
+      "_loader-circle-CkE01ppq.js",
+      "_user-round-Bdm0tPLa.js",
+      "_shield-check-DAtYOm9F.js",
+      "_siteSettingsService-C2JGShj7.js",
+      "_upload-CpSXEpvL.js",
+      "_plus-DfUHTdjS.js",
+      "_ErrorAlert-BObq9BlZ.js"
+    ]
+  },
+  "src/pages/Admin/Productos/ProductosEdit.jsx": {
+    "file": "assets/ProductosEdit-CUNyWOmP.js",
+    "name": "ProductosEdit",
+    "src": "src/pages/Admin/Productos/ProductosEdit.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_ProductForm-CqmrVw3F.js",
+      "_productService-CZk865wh.js",
+      "index.html",
+      "_useProducts-CNRjATG9.js",
+      "_react-vendor-CD3f2fkH.js",
+      "_Primitives-BGuuvHvm.js",
+      "_card-BAwCIXxE.js",
+      "_button-DLc8K1f_.js",
+      "_badge-CyOyAJW9.js",
+      "_useRender-C2Xl6b4m.js",
+      "_Controls-Bse4mxmS.js",
+      "_chevron-left-D7lTzhqj.js",
+      "_loader-circle-CkE01ppq.js",
+      "_user-round-Bdm0tPLa.js",
+      "_shield-check-DAtYOm9F.js",
+      "_siteSettingsService-C2JGShj7.js",
+      "_upload-CpSXEpvL.js",
+      "_plus-DfUHTdjS.js",
+      "_ErrorAlert-BObq9BlZ.js"
+    ]
+  },
+  "src/pages/Admin/ProductosDestacados/ProductosDestacados.jsx": {
+    "file": "assets/ProductosDestacados-CtDubUpR.js",
+    "name": "ProductosDestacados",
+    "src": "src/pages/Admin/ProductosDestacados/ProductosDestacados.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_Primitives-BGuuvHvm.js",
+      "_Controls-Bse4mxmS.js",
+      "_productService-CZk865wh.js",
+      "_useProducts-CNRjATG9.js",
+      "_imageUtils-C3x92M47.js",
+      "_mediaUrl-BagrYCY5.js",
+      "_dialog-legacy-C7i1ZJIy.js",
+      "index.html",
+      "_useRender-C2Xl6b4m.js",
+      "_chevron-left-D7lTzhqj.js",
+      "_badge-CyOyAJW9.js",
+      "_arrow-up-right-CV13IMKz.js",
+      "_react-vendor-CD3f2fkH.js",
+      "_fichaTecnica-DW-Kxo2J.js",
+      "_card-BAwCIXxE.js",
+      "_button-DLc8K1f_.js",
+      "_user-round-Bdm0tPLa.js",
+      "_shield-check-DAtYOm9F.js",
+      "_loader-circle-CkE01ppq.js"
+    ],
+    "css": [
+      "assets/ProductosDestacados-DD57EImq.css"
+    ]
+  },
+  "src/pages/Admin/ResetPassword/ResetPassword.jsx": {
+    "file": "assets/ResetPassword-DZqyk2QF.js",
+    "name": "ResetPassword",
+    "src": "src/pages/Admin/ResetPassword/ResetPassword.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_field-DGLXGrjo.js",
+      "_button-DLc8K1f_.js",
+      "_input-BXXrXxCo.js",
+      "index.html",
+      "_eye-BPscYUm3.js",
+      "_loader-circle-CkE01ppq.js",
+      "_chevron-left-D7lTzhqj.js",
+      "_react-vendor-CD3f2fkH.js",
+      "_AuthShell-DeIcWvMu.js",
+      "_shield-check-DAtYOm9F.js",
+      "_owner-BXSXmD9F.js"
+    ],
+    "css": [
+      "assets/admincn-BWriL5BU.css"
+    ],
+    "assets": [
+      "assets/geist-sans-latin-400-normal-gapTbOY8.woff2",
+      "assets/geist-sans-latin-400-normal-BOaIZNA2.woff",
+      "assets/geist-sans-latin-500-normal-uokXdC-Q.woff2",
+      "assets/geist-sans-latin-500-normal-CN2lyvyL.woff",
+      "assets/geist-sans-latin-600-normal-DFOURf8L.woff2",
+      "assets/geist-sans-latin-600-normal-CA1yjETN.woff",
+      "assets/geist-sans-latin-700-normal-BmN9tIp5.woff2",
+      "assets/geist-sans-latin-700-normal-CjScfYeH.woff",
+      "assets/geist-mono-latin-400-normal-DTRLJnHl.woff2",
+      "assets/geist-mono-latin-400-normal-B2yvC1Cq.woff",
+      "assets/geist-mono-latin-500-normal-YINYabwD.woff2",
+      "assets/geist-mono-latin-500-normal-D-GG86Jb.woff"
+    ]
+  },
+  "src/pages/Admin/Usuarios/UsuariosCreate.jsx": {
+    "file": "assets/UsuariosCreate-PYzcNJ2M.js",
+    "name": "UsuariosCreate",
+    "src": "src/pages/Admin/Usuarios/UsuariosCreate.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_EntityForm-C7lXWM7d.js",
+      "_useUsers-DVvIhNXv.js",
+      "_react-vendor-CD3f2fkH.js",
+      "_Primitives-BGuuvHvm.js",
+      "_card-BAwCIXxE.js",
+      "index.html",
+      "_button-DLc8K1f_.js",
+      "_badge-CyOyAJW9.js",
+      "_useRender-C2Xl6b4m.js",
+      "_Controls-Bse4mxmS.js",
+      "_chevron-left-D7lTzhqj.js",
+      "_loader-circle-CkE01ppq.js",
+      "_user-round-Bdm0tPLa.js",
+      "_shield-check-DAtYOm9F.js",
+      "_ErrorAlert-BObq9BlZ.js"
+    ]
+  },
+  "src/pages/Admin/Usuarios/UsuariosEdit.jsx": {
+    "file": "assets/UsuariosEdit-C88ISWYx.js",
+    "name": "UsuariosEdit",
+    "src": "src/pages/Admin/Usuarios/UsuariosEdit.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_EntityForm-C7lXWM7d.js",
+      "_useUsers-DVvIhNXv.js",
+      "index.html",
+      "_react-vendor-CD3f2fkH.js",
+      "_Primitives-BGuuvHvm.js",
+      "_card-BAwCIXxE.js",
+      "_button-DLc8K1f_.js",
+      "_badge-CyOyAJW9.js",
+      "_useRender-C2Xl6b4m.js",
+      "_Controls-Bse4mxmS.js",
+      "_chevron-left-D7lTzhqj.js",
+      "_loader-circle-CkE01ppq.js",
+      "_user-round-Bdm0tPLa.js",
+      "_shield-check-DAtYOm9F.js",
+      "_ErrorAlert-BObq9BlZ.js"
+    ]
+  },
+  "src/pages/Admin/Usuarios/UsuariosList.jsx": {
+    "file": "assets/UsuariosList-Bf_K1B_A.js",
+    "name": "UsuariosList",
+    "src": "src/pages/Admin/Usuarios/UsuariosList.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_Primitives-BGuuvHvm.js",
+      "_Controls-Bse4mxmS.js",
+      "_CategoryLinesShowcase-4gQbq-dA.js",
+      "_ErrorAlert-BObq9BlZ.js",
+      "index.html",
+      "_dialog-legacy-C7i1ZJIy.js",
+      "_adminSearch-Bnhrc9kO.js",
+      "_PageLoader-Bsyaua3N.js",
+      "_publicApi-DiIJNNzl.js",
+      "_useUsers-DVvIhNXv.js",
+      "_plus-DfUHTdjS.js",
+      "_card-BAwCIXxE.js",
+      "_button-DLc8K1f_.js",
+      "_badge-CyOyAJW9.js",
+      "_useRender-C2Xl6b4m.js",
+      "_user-round-Bdm0tPLa.js",
+      "_shield-check-DAtYOm9F.js",
+      "_react-vendor-CD3f2fkH.js",
+      "_chevron-left-D7lTzhqj.js",
+      "_loader-circle-CkE01ppq.js",
+      "_imageUtils-C3x92M47.js",
+      "_fichaTecnica-DW-Kxo2J.js",
+      "_mediaUrl-BagrYCY5.js"
+    ]
+  },
+  "src/pages/Public/Inicio/Inicio.jsx": {
+    "file": "assets/Inicio-C1PcczFq.js",
+    "name": "Inicio",
+    "src": "src/pages/Public/Inicio/Inicio.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_publicSeo-wU_oK7Wo.js",
+      "_mediaUrl-BagrYCY5.js",
+      "_react-vendor-CD3f2fkH.js",
+      "_usePublicProducts-C8YwwATT.js",
+      "index.html",
+      "_check-Dx5BCvLz.js",
+      "_loader-circle-CkE01ppq.js",
+      "_FeatureIcons-CF9WPmYc.js",
+      "_publicApi-DiIJNNzl.js",
+      "_fichaTecnica-DW-Kxo2J.js",
+      "_imageUtils-C3x92M47.js"
+    ],
+    "css": [
+      "assets/Inicio-CVYBf3yv.css"
+    ]
+  },
+  "src/pages/Public/NotFound.jsx": {
+    "file": "assets/NotFound-DmPpupW1.js",
+    "name": "NotFound",
+    "src": "src/pages/Public/NotFound.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_publicSeo-wU_oK7Wo.js",
+      "_react-vendor-CD3f2fkH.js",
+      "index.html",
+      "_publicApi-DiIJNNzl.js",
+      "_mediaUrl-BagrYCY5.js",
+      "_fichaTecnica-DW-Kxo2J.js"
+    ]
+  },
+  "src/pages/Public/ProductoDetalle/ProductoDetalle.jsx": {
+    "file": "assets/ProductoDetalle-BKT1tUSj.js",
+    "name": "ProductoDetalle",
+    "src": "src/pages/Public/ProductoDetalle/ProductoDetalle.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_publicSeo-wU_oK7Wo.js",
+      "_publicApi-DiIJNNzl.js",
+      "_FeatureIcons-CF9WPmYc.js",
+      "_mediaUrl-BagrYCY5.js",
+      "index.html",
+      "_fichaTecnica-DW-Kxo2J.js",
+      "_react-vendor-CD3f2fkH.js",
+      "_imageUtils-C3x92M47.js"
+    ]
+  },
+  "src/pages/Public/Productos/Productos.jsx": {
+    "file": "assets/Productos-DzekVia6.js",
+    "name": "Productos",
+    "src": "src/pages/Public/Productos/Productos.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_publicSeo-wU_oK7Wo.js",
+      "_usePublicProducts-C8YwwATT.js",
+      "_FeatureIcons-CF9WPmYc.js",
+      "index.html",
+      "_react-vendor-CD3f2fkH.js",
+      "_publicApi-DiIJNNzl.js",
+      "_mediaUrl-BagrYCY5.js",
+      "_fichaTecnica-DW-Kxo2J.js",
+      "_imageUtils-C3x92M47.js"
+    ]
+  },
+  "src/pages/Vendedor/VendedorAccessDenied.jsx": {
+    "file": "assets/VendedorAccessDenied-D7hpWxfQ.js",
+    "name": "VendedorAccessDenied",
+    "src": "src/pages/Vendedor/VendedorAccessDenied.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_query-vendor-DCwph86Q.js",
+      "_Controls-Bse4mxmS.js",
+      "index.html",
+      "_shield-x-By9sCEOe.js",
+      "_react-vendor-CD3f2fkH.js",
+      "_button-DLc8K1f_.js",
+      "_card-BAwCIXxE.js",
+      "_chevron-left-D7lTzhqj.js",
+      "_loader-circle-CkE01ppq.js"
+    ]
+  }
+}

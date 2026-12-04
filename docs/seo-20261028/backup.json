@@ -1,0 +1,10 @@
+{
+  "checked_at": "2026-10-28T23:53:36.787313+00:00",
+  "archive": "/var/backups/brasky/daily/brasky-20261028T235255268864Z.tar.gz",
+  "bytes": 31416128,
+  "private_mode": "0o600",
+  "checksum_valid": true,
+  "required_seo_members_present": true,
+  "missing": [],
+  "env_credentials_excluded": true
+}

@@ -1,0 +1,12 @@
+{
+  "isolated": true,
+  "checks": [
+    "Catalog excludes three brake products; all 20 records and prior inactive states remain; category corrections are exact",
+    "Existing authentication and upload role/file validation remain enforced",
+    "Product card and both detail WhatsApp messages carry their own product URL",
+    "Mobile product form uploads local photo, blocks saving during upload, saves and reloads it; existing layout stays within viewport",
+    "A term found only in compatibility now returns its product; seller remains read-only; product CRUD works",
+    "Existing category and brand CRUD and page personalization access work against the real .NET API"
+  ],
+  "errors": []
+}

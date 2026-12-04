@@ -1,0 +1,9 @@
+{
+  "errors": [],
+  "desktop": {
+    "before": 64.125,
+    "after": 16,
+    "raisedBy": 48.125
+  },
+  "mobile": "Padding0 and no overflow"
+}

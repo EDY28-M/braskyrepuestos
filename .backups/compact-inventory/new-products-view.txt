@@ -1,0 +1,92 @@
+  return (
+    <div className="products-inventory" data-publishing={filtroActivo === "publicar"}>
+      <header className="inventory-heading">
+        <div>
+          <h1>Productos</h1>
+          <p>{productos.length.toLocaleString("es-PE")} repuestos en tu catálogo{!can(PERMISSIONS.PRODUCTOS_CREATE) && <span className="inventory-readonly"> · Solo lectura</span>}</p>
+        </div>
+        <div className="inventory-heading-actions">
+          <Action variant="ghost" icon={Download} onClick={handleExport} disabled={!productos.length}>Exportar</Action>
+          {can(PERMISSIONS.PRODUCTOS_CREATE) && <Action to="/admin/productos/crear" icon={Plus}>Nuevo producto</Action>}
+        </div>
+      </header>
+
+      <div className="inventory-tabs" aria-label="Estado de los productos">
+        {[
+          ["todos", "Todos", productos.length],
+          ["publicar", "Publicar", productosPublicadosCount + productosNoPublicadosCount],
+          ["borradores", "Borradores", productos.length - productosPublicadosCount - productosNoPublicadosCount],
+        ].map(([value, label, count]) => (
+          <button key={value} type="button" aria-label={label} aria-pressed={filtroActivo === value} onClick={() => handleSetFilter(value)}>
+            {label}<span aria-hidden="true">{count.toLocaleString("es-PE")}</span>
+          </button>
+        ))}
+      </div>
+
+      <div className="inventory-toolbar" role="search" aria-label="Filtrar productos">
+        <label className="inventory-search">
+          <Search size={16} aria-hidden="true" />
+          <input type="search" aria-label="Buscar productos" placeholder="Buscar nombre, código o marca…" value={searchInput} onChange={handleSearchChange} />
+        </label>
+        <select aria-label="Filtrar productos por categoría" value={categoryFilter} onChange={handleCategoryChange} className="inventory-category">
+          <option value="">Todas las categorías</option>
+          {categoryOptions.map(name => <option key={name} value={name}>{name}</option>)}
+        </select>
+        {can(PERMISSIONS.PRODUCTOS_CREATE) && <Action variant="ghost" icon={Upload} onClick={() => setImportModalOpen(true)}>Importar</Action>}
+        {(searchInput || categoryFilter) && <button type="button" className="inventory-clear" onClick={clearFilters}>Limpiar filtros</button>}
+      </div>
+      {filtroActivo === "publicar" && <p className="inventory-publication-note"><span>{productosPublicadosCount} publicados</span><span>{productosNoPublicadosCount} sin publicar</span><span>Productos con imagen · los cambios se guardan automáticamente</span></p>}
+
+      <DataTable
+        empty={!paginatedProducts.length}
+        emptyMessage="No hay productos que coincidan con tu búsqueda."
+        columns={[
+          "Repuesto y referencias",
+          { label: "Marca / categoría", className: "inventory-class-col" },
+          { label: "Estado", className: "inventory-state-col" },
+          ...(filtroActivo === "publicar" ? [{ label: "Publicar", className: "text-center" }, { label: "Destacar", className: "text-center" }] : []),
+          ...(can(PERMISSIONS.PRODUCTOS_EDIT) || can(PERMISSIONS.PRODUCTOS_DELETE) ? [{ label: "Acciones", className: "text-right inventory-actions-col" }] : []),
+        ]}
+        footer={<Pagination currentPage={currentPage} totalPages={totalPages} total={filteredProducts.length} pageSize={pageSize} setPageSize={value => { setPageSize(value); setCurrentPage(1); }} onPage={setCurrentPage} />}
+      >
+        {paginatedProducts.map(producto => {
+          const state = publicationState(producto);
+          const stateLabel = publicationLabels[state];
+          const expanded = expandedProduct === producto.id;
+          const ficha = expanded ? parseFichaTecnica(producto.fichaTecnica) : [];
+          return <Fragment key={producto.id}>
+            <tr className="inventory-product-row">
+              <td>
+                <div className="inventory-product">
+                  <InventoryImage product={producto} />
+                  <div className="inventory-product-copy">
+                    <button type="button" className="inventory-product-name" aria-expanded={expanded} aria-controls={expanded ? `inventory-details-${producto.id}` : undefined} onClick={() => setExpandedProduct(expanded ? null : producto.id)}>
+                      {producto.producto || "Sin nombre"}<ChevronDown size={12} aria-hidden="true" />
+                    </button>
+                    <span className="inventory-codes">{producto.codigo || "Sin código"}<span aria-hidden="true"> · </span>{producto.codigoComer || "Sin código comercial"}</span>
+                    <span className="inventory-mobile-class">{producto.marcaNombre || "Sin marca"} · {producto.categoryName || "Sin categoría"}</span>
+                    <span className={`inventory-status inventory-mobile-status ${state}`}>{stateLabel}</span>
+                    {searchTerm && matchingFichaRows(producto.fichaTecnica, searchTerm).map((row, i) => <span key={i} className="inventory-match">{row.label}: {row.value}</span>)}
+                  </div>
+                </div>
+              </td>
+              <td className="inventory-class-col"><span className="inventory-brand">{producto.marcaNombre || "Sin marca"}</span><span className="inventory-category-name">{producto.categoryName || "Sin categoría"}</span></td>
+              <td className="inventory-state-col"><span className={`inventory-status ${state}`}>{stateLabel}</span></td>
+              {filtroActivo === "publicar" && <>
+                <td className="text-center"><Toggle label={"Publicar " + producto.producto} checked={!!producto.isActive} disabled={!can(PERMISSIONS.PRODUCTOS_EDIT) || togglingRows.has(producto.id)} onChange={e => handleToggleActive(e, producto.id, producto.isActive)} /></td>
+                <td className="text-center"><Toggle label={"Destacar " + producto.producto} checked={!!producto.isFeatured} disabled={!can(PERMISSIONS.PRODUCTOS_EDIT) || togglingFeaturedRows.has(producto.id)} onChange={e => handleToggleFeatured(e, producto.id, producto.isFeatured)} /></td>
+              </>}
+              {(can(PERMISSIONS.PRODUCTOS_EDIT) || can(PERMISSIONS.PRODUCTOS_DELETE)) && <td className="inventory-actions-col"><RowActions editTo={can(PERMISSIONS.PRODUCTOS_EDIT) ? "/admin/productos/editar/" + producto.id : undefined} editState={{ max: searchParams.toString() }} onPrefetch={() => prefetchProduct(producto.id)} onDelete={can(PERMISSIONS.PRODUCTOS_DELETE) ? () => handleDelete(producto.id, producto.producto) : undefined} /></td>}
+            </tr>
+            {expanded && <tr className="inventory-detail-row"><td colSpan={columnCount}>
+              <div id={`inventory-details-${producto.id}`} className="inventory-details">
+                <div><h2>Descripción</h2><p>{producto.descripcion || "Este producto todavía no tiene descripción."}</p></div>
+                {ficha.length > 0 && <div><h2>Ficha técnica</h2><dl>{ficha.map((row, i) => <div key={i}><dt>{row.label}</dt><dd>{row.value || "—"}</dd></div>)}</dl></div>}
+              </div>
+            </td></tr>}
+          </Fragment>;
+        })}
+      </DataTable>
+
+      {can(PERMISSIONS.PRODUCTOS_DELETE) && <div className="inventory-maintenance"><span>Abre el nombre de un repuesto para consultar su descripción y ficha.</span><Action variant="ghost" icon={Trash2} className="inventory-delete-all" onClick={() => setConfirmDeleteAll(true)}>Eliminar todo</Action></div>}
+      <div className="inventory-recent"><RecentProductsPanel /></div>

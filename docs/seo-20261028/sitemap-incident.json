@@ -1,0 +1,224 @@
+{
+  "checked_at": "2026-10-28T23:57:30.343270+00:00",
+  "search_console_screenshot": {
+    "index": "processed",
+    "products": "Correcto, 14 URL",
+    "categories": "No se ha podido obtener, sin fecha de lectura"
+  },
+  "http_checks": [
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "agent": "Mozilla/5.0",
+      "encoding": "identity",
+      "urls": 0,
+      "seconds": 0.089,
+      "bytes": 277,
+      "etag": "\"ef529557893d928e5bdfddd7c752a49d4348429be6f2080b0d6a811caa2600b6\"",
+      "body_sha256": "ef529557893d928e5bdfddd7c752a49d4348429be6f2080b0d6a811caa2600b6"
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "agent": "Mozilla/5.0",
+      "encoding": "gzip",
+      "urls": 0,
+      "seconds": 0.086,
+      "bytes": 277,
+      "etag": "\"ef529557893d928e5bdfddd7c752a49d4348429be6f2080b0d6a811caa2600b6\"",
+      "body_sha256": "ef529557893d928e5bdfddd7c752a49d4348429be6f2080b0d6a811caa2600b6"
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "agent": "Googlebot",
+      "encoding": "identity",
+      "urls": 0,
+      "seconds": 0.081,
+      "bytes": 277,
+      "etag": "\"ef529557893d928e5bdfddd7c752a49d4348429be6f2080b0d6a811caa2600b6\"",
+      "body_sha256": "ef529557893d928e5bdfddd7c752a49d4348429be6f2080b0d6a811caa2600b6"
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "agent": "Googlebot",
+      "encoding": "gzip",
+      "urls": 0,
+      "seconds": 0.082,
+      "bytes": 277,
+      "etag": "\"ef529557893d928e5bdfddd7c752a49d4348429be6f2080b0d6a811caa2600b6\"",
+      "body_sha256": "ef529557893d928e5bdfddd7c752a49d4348429be6f2080b0d6a811caa2600b6"
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "agent": "Google-InspectionTool",
+      "encoding": "identity",
+      "urls": 0,
+      "seconds": 0.082,
+      "bytes": 277,
+      "etag": "\"ef529557893d928e5bdfddd7c752a49d4348429be6f2080b0d6a811caa2600b6\"",
+      "body_sha256": "ef529557893d928e5bdfddd7c752a49d4348429be6f2080b0d6a811caa2600b6"
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "agent": "Google-InspectionTool",
+      "encoding": "gzip",
+      "urls": 0,
+      "seconds": 0.08,
+      "bytes": 277,
+      "etag": "\"ef529557893d928e5bdfddd7c752a49d4348429be6f2080b0d6a811caa2600b6\"",
+      "body_sha256": "ef529557893d928e5bdfddd7c752a49d4348429be6f2080b0d6a811caa2600b6"
+    },
+    {
+      "path": "/sitemap-categories.xml",
+      "status": 200,
+      "agent": "Mozilla/5.0",
+      "encoding": "identity",
+      "urls": 23,
+      "seconds": 0.03,
+      "bytes": 2826,
+      "etag": "\"f448d6cc0673ce7a6a2243333dce0914bcfd4d4ad9d4dfb557aef19def1afd1b\"",
+      "body_sha256": "f448d6cc0673ce7a6a2243333dce0914bcfd4d4ad9d4dfb557aef19def1afd1b"
+    },
+    {
+      "path": "/sitemap-categories.xml",
+      "status": 200,
+      "agent": "Mozilla/5.0",
+      "encoding": "gzip",
+      "urls": 23,
+      "seconds": 0.026,
+      "bytes": 2826,
+      "etag": "W/\"f448d6cc0673ce7a6a2243333dce0914bcfd4d4ad9d4dfb557aef19def1afd1b\"",
+      "body_sha256": "f448d6cc0673ce7a6a2243333dce0914bcfd4d4ad9d4dfb557aef19def1afd1b"
+    },
+    {
+      "path": "/sitemap-categories.xml",
+      "status": 200,
+      "agent": "Googlebot",
+      "encoding": "identity",
+      "urls": 23,
+      "seconds": 0.034,
+      "bytes": 2826,
+      "etag": "\"f448d6cc0673ce7a6a2243333dce0914bcfd4d4ad9d4dfb557aef19def1afd1b\"",
+      "body_sha256": "f448d6cc0673ce7a6a2243333dce0914bcfd4d4ad9d4dfb557aef19def1afd1b"
+    },
+    {
+      "path": "/sitemap-categories.xml",
+      "status": 200,
+      "agent": "Googlebot",
+      "encoding": "gzip",
+      "urls": 23,
+      "seconds": 0.033,
+      "bytes": 2826,
+      "etag": "W/\"f448d6cc0673ce7a6a2243333dce0914bcfd4d4ad9d4dfb557aef19def1afd1b\"",
+      "body_sha256": "f448d6cc0673ce7a6a2243333dce0914bcfd4d4ad9d4dfb557aef19def1afd1b"
+    },
+    {
+      "path": "/sitemap-categories.xml",
+      "status": 200,
+      "agent": "Google-InspectionTool",
+      "encoding": "identity",
+      "urls": 23,
+      "seconds": 0.03,
+      "bytes": 2826,
+      "etag": "\"f448d6cc0673ce7a6a2243333dce0914bcfd4d4ad9d4dfb557aef19def1afd1b\"",
+      "body_sha256": "f448d6cc0673ce7a6a2243333dce0914bcfd4d4ad9d4dfb557aef19def1afd1b"
+    },
+    {
+      "path": "/sitemap-categories.xml",
+      "status": 200,
+      "agent": "Google-InspectionTool",
+      "encoding": "gzip",
+      "urls": 23,
+      "seconds": 0.034,
+      "bytes": 2826,
+      "etag": "W/\"f448d6cc0673ce7a6a2243333dce0914bcfd4d4ad9d4dfb557aef19def1afd1b\"",
+      "body_sha256": "f448d6cc0673ce7a6a2243333dce0914bcfd4d4ad9d4dfb557aef19def1afd1b"
+    },
+    {
+      "path": "/sitemap-products.xml",
+      "status": 200,
+      "agent": "Mozilla/5.0",
+      "encoding": "identity",
+      "urls": 14,
+      "seconds": 0.022,
+      "bytes": 3839,
+      "etag": "\"ed4a661d10d4f8135aba2613add7eb9abd44bccc4e2bcb93af2358e631525d40\"",
+      "body_sha256": "ed4a661d10d4f8135aba2613add7eb9abd44bccc4e2bcb93af2358e631525d40"
+    },
+    {
+      "path": "/sitemap-products.xml",
+      "status": 200,
+      "agent": "Mozilla/5.0",
+      "encoding": "gzip",
+      "urls": 14,
+      "seconds": 0.023,
+      "bytes": 3839,
+      "etag": "W/\"ed4a661d10d4f8135aba2613add7eb9abd44bccc4e2bcb93af2358e631525d40\"",
+      "body_sha256": "ed4a661d10d4f8135aba2613add7eb9abd44bccc4e2bcb93af2358e631525d40"
+    },
+    {
+      "path": "/sitemap-products.xml",
+      "status": 200,
+      "agent": "Googlebot",
+      "encoding": "identity",
+      "urls": 14,
+      "seconds": 0.024,
+      "bytes": 3839,
+      "etag": "\"ed4a661d10d4f8135aba2613add7eb9abd44bccc4e2bcb93af2358e631525d40\"",
+      "body_sha256": "ed4a661d10d4f8135aba2613add7eb9abd44bccc4e2bcb93af2358e631525d40"
+    },
+    {
+      "path": "/sitemap-products.xml",
+      "status": 200,
+      "agent": "Googlebot",
+      "encoding": "gzip",
+      "urls": 14,
+      "seconds": 0.027,
+      "bytes": 3839,
+      "etag": "W/\"ed4a661d10d4f8135aba2613add7eb9abd44bccc4e2bcb93af2358e631525d40\"",
+      "body_sha256": "ed4a661d10d4f8135aba2613add7eb9abd44bccc4e2bcb93af2358e631525d40"
+    },
+    {
+      "path": "/sitemap-products.xml",
+      "status": 200,
+      "agent": "Google-InspectionTool",
+      "encoding": "identity",
+      "urls": 14,
+      "seconds": 0.027,
+      "bytes": 3839,
+      "etag": "\"ed4a661d10d4f8135aba2613add7eb9abd44bccc4e2bcb93af2358e631525d40\"",
+      "body_sha256": "ed4a661d10d4f8135aba2613add7eb9abd44bccc4e2bcb93af2358e631525d40"
+    },
+    {
+      "path": "/sitemap-products.xml",
+      "status": 200,
+      "agent": "Google-InspectionTool",
+      "encoding": "gzip",
+      "urls": 14,
+      "seconds": 0.023,
+      "bytes": 3839,
+      "etag": "W/\"ed4a661d10d4f8135aba2613add7eb9abd44bccc4e2bcb93af2358e631525d40\"",
+      "body_sha256": "ed4a661d10d4f8135aba2613add7eb9abd44bccc4e2bcb93af2358e631525d40"
+    }
+  ],
+  "protected_files": 331,
+  "changed_protected_files": [],
+  "product_rows_unchanged": true,
+  "root_cause": "Not reproduced; original nginx log_format omitted request and status, so past request cannot be diagnosed. Dedicated BRAKSY sitemap access log enabled for Google retry.",
+  "resolution": {
+    "search_console_status_confirmed_by_user": "Correcto",
+    "googlebot_verified_request": {
+      "local_time": "2026-10-28T19:00:09-05:00",
+      "path": "/sitemap-categories.xml",
+      "http_status": 200,
+      "seconds": 0.021,
+      "reverse_and_forward_dns_verified": true
+    },
+    "xml_or_catalog_changes_required": false,
+    "original_failure_cause": "Not confirmed; recovered on direct resubmission."
+  }
+}

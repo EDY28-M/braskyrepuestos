@@ -1,0 +1,35 @@
+[
+  {
+    "width": 1440,
+    "wholeCardEntrance": {
+      "opacity": 0.673777,
+      "transform": "matrix(1, 0, 0, 1, 0, 6.44276)",
+      "imageTransform": "none"
+    },
+    "categoryVisible": true,
+    "carouselWorks": true,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "wholeCardEntrance": {
+      "opacity": 0.737565,
+      "transform": "matrix(1, 0, 0, 1, 0, 5.40359)",
+      "imageTransform": "none"
+    },
+    "categoryVisible": true,
+    "carouselWorks": true,
+    "errors": []
+  },
+  {
+    "svgLogosLoaded": 8,
+    "brandEntrance": {
+      "opacity": 0.485234,
+      "transform": "matrix(1, 0, 0, 1, 0, 3.22011)"
+    },
+    "finalOpacity": 0.72
+  },
+  {
+    "reducedMotionRespected": true
+  }
+]

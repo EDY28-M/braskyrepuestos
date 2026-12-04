@@ -1,0 +1,40 @@
+[
+  {
+    "width": 1440,
+    "count": 12,
+    "advances": 8,
+    "retreats": 8,
+    "lastReachable": true,
+    "returnedToStart": true,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "count": 20,
+    "advances": 16,
+    "retreats": 16,
+    "lastReachable": true,
+    "returnedToStart": true,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "count": 12,
+    "advances": 11,
+    "retreats": 10,
+    "lastReachable": true,
+    "returnedToStart": true,
+    "interaction": "horizontal scrolling (navigation hidden on mobile)",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "count": 20,
+    "advances": 19,
+    "retreats": 18,
+    "lastReachable": true,
+    "returnedToStart": true,
+    "interaction": "horizontal scrolling (navigation hidden on mobile)",
+    "errors": []
+  }
+]

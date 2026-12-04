@@ -1,0 +1,10 @@
+
+> brasky-frontend@1.0.0 build:seo
+> vite build --config vite.seo.config.js
+
+vite v7.3.1 building ssr environment for production...
+transforming...
+✓ 2093 modules transformed.
+rendering chunks...
+server-dist/render.mjs  2,469.76 kB
+✓ built in 7.35s

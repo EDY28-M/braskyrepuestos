@@ -1,0 +1,30 @@
+[Unit]
+Description=BRAKSY public server rendering and dynamic sitemaps
+After=network.target brasky-api.service
+Wants=brasky-api.service
+
+[Service]
+Type=simple
+User=brasky
+Group=brasky
+WorkingDirectory=/opt/brasky-seo
+ExecStart=/usr/bin/node /opt/brasky-seo/server.mjs
+Environment=NODE_ENV=production
+Environment=SEO_PORT=8789
+Environment=SEO_DIST_DIR=/var/www/brasky-frontend
+Environment=SEO_RENDER_MODULE=/opt/brasky-seo/render.mjs
+Environment=BRASKY_SITE_URL=https://braksyrepuestos.com
+Environment=BRASKY_API_URL=http://127.0.0.1:5080/api
+EnvironmentFile=-/etc/brasky/seo-public.env
+Restart=always
+RestartSec=3
+MemoryMax=256M
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectControlGroups=true
+
+[Install]
+WantedBy=multi-user.target

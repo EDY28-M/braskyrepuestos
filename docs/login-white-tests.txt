@@ -1,0 +1,19 @@
+
+> brasky-frontend@1.0.0 test
+> playwright test --grep login errors|recovery and reset|admin hostname
+
+[WebServer] (node:1245808) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 3 tests using 1 worker
+
+[WebServer] Browserslist: browsers data (caniuse-lite) is 9 months old. Please run:
+[WebServer]   npx update-browserslist-db@latest
+[WebServer]   Why you should do it regularly: https://github.com/browserslist/update-db#readme
+(node:1245845) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node-22 --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/e2e/brasky.spec.js:12:1 › login errors, demo fill, role redirect, reload and logout (15.2s)
+  ✓  2 tests/e2e/brasky.spec.js:72:1 › recovery and reset run against local mail without sending email (7.0s)
+  ✓  3 tests/e2e/brasky.spec.js:101:1 › admin hostname retains root and login aliases (4.7s)
+
+  3 passed (34.1s)

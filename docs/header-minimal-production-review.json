@@ -1,0 +1,44 @@
+{
+  "base": "http://173.249.205.5:8081",
+  "errors": [],
+  "roles": [
+    {
+      "role": "Administrador",
+      "profile": true,
+      "logout": true
+    },
+    {
+      "role": "Vendedor",
+      "profile": true,
+      "logout": true
+    }
+  ],
+  "layouts": [
+    {
+      "width": 1440,
+      "height": 55,
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "height": 55,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "height": 55,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 51,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "height": 51,
+      "overflow": false
+    }
+  ],
+  "violations": []
+}

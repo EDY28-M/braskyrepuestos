@@ -1,0 +1,140 @@
+[
+  {
+    "name": "company-shipping",
+    "url": "http://173.249.205.5:8081",
+    "width": 1440,
+    "company": {
+      "centerError": 0,
+      "textAlign": "center",
+      "gap": 16
+    },
+    "shipping": {
+      "src": "/images/editorial/envios-peru.webp",
+      "loaded": true,
+      "benefits": 3
+    },
+    "errors": []
+  },
+  {
+    "name": "home",
+    "url": "http://173.249.205.5:8081",
+    "width": 1440,
+    "state": {
+      "border": "rgb(215, 25, 32)",
+      "button": "rgb(215, 25, 32)",
+      "buttonOpacity": "1",
+      "buttonDisplay": "flex"
+    },
+    "focusBorder": "rgb(215, 25, 32)",
+    "layoutShift": 0,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "catalog",
+    "url": "http://173.249.205.5:8081",
+    "width": 1440,
+    "state": {
+      "border": "rgb(215, 25, 32)",
+      "button": "rgb(215, 25, 32)",
+      "buttonOpacity": "1",
+      "buttonDisplay": "flex"
+    },
+    "focusBorder": "rgb(215, 25, 32)",
+    "layoutShift": 0,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "company-shipping",
+    "url": "http://173.249.205.5:8081",
+    "width": 1000,
+    "company": {
+      "centerError": 0,
+      "textAlign": "center",
+      "gap": 16
+    },
+    "shipping": {
+      "src": "/images/editorial/envios-peru.webp",
+      "loaded": true,
+      "benefits": 3
+    },
+    "errors": []
+  },
+  {
+    "name": "home",
+    "url": "http://173.249.205.5:8081",
+    "width": 1000,
+    "state": {
+      "border": "rgb(215, 25, 32)",
+      "button": "rgb(215, 25, 32)",
+      "buttonOpacity": "1",
+      "buttonDisplay": "flex"
+    },
+    "focusBorder": "rgb(215, 25, 32)",
+    "layoutShift": 0,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "catalog",
+    "url": "http://173.249.205.5:8081",
+    "width": 1000,
+    "state": {
+      "border": "rgb(215, 25, 32)",
+      "button": "rgb(215, 25, 32)",
+      "buttonOpacity": "1",
+      "buttonDisplay": "flex"
+    },
+    "focusBorder": "rgb(215, 25, 32)",
+    "layoutShift": 0,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "company-shipping",
+    "url": "http://173.249.205.5:8081",
+    "width": 390,
+    "company": {
+      "centerError": 0,
+      "textAlign": "center",
+      "gap": 12
+    },
+    "shipping": {
+      "src": "/images/editorial/envios-peru.webp",
+      "loaded": true,
+      "benefits": 3
+    },
+    "errors": []
+  },
+  {
+    "name": "home",
+    "url": "http://173.249.205.5:8081",
+    "width": 390,
+    "state": {
+      "border": "rgb(215, 25, 32)",
+      "button": "rgb(215, 25, 32)",
+      "buttonOpacity": "1",
+      "buttonDisplay": "flex"
+    },
+    "focusBorder": "rgb(215, 25, 32)",
+    "layoutShift": 0,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "catalog",
+    "url": "http://173.249.205.5:8081",
+    "width": 390,
+    "state": {
+      "border": "rgb(215, 25, 32)",
+      "button": "rgb(215, 25, 32)",
+      "buttonOpacity": "1",
+      "buttonDisplay": "flex"
+    },
+    "focusBorder": "rgb(215, 25, 32)",
+    "layoutShift": 0,
+    "overflow": false,
+    "errors": []
+  }
+]

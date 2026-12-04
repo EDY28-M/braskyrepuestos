@@ -1,0 +1,12 @@
+{
+  "base": "http://127.0.0.1:5182",
+  "checks": [
+    "API enforces admin permissions, file signatures, internal links, image sources and stale-write conflicts",
+    "Editor uploads, adds, edits, reorders and deletes banners/gallery; shipping and logo update in another already-open public tab",
+    "Unique immutable image URL, ETag304 and cached public settings survive reload with metadata API unavailable",
+    "Desktop/mobile320/390 layout, dark theme and WCAG checks",
+    "Empty collections safely hide imagery, preserve shipping text and restore original logo"
+  ],
+  "errors": [],
+  "restored": true
+}

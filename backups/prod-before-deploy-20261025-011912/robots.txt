@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /vendedor/
+Disallow: /login
+Sitemap: http://173.249.205.5:8081/sitemap.xml

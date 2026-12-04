@@ -1,0 +1,42 @@
+{
+  "during": {
+    "opacity": 0.56866,
+    "transform": "matrix(1, 0, 0, 1, 0, 2.25739)",
+    "imageTransform": "none"
+  },
+  "after": 0.72,
+  "assets": [
+    {
+      "src": "/brands/hyundai.svg",
+      "loaded": true
+    },
+    {
+      "src": "/brands/toyota.svg",
+      "loaded": true
+    },
+    {
+      "src": "/brands/isuzu.svg",
+      "loaded": true
+    },
+    {
+      "src": "/brands/jac.svg",
+      "loaded": true
+    },
+    {
+      "src": "/brands/foton.svg",
+      "loaded": true
+    },
+    {
+      "src": "/brands/jmc.svg",
+      "loaded": true
+    },
+    {
+      "src": "/brands/hino.svg",
+      "loaded": true
+    },
+    {
+      "src": "/brands/nissan.svg",
+      "loaded": true
+    }
+  ]
+}

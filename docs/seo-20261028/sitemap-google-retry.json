@@ -1,0 +1,18 @@
+{
+  "external_requests": [
+    {
+      "at": "2026-10-28T19:00:09-05:00",
+      "remote": "66.249.73.97",
+      "host": "braksyrepuestos.com",
+      "method": "GET",
+      "path": "/sitemap-categories.xml",
+      "status": 200,
+      "bytes": 431,
+      "seconds": 0.021,
+      "upstream_status": "200",
+      "upstream_seconds": "0.021",
+      "agent": "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)",
+      "google_reverse_and_forward_dns_verified": true
+    }
+  ]
+}

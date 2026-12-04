@@ -1,0 +1,24 @@
+[
+  {
+    "width": 1440,
+    "during": {
+      "duration": "1.2s, 1.4s",
+      "opacity": 0.717639,
+      "transform": "matrix(1, 0, 0, 1, 0, 5.54379)",
+      "imageTransform": "none"
+    },
+    "finished": true,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "during": {
+      "duration": "1.2s, 1.4s",
+      "opacity": 0.717626,
+      "transform": "matrix(1, 0, 0, 1, 0, 5.54399)",
+      "imageTransform": "none"
+    },
+    "finished": true,
+    "errors": []
+  }
+]

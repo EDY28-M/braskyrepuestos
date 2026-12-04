@@ -1,0 +1,9 @@
+{
+  "backup": "/var/backups/brasky/daily/brasky-20261028T225138740643Z.tar.gz",
+  "sha256_verified": true,
+  "counts": {
+    "products": 20,
+    "categories": 8,
+    "brands": 6
+  }
+}

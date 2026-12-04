@@ -1,0 +1,6 @@
+{
+  "frontend/src/lib/publicAnalytics.js": true,
+  "frontend/src/hooks/useDocumentMeta.js": true,
+  "frontend/src/pages/Public/ProductoDetalle/ProductoDetalle.jsx": true,
+  "backend/src/Brasky.Api/Services/EmailDeliveryService.cs": true
+}

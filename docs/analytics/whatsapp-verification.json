@@ -1,0 +1,128 @@
+{
+  "event": "whatsapp_click",
+  "measurementId": "G-2QRYTL6EXY",
+  "checks": [
+    {
+      "selector": ".pf-header a[href^=\"https://wa.me/\"]",
+      "location": "header",
+      "keyboard": false
+    },
+    {
+      "selector": ".pf-wa",
+      "location": "floating_button",
+      "keyboard": false
+    },
+    {
+      "selector": ".pf-footer__cta",
+      "location": "footer",
+      "keyboard": true
+    },
+    {
+      "selector": ".pf-shipping a[href^=\"https://wa.me/\"]",
+      "location": "shipping",
+      "keyboard": false
+    },
+    {
+      "selector": ".pf-contact a[href^=\"https://wa.me/\"]",
+      "location": "contact",
+      "keyboard": false
+    },
+    {
+      "selector": ".pf-product__quote",
+      "location": "product_card",
+      "keyboard": false
+    },
+    {
+      "selector": ".pf-filters a[href^=\"https://wa.me/\"]",
+      "location": "catalog_filters",
+      "keyboard": false
+    },
+    {
+      "selector": ".pf-detail__purchase a[href^=\"https://wa.me/\"]",
+      "location": "product_detail",
+      "keyboard": false
+    },
+    {
+      "selector": ".pf-drawer a[href^=\"https://wa.me/\"]",
+      "location": "mobile_menu",
+      "keyboard": false
+    }
+  ],
+  "accepted": [
+    {
+      "event": "whatsapp_click",
+      "button_location": "header",
+      "button_text": "Cotizar por WhatsApp",
+      "link_domain": "wa.me",
+      "page_location": "https://braksyrepuestos.com/",
+      "status": 204
+    },
+    {
+      "event": "whatsapp_click",
+      "button_location": "floating_button",
+      "button_text": "Cotizar por WhatsApp",
+      "link_domain": "wa.me",
+      "page_location": "https://braksyrepuestos.com/",
+      "status": 204
+    },
+    {
+      "event": "whatsapp_click",
+      "button_location": "footer",
+      "button_text": "Cotizar por WhatsApp",
+      "link_domain": "wa.me",
+      "page_location": "https://braksyrepuestos.com/",
+      "status": 204
+    },
+    {
+      "event": "whatsapp_click",
+      "button_location": "shipping",
+      "button_text": "Cotizar mi envío",
+      "link_domain": "wa.me",
+      "page_location": "https://braksyrepuestos.com/",
+      "status": 204
+    },
+    {
+      "event": "whatsapp_click",
+      "button_location": "contact",
+      "button_text": "Coordinar visita",
+      "link_domain": "wa.me",
+      "page_location": "https://braksyrepuestos.com/",
+      "status": 204
+    },
+    {
+      "event": "whatsapp_click",
+      "button_location": "product_card",
+      "button_text": "Cotizar Filtro de aceite por WhatsApp",
+      "link_domain": "wa.me",
+      "page_location": "https://braksyrepuestos.com/",
+      "status": 204
+    },
+    {
+      "event": "whatsapp_click",
+      "button_location": "catalog_filters",
+      "button_text": "Consultar por WhatsApp",
+      "link_domain": "wa.me",
+      "page_location": "https://braksyrepuestos.com/repuestos",
+      "status": 204
+    },
+    {
+      "event": "whatsapp_click",
+      "button_location": "product_detail",
+      "button_text": "Cotizar por WhatsApp",
+      "link_domain": "wa.me",
+      "page_location": "https://braksyrepuestos.com/repuestos/sistema-electrico/toyota/sensor-de-oxigeno-21",
+      "status": 204
+    },
+    {
+      "event": "whatsapp_click",
+      "button_location": "mobile_menu",
+      "button_text": "Cotizar por WhatsApp",
+      "link_domain": "wa.me",
+      "page_location": "https://braksyrepuestos.com/repuestos/sistema-electrico/toyota/sensor-de-oxigeno-21",
+      "status": 204
+    }
+  ],
+  "negativeChecks": true,
+  "privateExcluded": true,
+  "errors": []
+}

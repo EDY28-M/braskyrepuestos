@@ -1,0 +1,9 @@
+{
+  "readonly": true,
+  "checks": [
+    "Production list and global admin search both find technical specifications",
+    "Production mapping, Destacado, merge/sync preview and 320/390/1440 footer work; closing resets the wizard; no import submitted"
+  ],
+  "errors": [],
+  "importRequests": 0
+}

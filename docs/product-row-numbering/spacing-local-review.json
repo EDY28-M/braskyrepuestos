@@ -1,0 +1,23 @@
+{
+  "checks": [
+    {
+      "role": "Administrador",
+      "gap": 18,
+      "mobile": {
+        "table": 278,
+        "container": 278,
+        "gap": 18
+      }
+    },
+    {
+      "role": "Vendedor",
+      "gap": 18,
+      "mobile": {
+        "table": 278,
+        "container": 278,
+        "gap": 18
+      }
+    }
+  ],
+  "errors": []
+}

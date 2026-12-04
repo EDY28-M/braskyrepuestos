@@ -1,0 +1,4 @@
+import {chromium} from 'playwright';
+const b=await chromium.launch();const c=await b.newContext({viewport:{width:390,height:844},hasTouch:true,isMobile:true,reducedMotion:'reduce'});const p=await c.newPage();await p.goto('http://127.0.0.1:5178/repuestos',{waitUntil:'networkidle'});
+console.log(await p.locator('.pf-product__quote').first().evaluate(e=>{const s=getComputedStyle(e);const r=e.getBoundingClientRect();return {display:s.display,visibility:s.visibility,opacity:s.opacity,color:s.color,background:s.background,rect:r.toJSON(),parent:e.parentElement.getBoundingClientRect().toJSON(),html:e.outerHTML,hover:matchMedia('(hover: hover) and (pointer: fine)').matches}}));
+await p.locator('.pf-product').first().scrollIntoViewIfNeeded();await p.screenshot({path:'/root/proyectos/Brasky/docs/public-refresh/mobile-quote.png'});await b.close();

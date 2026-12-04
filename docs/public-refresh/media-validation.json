@@ -1,0 +1,221 @@
+{
+  "all": [
+    {
+      "code": "BK-00001",
+      "name": "Filtro de aceite",
+      "images": [
+        "/images/catalog-reference/oil-filter.webp"
+      ],
+      "illustrative": true
+    },
+    {
+      "code": "BK-00002",
+      "name": "Pastillas de freno",
+      "images": [
+        "/images/catalog-reference/brake-pads.webp"
+      ],
+      "illustrative": true
+    },
+    {
+      "code": "BK-00003",
+      "name": "Amortiguador delantero",
+      "images": [
+        "/images/catalog-reference/shock-absorber.webp"
+      ],
+      "illustrative": true
+    },
+    {
+      "code": "BK-00021",
+      "name": "Sensor de oxígeno",
+      "images": [
+        "/images/catalog-reference/oxygen-sensor.webp"
+      ],
+      "illustrative": true
+    },
+    {
+      "code": "BK-00020",
+      "name": "Bomba de dirección hidráulica",
+      "images": [
+        "/images/catalog-reference/power-steering-pump.webp"
+      ],
+      "illustrative": true
+    },
+    {
+      "code": "BK-00005",
+      "name": "Alternador",
+      "images": [
+        "/images/catalog-reference/alternator.webp"
+      ],
+      "illustrative": true
+    },
+    {
+      "code": "BK-00006",
+      "name": "Empaque de culata",
+      "images": [
+        "/images/catalog-reference/head-gasket.webp"
+      ],
+      "illustrative": true
+    },
+    {
+      "code": "BK-00007",
+      "name": "Disco de freno",
+      "images": [
+        "/images/catalog-reference/brake-disc.webp"
+      ],
+      "illustrative": true
+    },
+    {
+      "code": "BK-00008",
+      "name": "Terminal de dirección",
+      "images": [
+        "/images/catalog-reference/tie-rod.webp"
+      ],
+      "illustrative": true
+    },
+    {
+      "code": "BK-00010",
+      "name": "Motor de arranque",
+      "images": [
+        "/images/catalog-reference/starter-motor.webp"
+      ],
+      "illustrative": true
+    },
+    {
+      "code": "BK-00011",
+      "name": "Filtro de combustible",
+      "images": [
+        "/images/catalog-reference/fuel-filter.webp"
+      ],
+      "illustrative": true
+    },
+    {
+      "code": "BK-00012",
+      "name": "Cilindro de freno",
+      "images": [
+        "/images/catalog-reference/brake-cylinder.webp"
+      ],
+      "illustrative": true
+    },
+    {
+      "code": "BK-00013",
+      "name": "Buje de suspensión",
+      "images": [
+        "/images/catalog-reference/suspension-bushing.webp"
+      ],
+      "illustrative": true
+    },
+    {
+      "code": "BK-00015",
+      "name": "Sensor de temperatura",
+      "images": [
+        "/images/catalog-reference/temperature-sensor.webp"
+      ],
+      "illustrative": true
+    },
+    {
+      "code": "BK-00016",
+      "name": "Anillo de pistón",
+      "images": [
+        "/images/catalog-reference/piston-rings.webp"
+      ],
+      "illustrative": true
+    },
+    {
+      "code": "BK-00017",
+      "name": "Bomba de agua",
+      "images": [
+        "/images/catalog-reference/water-pump.webp"
+      ],
+      "illustrative": true
+    },
+    {
+      "code": "BK-00018",
+      "name": "Correa de distribución",
+      "images": [
+        "/images/catalog-reference/timing-belt.webp"
+      ],
+      "illustrative": true
+    }
+  ],
+  "unique": 17,
+  "real": {
+    "images": [
+      "/uploads/actual-filter.jpg"
+    ],
+    "illustrative": false
+  },
+  "unknown": {
+    "images": [],
+    "illustrative": false
+  },
+  "requests": [
+    {
+      "url": "/images/catalog-reference/oil-filter.webp",
+      "status": 200
+    },
+    {
+      "url": "/images/catalog-reference/brake-pads.webp",
+      "status": 200
+    },
+    {
+      "url": "/images/catalog-reference/shock-absorber.webp",
+      "status": 200
+    },
+    {
+      "url": "/images/catalog-reference/oxygen-sensor.webp",
+      "status": 200
+    },
+    {
+      "url": "/images/catalog-reference/power-steering-pump.webp",
+      "status": 200
+    },
+    {
+      "url": "/images/catalog-reference/alternator.webp",
+      "status": 200
+    },
+    {
+      "url": "/images/catalog-reference/head-gasket.webp",
+      "status": 200
+    },
+    {
+      "url": "/images/catalog-reference/brake-disc.webp",
+      "status": 200
+    },
+    {
+      "url": "/images/catalog-reference/tie-rod.webp",
+      "status": 200
+    },
+    {
+      "url": "/images/catalog-reference/starter-motor.webp",
+      "status": 200
+    },
+    {
+      "url": "/images/catalog-reference/fuel-filter.webp",
+      "status": 200
+    },
+    {
+      "url": "/images/catalog-reference/brake-cylinder.webp",
+      "status": 200
+    },
+    {
+      "url": "/images/catalog-reference/suspension-bushing.webp",
+      "status": 200
+    },
+    {
+      "url": "/images/catalog-reference/temperature-sensor.webp",
+      "status": 200
+    },
+    {
+      "url": "/images/catalog-reference/piston-rings.webp",
+      "status": 200
+    },
+    {
+      "url": "/images/catalog-reference/water-pump.webp",
+      "status": 200
+    },
+    {
+      "url": "/images/catalog-reference/timing-belt.webp",
+      "status": 200
+    }
+  ]
+}

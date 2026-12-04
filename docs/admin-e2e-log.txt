@@ -1,0 +1,70 @@
+
+> brasky-frontend@1.0.0 test
+> playwright test
+
+[WebServer] (node:1254638) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] Browserslist: browsers data (caniuse-lite) is 9 months old. Please run:
+[WebServer]   npx update-browserslist-db@latest
+[WebServer]   Why you should do it regularly: https://github.com/browserslist/update-db#readme
+
+Running 17 tests using 1 worker
+
+(node:1254730) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node-22 --trace-warnings ...` to show where the warning was created)
+  ✓   1 tests/e2e/brasky.spec.js:12:1 › login errors, manual credentials, role redirect, reload and logout (17.7s)
+  ✘   2 tests/e2e/brasky.spec.js:19:1 › all original admin and public routes render including slugs and redirects (1.6m)
+(node:1255360) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node-22 --trace-warnings ...` to show where the warning was created)
+  ✓   3 tests/e2e/brasky.spec.js:29:1 › product filters, AND search, page size, pagination, publishing and featured (9.5s)
+  ✓   4 tests/e2e/brasky.spec.js:38:1 › category CRUD validates and keeps delete confirmation focus (10.9s)
+  ✓   5 tests/e2e/brasky.spec.js:45:1 › brand CRUD preserves name, state and deletion (10.3s)
+  ✓   6 tests/e2e/brasky.spec.js:50:1 › user CRUD, mismatched password validation and edit role payload (10.7s)
+  ✓   7 tests/e2e/brasky.spec.js:56:1 › create, edit and delete product with codes, image URLs and technical fields (12.8s)
+  ✓   8 tests/e2e/brasky.spec.js:62:1 › Excel export downloads all actual rows and import maps an actual workbook (8.9s)
+  ✓   9 tests/e2e/brasky.spec.js:68:1 › seller has no edit controls and admin routes deny access (9.3s)
+  ✓  10 tests/e2e/brasky.spec.js:72:1 › recovery and reset run against local mail without sending email (7.7s)
+  ✓  11 tests/e2e/brasky.spec.js:77:1 › personalization saves logo, category media and shape through existing endpoints (7.8s)
+  ✓  12 tests/e2e/brasky.spec.js:81:1 › desktop, tablet, mobile drawer, reduced motion and WCAG checks (16.0s)
+  ✓  13 tests/e2e/brasky.spec.js:88:1 › server-side session revocation clears auth and protected query state (8.9s)
+  ✓  14 tests/e2e/brasky.spec.js:94:1 › available products support search, category and accessible detail modal (9.3s)
+  ✓  15 tests/e2e/brasky.spec.js:101:1 › admin hostname retains root and login aliases (3.6s)
+  ✓  16 tests/e2e/brasky.spec.js:106:2 › session persistence follows remember me = false (10.2s)
+  ✓  17 tests/e2e/brasky.spec.js:106:2 › session persistence follows remember me = true (8.9s)
+
+
+  1) tests/e2e/brasky.spec.js:19:1 › all original admin and public routes render including slugs and redirects 
+
+    Test timeout of 90000ms exceeded.
+
+    Error: page.goto: Test timeout of 90000ms exceeded.
+    Call log:
+      - navigating to "http://127.0.0.1:5188/repuestos/marcas/hyundai", waiting until "load"
+
+
+      22 |  for(const route of routes){await page.goto(route);await expect(page.locator('main h1').first()).toBeVisible();await expect(page.locator('main')).not.toContainText('Error al cargar');}
+      23 |  const publicRoutes=['/','/repuestos','/repuestos/marcas/hyundai','/repuestos/motor','/repuestos/motor/hyundai','/repuestos/motor/filtro-de-aceite-1','/repuestos/motor/hyundai/filtro-de-aceite-1','/motor/hyundai/filtro-de-aceite-1','/productos/1','/envios-provincias','/nosotros','/contacto'];
+    > 24 |  for(const route of publicRoutes){await page.goto(route);await expect(page.locator('h1').first()).toBeVisible();await expect(page.locator('body')).not.toContainText('Something went wrong');}
+         |                                              ^
+      25 |  for(const route of ['/productos?search=filtro#catalogo','/catalogo?search=filtro#catalogo']){await page.goto(route);await expect(page).toHaveURL(/\/repuestos\?search=filtro#catalogo/);}
+      26 |  expect(errors).toEqual([]);
+      27 | });
+        at /root/proyectos/Brasky/frontend/tests/e2e/brasky.spec.js:24:46
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/brasky-all-original-admin--f43f1-cluding-slugs-and-redirects/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/brasky-all-original-admin--f43f1-cluding-slugs-and-redirects/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/brasky-all-original-admin--f43f1-cluding-slugs-and-redirects/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/brasky-all-original-admin--f43f1-cluding-slugs-and-redirects/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    tests/e2e/brasky.spec.js:19:1 › all original admin and public routes render including slugs and redirects 
+  16 passed (4.6m)

@@ -1,0 +1,68 @@
+{
+  "base": "http://127.0.0.1:5179",
+  "checks": [
+    "global search uses normalized product codes",
+    "profile real identity and persistent density",
+    "dark theme persists through navigation",
+    "public site tokens and typography unchanged after SPA navigation",
+    "seller remains read-only"
+  ],
+  "errors": [],
+  "accessibility": [
+    {
+      "name": "login",
+      "violations": []
+    },
+    {
+      "name": "products",
+      "violations": []
+    },
+    {
+      "name": "profile",
+      "violations": []
+    },
+    {
+      "name": "categories-dark",
+      "violations": []
+    },
+    {
+      "name": "dashboard",
+      "violations": []
+    },
+    {
+      "name": "mobile-navigation",
+      "violations": []
+    },
+    {
+      "name": "product-form",
+      "violations": []
+    }
+  ],
+  "layouts": [
+    {
+      "route": "dashboard",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "dashboard",
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "route": "dashboard",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "dashboard",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "dashboard",
+      "width": 320,
+      "overflow": false
+    }
+  ]
+}
